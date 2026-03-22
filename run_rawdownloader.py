@@ -1,0 +1,280 @@
+import os
+os.environ["HF_HUB_DISABLE_PROGRESS_BARS"] = "1"
+os.environ["HF_HOME"] = "data/hf_cache"
+
+import json
+import time
+from datetime import datetime, timezone, timedelta
+import threading
+import shutil
+import sys
+
+from huggingface_hub import snapshot_download, hf_hub_download
+import yaml
+
+RAW_DIR = "data/raw"
+META_DIR = "data/raw_meta"
+
+os.makedirs(RAW_DIR, exist_ok=True)
+os.makedirs(META_DIR, exist_ok=True)
+
+from huggingface_hub import list_repo_files
+
+def get_total_files(repo_id):
+    files = list_repo_files(repo_id=repo_id, repo_type="dataset")
+    return len(files)
+
+def count_downloaded_files(path):
+    count = 0
+    for _, _, files in os.walk(path):
+        for f in files:
+            if f.endswith(".parquet") or f.endswith(".json"):
+                count += 1
+    return count
+
+def monitor_progress(repo_id, save_path, stop_event):
+
+    total_files = get_total_files(repo_id)
+
+    start_time = time.time()
+    prev_count = 0
+    prev_time = start_time
+
+    while not stop_event.is_set():
+
+        current = count_downloaded_files(save_path)
+
+        # 진행률
+        progress = (current / total_files) * 100 if total_files > 0 else 0
+
+        # 속도 계산 (files/sec)
+        now = time.time()
+        dt = now - prev_time
+
+        if dt > 0:
+            speed = (current - prev_count) / dt
+        else:
+            speed = 0
+
+        prev_count = current
+        prev_time = now
+
+        # 경과 시간
+        elapsed = int(now - start_time)
+        h = elapsed // 3600
+        m = (elapsed % 3600) // 60
+        s = elapsed % 60
+
+        # 출력
+        sys.stdout.write(
+            f"\r[{repo_id}] {current}/{total_files} ({progress:.1f}%) "
+            f"| {speed:.2f} it/s | elapsed {h:02d}:{m:02d}:{s:02d}"
+        )
+        sys.stdout.flush()
+
+        # interruptible sleep
+        if stop_event.wait(1):
+            break
+
+    print()
+# =========================
+# Config Loader
+# =========================
+def load_config():
+    with open("config/datasets.yaml") as f:
+        return yaml.safe_load(f)["datasets"]
+
+
+# =========================
+# Directory Stats
+# =========================
+def get_dir_stats(path):
+    total_size = 0
+    file_count = 0
+
+    for root, _, files in os.walk(path):
+        for f in files:
+            fp = os.path.join(root, f)
+            if os.path.exists(fp):
+                total_size += os.path.getsize(fp)
+                file_count += 1
+
+    return total_size, file_count
+
+
+def clear_hf_cache(cache_dir):
+    if os.path.exists(cache_dir):
+        print(f"[INFO] Removing HF cache: {cache_dir}")
+        shutil.rmtree(cache_dir)
+
+# =========================
+# Metadata Save
+# =========================
+def save_metadata(meta_path, meta):
+    with open(meta_path, "w", encoding="utf-8") as f:
+        json.dump(meta, f, indent=2)
+
+
+# =========================
+# README
+# =========================
+def download_readme(dataset_name, save_dir):
+    try:
+        path = hf_hub_download(
+            repo_id=dataset_name,
+            filename="README.md",
+            repo_type="dataset"
+        )
+
+        target = os.path.join(save_dir, "README.md")
+
+        with open(path, "r", encoding="utf-8") as src:
+            with open(target, "w", encoding="utf-8") as dst:
+                dst.write(src.read())
+
+        return target
+    except Exception:
+        return None
+
+
+# =========================
+# Main Downloader
+# =========================
+def run_raw_downloader():
+
+    print("\n===== RAW DOWNLOAD START =====\n")
+
+    datasets = load_config()
+
+    for name, source in datasets.items():
+        
+        hf_name = source.get("hf_name")
+        if not hf_name:
+            continue
+
+        safe_name = name.replace("/", "_")
+
+        save_path = os.path.join(RAW_DIR, safe_name)
+        meta_path = os.path.join(META_DIR, f"{safe_name}.json")
+
+        print(f"\n[DATASET] {name}")
+
+        # -------------------------
+        # 기존 metadata 확인
+        # -------------------------
+        if os.path.exists(meta_path):
+            with open(meta_path, "r") as f:
+                meta = json.load(f)
+
+            if meta.get("status") == "completed" and os.path.exists(meta.get("download_path", "")):
+                print(f"[SKIP] already completed: {name}")
+                continue
+
+        os.makedirs(save_path, exist_ok=True)
+
+        start_time = time.time()
+        KST = timezone(timedelta(hours=9))
+
+        meta = {
+            "dataset": name,
+            "hf_name": hf_name,
+            "config": source.get("config"),
+            "split": source.get("split"),
+            "domain": source.get("domain"),
+
+            "download_path": save_path,
+            "status": "partial",
+            "ready_for_pipeline": False,
+
+            "timestamp_start": datetime.fromtimestamp(start_time, KST).isoformat(),
+            "timestamp_end": None,
+
+            "total_size_bytes": 0,
+            "file_count": 0,
+            "readme_path": None
+        }
+
+        save_metadata(meta_path, meta)
+
+        # -------------------------
+        # 다운로드 (resume 가능)
+        # -------------------------
+        print("[INFO] snapshot_download")
+        # -------------------------
+        # partial 상태 기록
+        # -------------------------
+        stop_event = threading.Event()
+        success = False
+        interrupted = False
+
+        monitor_thread = threading.Thread(
+            target=monitor_progress,
+            args=(hf_name, save_path, stop_event),
+            daemon=True 
+        )
+
+        monitor_thread.start()
+
+        try:
+            snapshot_download(
+                repo_id=hf_name,
+                repo_type="dataset",
+                local_dir=save_path,
+                tqdm_class=None
+            )
+
+            success = True
+        except KeyboardInterrupt:
+            print("\n[INTERRUPTED] Download stopped by user")
+            interrupted = True
+        finally:
+            stop_event.set()
+            monitor_thread.join(timeout=1)
+
+        # -------------------------
+        # stats 계산
+        # -------------------------
+        total_size, file_count = get_dir_stats(save_path)
+
+        # -------------------------
+        # README 저장
+        # -------------------------
+        readme_path = download_readme(hf_name, save_path)
+
+        # -------------------------
+        # metadata 업데이트
+        # -------------------------
+        if interrupted:
+            meta.update({
+                "status": "partial",
+                "ready_for_pipeline": False
+            })
+            save_metadata(meta_path, meta)
+            break
+
+        if success:
+            meta.update({
+            "status": "completed",
+            "timestamp_end": datetime.now(KST).isoformat(),
+            "total_size_bytes": total_size,
+            "file_count": file_count,
+            "readme_path": readme_path,
+            "ready_for_pipeline": True 
+            })
+        else:
+            meta.update({
+                "status": "partial",
+                "ready_for_pipeline": False
+            })
+
+        save_metadata(meta_path, meta)
+
+        print(f"[DONE] {name} | size={total_size/1e9:.2f}GB files={file_count}")
+
+    clear_hf_cache("data/hf_cache")
+
+    print("\n===== RAW DOWNLOAD COMPLETE =====\n")
+
+
+if __name__ == "__main__":
+    run_raw_downloader()

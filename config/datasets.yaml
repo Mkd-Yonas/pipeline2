@@ -1,0 +1,40 @@
+datasets:
+
+  # =========================
+  # 🌍 ENGLISH
+  # =========================
+  openwebtext:
+    hf_name: openwebtext
+    config: plain_text
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/openwebtext
+
+  # =========================
+  # 🇰🇷 KOREAN
+  # =========================
+  namuwiki:
+    hf_name: heegyu/namuwiki-extracted
+    config: None
+    split: train
+    field: text
+    domain: korean
+    language: ko
+    streaming: false
+    url: https://huggingface.co/datasets/heegyu/namuwiki-extracted
+
+  # =========================
+  # 🧪 SCIENCE / TECH
+  # =========================
+  # arxiv:
+  #   hf_name: arxiv_dataset
+  #   config: None
+  #   split: train
+  #   field: abstract
+  #   domain: science
+  #   language: en
+  #   streaming: false
+  #   url: https://huggingface.co/datasets/arxiv_dataset
