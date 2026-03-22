@@ -81,6 +81,118 @@ domains:
   code: 100000000
   science: 100000000
 ```
+## 3.5 Dataset Configuration
+
+## Dataset List
+
+| Dataset Name | HF Name | Config | Split | Field | Domain | Language | Streaming | URL |
+|--------------|--------|--------|-------|-------|--------|----------|-----------|-----|
+| openwebtext  | openwebtext | plain_text | train | text | english | en | false | https://huggingface.co/datasets/openwebtext |
+| namuwiki     | heegyu/namuwiki-extracted | None | train | text | korean | ko | false | https://huggingface.co/datasets/heegyu/namuwiki-extracted |
+
+---
+### Template
+
+### Template (for adding new datasets)
+
+| Dataset Name | HF Name | Config | Split | Field | Domain | Language | Streaming | URL |
+|--------------|--------|--------|-------|-------|--------|----------|-----------|-----|
+| <name> | <hf_name> | <config_or_None> | <split> | <field> | <domain> | <lang> | <true/false> | <url> |
+
+---
+
+### Notes
+
+- Add new rows to extend datasets
+- `Domain` must match quota configuration
+- `Field` must be the text column
+- `Streaming` controls download mode
+- Keep naming consistent with YAML config
+
+```yaml
+datasets:
+
+  <dataset_name>:
+    hf_name: <huggingface_dataset_name>
+    config: <config_name_or_None>
+    split: <train/validation/test>
+    field: <text_field_name>
+    domain: <english | korean | code | science>
+    language: <language_code>
+    streaming: <true | false>
+    url: <dataset_url>
+```
+
+---
+
+### Example
+
+```yaml
+datasets:
+
+  # =========================
+  # 🌍 ENGLISH
+  # =========================
+  openwebtext:
+    hf_name: openwebtext
+    config: plain_text
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/openwebtext
+
+  # =========================
+  # 🇰🇷 KOREAN
+  # =========================
+  namuwiki:
+    hf_name: heegyu/namuwiki-extracted
+    config: None
+    split: train
+    field: text
+    domain: korean
+    language: ko
+    streaming: false
+    url: https://huggingface.co/datasets/heegyu/namuwiki-extracted
+```
+
+---
+
+### How to Add a New Dataset
+
+1. Add a new entry under `datasets:`
+2. Include the required fields:
+
+- `hf_name` (required)
+- `split`
+- `field`
+- `domain`
+- `streaming`
+
+3. Recommended fields:
+
+- `language`
+- `url`
+- `config`
+
+---
+
+### Notes
+
+- `config: None` → uses default configuration
+- `field` must point to the text column
+- `domain` is directly tied to the token quota system (critical)
+- `streaming=false` → full download  
+- `streaming=true` → streaming mode
+
+---
+
+### Naming Conventions
+
+- Dataset key: **snake_case**
+- Domain: **lowercase (english / korean / code / science)**
+- Language: **ISO codes (en, ko, etc.)**
 
 ---
 
