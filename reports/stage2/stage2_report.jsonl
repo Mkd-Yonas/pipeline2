@@ -1,0 +1,2 @@
+{"timestamp": "2026-03-22 20:27:45", "summary": {"input": 141000, "id_dup": 71320, "exact_dup": 0, "near_dup": 0, "audit_fail": 0, "final": 69680}, "domain_tokens": {"english": 22008080, "korean": 73256761}, "dataset_tokens": {"openwebtext": 22008080, "namuwiki": 73256761}}
+{"timestamp": "2026-03-22 21:28:59", "summary": {"input": 327086, "id_dup": 185705, "exact_dup": 0, "near_dup": 0, "audit_fail": 0, "final": 141381}, "domain_tokens": {"english": 43916786, "korean": 150955283}, "dataset_tokens": {"openwebtext": 43916786, "namuwiki": 150955283}}

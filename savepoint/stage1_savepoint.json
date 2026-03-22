@@ -1,0 +1,26 @@
+{
+  "openwebtext": {
+    "index": 99999,
+    "stats": {
+      "processed": 59845,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 5042,
+      "lang_low": 299,
+      "toxic": 34817
+    },
+    "updated_at": "2026-03-22T21:19:06.784058+09:00"
+  },
+  "namuwiki": {
+    "index": 99999,
+    "stats": {
+      "processed": 73263,
+      "non_text": 0,
+      "norm_fail": 82,
+      "quality": 4415,
+      "lang_low": 49,
+      "toxic": 12208
+    },
+    "updated_at": "2026-03-22T21:19:35.703757+09:00"
+  }
+}

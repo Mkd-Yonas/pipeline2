@@ -1,0 +1,35 @@
+
+[Stage2] Dedup + Shard START
+
+
+===== STAGE2 (BUCKET PARALLEL) START =====
+
+
+[STEP1] Routing (id-based partition)
+
+
+[STEP2] Bucket Parallel Processing
+
+[2026-03-22 20:27:26][STAGE2] 0.00% (0/256) | 0.00 buckets/sec
+[2026-03-22 20:27:31][STAGE2] 23.44% (60/256) | 12.00 buckets/sec
+[2026-03-22 20:27:36][STAGE2] 48.83% (125/256) | 12.50 buckets/sec
+[2026-03-22 20:27:41][STAGE2] 75.39% (193/256) | 12.86 buckets/sec
+
+[STEP3] Quota Aggregation
+
+
+===== QUOTA SUMMARY =====
+english: 22,008,080 / 900,000,000 (2.45%)
+korean: 73,256,761 / 900,000,000 (8.14%)
+code: 0 / 100,000,000 (0.00%)
+science: 0 / 100,000,000 (0.00%)
+
+TOTAL TOKENS: 95,264,841
+=========================
+
+
+===== STAGE2 COMPLETE =====
+
+
+[Stage2] Dedup + Shard DONE
+

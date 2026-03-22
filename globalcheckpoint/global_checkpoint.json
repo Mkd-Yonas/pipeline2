@@ -1,0 +1,11 @@
+{
+  "round": 2,
+  "stage": null,
+  "quota": {
+    "domain_tokens": {
+      "english": 43916786,
+      "korean": 150955283
+    },
+    "total_tokens": 194872069
+  }
+}

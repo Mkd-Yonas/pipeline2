@@ -182,6 +182,7 @@ def worker(worker_id, queue, result_queue, cfg, dataset_name, domain):
                 "processed": 1
             })
         meta_f.close()
+        result_queue.put({"_done": 1})
 
 
 def run_stage1(data_path, dataset_name, domain, start_index, stats, savepoint, total):
@@ -248,23 +249,28 @@ def run_stage1(data_path, dataset_name, domain, start_index, stats, savepoint, t
                 f"[{dataset_name}] progress={progress:.2f}% "
                 f"saved={i} speed={speed:.2f} docs/sec"
             )
-
         end_idx = i
 
     for _ in workers:
         queue.put(None)
 
+    done = 0
+
+    while done < len(workers):
+        try:
+            res = result_queue.get(timeout=0.5)
+
+            if "_done" in res:
+                done += 1
+            else:
+                for k, v in res.items():
+                    stats[k] += v
+
+        except Empty:
+            pass
+
     for p in workers:
         p.join()
-
-    while True:
-        try:
-            res = result_queue.get(timeout=0.1)
-            for k, v in res.items():
-                stats[k] += v
-        except Empty:
-            break
-
 
     savepoint.save(dataset_name, {
         "index": end_idx,

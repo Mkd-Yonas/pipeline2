@@ -64,7 +64,7 @@ class Auditor:
         # =========================
         # printable_ratio = sum(c in string.printable for c in text) / len(text)
 
-        if printable_ratio < 0.7:
-            return False
+        # if printable_ratio < 0.7:
+        #     return False
 
         return True

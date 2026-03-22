@@ -1,0 +1,19 @@
+
+[Stage0.5] Normalizer START
+
+
+===== NORMALIZATION (RAW → JSONL) START =====
+
+[RESUME] openwebtext from index 99998
+Normalizing openwebtext:   0%|          | 0/8013769 [00:00<?, ?it/s]Normalizing openwebtext:   1%|1         | 99999/8013769 [00:01<01:23, 94901.50it/s][2026-03-22 21:29:03][STAGE2] 100.00% (256/256) | 6.40 buckets/sec
+[VALIDATION] openwebtext | lines=100999 corrupted=0 encoding_errors=126
+[VALIDATION] openwebtext | lines=101999 corrupted=0 encoding_errors=126
+[VALIDATION] openwebtext | lines=102997 corrupted=0 encoding_errors=127
+[VALIDATION] openwebtext | lines=103998 corrupted=0 encoding_errors=128
+[VALIDATION] openwebtext | lines=104998 corrupted=0 encoding_errors=128
+[VALIDATION] openwebtext | lines=105999 corrupted=0 encoding_errors=128
+[VALIDATION] openwebtext | lines=106999 corrupted=0 encoding_errors=129
+[VALIDATION] openwebtext | lines=107997 corrupted=0 encoding_errors=131
+Normalizing openwebtext:   1%|1         | 108998/8013769 [00:19<01:23, 94901.50it/s][VALIDATION] openwebtext | lines=109000 corrupted=0 encoding_errors=131
+Normalizing openwebtext:   1%|1         | 108999/8013769 [00:20<32:52, 4008.01it/s] [VALIDATION] openwebtext | lines=109999 corrupted=0 encoding_errors=132
+Normalizing openwebtext:   1%|1         | 109999/8013769 [00:22<37:17, 3532.65it/s][VALIDATION] openwebtext | lines=110998 corrupted=0 encoding_errors=132

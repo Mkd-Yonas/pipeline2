@@ -410,10 +410,13 @@ def run_bucket_stage():
 
     pool = mp.Pool(NUM_WORKERS)
 
-    results = pool.map(
+    results = []
+
+    for res in pool.imap_unordered(
         process_bucket,
         [(path, SHARD_DIR) for path in bucket_files]
-    )
+    ):
+        results.append(res)
 
     pool.close()
     pool.join()
