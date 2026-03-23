@@ -353,6 +353,27 @@ datasets:
 - JSONL shard per domain
 - 50k docs per shard
 
+### Final Outputs
+
+```
+data/stage2/shards/{domain}/shard_{k}.jsonl      # final cleaned corpus
+data/metadata/document_meta_{pid}.jsonl         # document-level processing log
+data/metadata/dataset_meta.jsonl                # dataset-level token stats
+reports/audit/dataset_audit.json                # global audit summary
+reports/stage2/stage2_report.jsonl              # stage2 processing report
+```
+
+Example (shard format):
+```json
+{
+  "id": "...",
+  "text": "...",
+  "dataset": "...",
+  "domain": "...",
+  "tokens_count": 123,
+  "char_count": 456
+}
+```
 ---
 
 ## 9. Chart Generation
