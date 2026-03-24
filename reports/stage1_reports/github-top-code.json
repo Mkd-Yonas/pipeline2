@@ -1,0 +1,10 @@
+{
+  "dataset": "github-top-code",
+  "timestamp": "2026-03-23 15:45:57",
+  "processed": 1863,
+  "non_text": 0,
+  "norm_fail": 117,
+  "quality": 55034,
+  "lang_low": 42278,
+  "toxic": 709
+}

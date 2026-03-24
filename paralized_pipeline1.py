@@ -148,7 +148,9 @@ def worker(worker_id, queue, result_queue, cfg, dataset_name, domain):
                 }) + "\n")
                 continue
 
-            if toxic_filter.badword_filter(text):
+            if not toxic_filter.badword_filter(text):
+                pass
+            else toxic_filter.toxicity_filter(text):
                 result_queue.put({"toxic": 1})
 
                 meta_f.write(json.dumps({
@@ -175,17 +177,24 @@ def worker(worker_id, queue, result_queue, cfg, dataset_name, domain):
                 "doc_id": doc_id,
                 "index": i
             }) + "\n")
-            if i % 1000 == 0:
+            if i % 10000 == 0:
                 meta_f.flush()
 
+            tokens_est = len(text) // 3
+
             result_queue.put({
-                "processed": 1
+                "processed": 1,
+                "tokens_est": tokens_est
             })
+
+
         meta_f.close()
         result_queue.put({"_done": 1})
 
 
-def run_stage1(data_path, dataset_name, domain, start_index, stats, savepoint, total):
+def run_stage1(data_path, dataset_name, domain, start_index, stats, savepoint, total, target_tokens):
+    if "tokens_est" not in stats:
+        stats["tokens_est"] = 0
 
     cfg, _ = load_config()
 
@@ -228,7 +237,11 @@ def run_stage1(data_path, dataset_name, domain, start_index, stats, savepoint, t
         except Empty:
             pass
 
-        if i % 1000 == 0:
+        if stats["tokens_est"] + 10000 >= target_tokens:
+            print(f"[STOP] {dataset_name} reached target tokens: {stats['tokens_est']:,}")
+            break
+
+        if i % 10000 == 0:
             savepoint.save(dataset_name, {
                 "index": i,
                 "stats": stats
@@ -248,6 +261,34 @@ def run_stage1(data_path, dataset_name, domain, start_index, stats, savepoint, t
             print(
                 f"[{dataset_name}] progress={progress:.2f}% "
                 f"saved={i} speed={speed:.2f} docs/sec"
+            )
+
+            KST = timezone(timedelta(hours=9))
+
+            elapsed = time.time() - start_time
+
+            tokens = stats["tokens_est"]
+            target = target_tokens
+
+            progress = (tokens / target) * 100 if target > 0 else 0
+            token_speed = tokens / elapsed if elapsed > 0 else 0
+
+            remaining = max(target - tokens, 0)
+            eta_sec = remaining / token_speed if token_speed > 0 else 0
+
+            # 🔥 한국시간 현재 시각
+            now_kst = datetime.now(KST)
+
+            # 🔥 예상 종료 시각 (KST)
+            eta_finish = now_kst + timedelta(seconds=eta_sec)
+
+            print(
+                f"[{dataset_name}] "
+                f"{progress:.2f}% | "
+                f"{tokens:,}/{target:,} tokens | "
+                f"{token_speed:,.0f} tok/sec | "
+                f"ETA {eta_sec/3600:.2f}h | "
+                f"Finish {eta_finish.strftime('%Y-%m-%d %H:%M:%S')} (KST)"
             )
         end_idx = i
 
@@ -293,6 +334,7 @@ def main(quota):
         print(f"\n===== STAGE1 START: {name} =====")
 
         domain = source["domain"]
+        target_tokens = source["target_tokens"]
 
         if quota.is_full(domain):
             print(f"[SKIP] {name} (domain {domain} full)")
@@ -322,7 +364,8 @@ def main(quota):
             "norm_fail": 0,
             "quality": 0,
             "lang_low": 0,
-            "toxic": 0
+            "toxic": 0,
+            "tokens_est": 0
         }
 
         run_stage1(
@@ -332,7 +375,8 @@ def main(quota):
             start_index=start_index,
             stats=stats,
             savepoint=savepoint,
-            total=total
+            total=total,
+            target_tokens=target_tokens
         )
 
     print("END")

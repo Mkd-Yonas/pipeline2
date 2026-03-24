@@ -1,8 +1,14 @@
 datasets:
+  # falcon-refinedweb:
+  #   hf_name: tiiuae/falcon-refinedweb
+  #   config: None
+  #   split: train
+  #   field: content
+  #   domain: english
+  #   language: en
+  #   streaming: false
+  #   url: https://huggingface.co/datasets/tiiuae/falcon-refinedweb
 
-  # =========================
-  # 🌍 ENGLISH
-  # =========================
   openwebtext:
     hf_name: openwebtext
     config: plain_text
@@ -12,10 +18,8 @@ datasets:
     language: en
     streaming: false
     url: https://huggingface.co/datasets/openwebtext
+    target_tokens: 1800000000 # stage 1    
 
-  # =========================
-  # 🇰🇷 KOREAN
-  # =========================
   namuwiki:
     hf_name: heegyu/namuwiki-extracted
     config: None
@@ -25,16 +29,39 @@ datasets:
     language: ko
     streaming: false
     url: https://huggingface.co/datasets/heegyu/namuwiki-extracted
+    target_tokens: 1800000000 # stage 1  
 
-  # =========================
-  # 🧪 SCIENCE / TECH
-  # =========================
-  # arxiv:
-  #   hf_name: arxiv_dataset
+  # cc100-ko-only:
+  #   hf_name: lcw99/cc100-ko-only
   #   config: None
   #   split: train
-  #   field: abstract
-  #   domain: science
-  #   language: en
+  #   field: text
+  #   domain: korean
+  #   language: ko
   #   streaming: false
-  #   url: https://huggingface.co/datasets/arxiv_dataset
+  #   url: https://huggingface.co/datasets/lcw99/cc100-ko-only
+
+  arxiv-tex-corpus-full:
+    hf_name: KiteFishAI/arxiv-tex-corpus-full
+    config: None
+    split: train
+    field: text
+    domain: science
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/KiteFishAI/arxiv-tex-corpus-full
+    target_tokens: 200000000 # stage 1
+
+  github-top-code:
+    hf_name: ronantakizawa/github-top-code
+    config: None
+    split: train
+    field: content
+    domain: code
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/ronantakizawa/github-top-code
+    target_tokens: 200000000 # stage 1
+
+  
+

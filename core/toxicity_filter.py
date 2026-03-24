@@ -20,14 +20,18 @@ class ToxicFilter:
 
     def toxicity_filter(self, text, threshold=0.9):
 
-        # 1. 샘플링 
+        # 0. cheap filter 먼저
+        if not self.badword_filter(text):
+            return False, 0.0
+
+        # 1. 샘플링
         if random.random() > self.sample_rate:
             return False, 0.0
 
         # 2. 길이 제한
         text = text[:self.max_length]
 
-        # 3. 모델 실행
+        # 3. 모델
         score = self.model.predict(text)
         toxicity_score = score["toxicity"]
 

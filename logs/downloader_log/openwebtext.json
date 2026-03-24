@@ -1,9 +1,9 @@
 {
   "dataset": "openwebtext",
   "file_path": "data/normalized/openwebtext.jsonl",
-  "total_lines": 110998,
+  "total_lines": 8013778,
   "corrupted_lines": 0,
-  "encoding_errors": 132,
+  "encoding_errors": 11484,
   "valid": false,
-  "timestamp": "2026-03-22T21:29:23.907498"
+  "timestamp": "2026-03-23T17:00:48.014722"
 }

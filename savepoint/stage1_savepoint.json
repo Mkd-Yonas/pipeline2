@@ -1,26 +1,63 @@
 {
   "openwebtext": {
-    "index": 99999,
+    "index": 2420000,
     "stats": {
-      "processed": 59845,
+      "processed": 1404248,
       "non_text": 0,
       "norm_fail": 0,
-      "quality": 5042,
-      "lang_low": 299,
-      "toxic": 34817
+      "quality": 167569,
+      "lang_low": 19297,
+      "toxic": 823623,
+      "tokens_est": 13957025
     },
-    "updated_at": "2026-03-22T21:19:06.784058+09:00"
+    "updated_at": "2026-03-24T09:36:15.172202+09:00"
   },
   "namuwiki": {
+    "index": 294998,
+    "stats": {
+      "processed": 233676,
+      "non_text": 0,
+      "norm_fail": 147,
+      "quality": 16538,
+      "lang_low": 212,
+      "toxic": 34446
+    },
+    "updated_at": "2026-03-23T14:40:59.935030+09:00"
+  },
+  "cc100-ko-only": {
     "index": 99999,
     "stats": {
-      "processed": 73263,
+      "processed": 6545,
       "non_text": 0,
-      "norm_fail": 82,
-      "quality": 4415,
-      "lang_low": 49,
-      "toxic": 12208
+      "norm_fail": 0,
+      "quality": 93374,
+      "lang_low": 35,
+      "toxic": 47
     },
-    "updated_at": "2026-03-22T21:19:35.703757+09:00"
+    "updated_at": "2026-03-23T14:41:13.823010+09:00"
+  },
+  "arxiv-tex-corpus-full": {
+    "index": 99999,
+    "stats": {
+      "processed": 3454,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 68439,
+      "lang_low": 2591,
+      "toxic": 25517
+    },
+    "updated_at": "2026-03-23T15:45:04.180662+09:00"
+  },
+  "github-top-code": {
+    "index": 99999,
+    "stats": {
+      "processed": 1863,
+      "non_text": 0,
+      "norm_fail": 117,
+      "quality": 55034,
+      "lang_low": 42278,
+      "toxic": 709
+    },
+    "updated_at": "2026-03-23T15:45:57.167995+09:00"
   }
 }

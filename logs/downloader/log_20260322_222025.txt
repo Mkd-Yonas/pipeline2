@@ -1,0 +1,18 @@
+
+[Stage0] RAW Downloader START
+
+
+===== RAW DOWNLOAD START =====
+
+
+[DATASET] openwebtext
+[SKIP] already completed: openwebtext
+
+[DATASET] namuwiki
+[SKIP] already completed: namuwiki
+
+===== RAW DOWNLOAD COMPLETE =====
+
+
+[Stage0] RAW Downloader DONE
+

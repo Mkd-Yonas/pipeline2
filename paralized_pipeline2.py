@@ -162,7 +162,7 @@ def run_routing(files, ckpt):
                 # id 기반 bucket routing
                 router.route_doc(doc, writer)
 
-                if i % 1000 == 0:
+                if i % 100 == 0:
                     ckpt.save(file_path, i)
 
     writer.close_all()

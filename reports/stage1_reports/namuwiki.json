@@ -1,10 +1,10 @@
 {
   "dataset": "namuwiki",
-  "timestamp": "2026-03-22 21:19:35",
-  "processed": 73263,
+  "timestamp": "2026-03-23 14:40:59",
+  "processed": 233676,
   "non_text": 0,
-  "norm_fail": 82,
-  "quality": 4415,
-  "lang_low": 49,
-  "toxic": 12208
+  "norm_fail": 147,
+  "quality": 16538,
+  "lang_low": 212,
+  "toxic": 34446
 }

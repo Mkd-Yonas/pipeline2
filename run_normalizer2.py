@@ -113,9 +113,9 @@ def run_normalizer(quota):
         # -------------------------
         # quota
         # -------------------------
-        # if quota.is_full(domain):
-        #     print(f"[SKIP] quota full: {name}")
-        #     continue
+        if quota.is_full(domain):
+            print(f"[SKIP] quota full: {name}")
+            continue
 
         safe_name = name.replace("/", "_")
 
@@ -244,9 +244,9 @@ def run_normalizer(quota):
                     # -------------------------
                     # checkpoint + metadata (주기 저장)
                     # -------------------------
-                    if processed % 1000 == 0:
+                    if processed % 10000 == 0:
                         checkpoint.save(name, i, status="running")
-                        validator.validate(output_path, name)
+                        # validator.validate(output_path, name)
 
                         save_metadata(
                             meta_out_path,
@@ -263,9 +263,9 @@ def run_normalizer(quota):
                     # -------------------------
                     # chunk 제한
                     # -------------------------
-                    if processed >= 50000:
-                        print(f"[STOP] {name} chunk limit")
-                        break
+                    # if processed >= 50000:
+                    #     print(f"[STOP] {name} chunk limit")
+                    #     break
 
             finally:
                 # 🔥 반드시 실행됨 (Ctrl+C 포함)

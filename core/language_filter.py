@@ -1,5 +1,6 @@
 import fasttext
 from langdetect import detect
+import random
 
 
 class LanguageFilter:
@@ -26,20 +27,28 @@ class LanguageFilter:
         """
 
         try:
+            # 1. 길이 제한 (하드 컷)
+            if len(text) > 300:
+                start = random.randint(0, len(text) - 200)
+                sample = text[start:start+200]
+            else:
+                sample = text
 
-            clean_text = "".join(c for c in text if c.isprintable())
-            clean_text = clean_text.replace("\n", " ").replace("\t", " ").strip()
+            # 2. 최소한의 cleaning만
+            sample = sample.replace("\n", " ").replace("\t", " ").strip()
 
-            prediction = self.model.predict(clean_text[:1000])
+            # 3. fasttext 입력 축소
+            prediction = self.model.predict(sample)
 
             lang = prediction[0][0].replace("__label__", "")
             confidence = float(prediction[1][0])
 
-        except Exception as e:
-
-            print("FASTTEXT ERROR:", e)
-
-            lang = self.fallback(text)
+        except Exception:
+            # 🔥 fallback도 샘플만 사용
+            try:
+                lang = detect(sample)
+            except Exception:
+                lang = "unknown"
             confidence = 0.5
 
         return lang, confidence

@@ -1,7 +1,7 @@
 {
-  "timestamp": "2026-03-22T21:28:59.536690+09:00",
-  "total_input": 327086,
-  "final_docs": 141381,
-  "removed_docs": 185705,
-  "removal_ratio": 0.5677558807163865
+  "timestamp": "2026-03-23T16:02:02.056208+09:00",
+  "total_input": 888839,
+  "final_docs": 448572,
+  "removed_docs": 440267,
+  "removal_ratio": 0.4953281752938384
 }

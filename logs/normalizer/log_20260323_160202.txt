@@ -1,0 +1,67 @@
+
+[Stage0.5] Normalizer START
+
+
+===== NORMALIZATION (RAW → JSONL) START =====
+
+[RESUME] openwebtext from index 329992
+Normalizing openwebtext:   0%|          | 0/8013769 [00:00<?, ?it/s]Normalizing openwebtext:   4%|4         | 329993/8013769 [00:02<01:00, 126114.48it/s][2026-03-23 16:02:06][STAGE2] 100.00% (256/256) | 2.23 buckets/sec
+[VALIDATION] openwebtext | lines=330997 corrupted=0 encoding_errors=393
+[VALIDATION] openwebtext | lines=331999 corrupted=0 encoding_errors=396
+Normalizing openwebtext:   4%|4         | 332992/8013769 [00:19<01:00, 126114.48it/s][VALIDATION] openwebtext | lines=333000 corrupted=0 encoding_errors=396
+Normalizing openwebtext:   4%|4         | 332993/8013769 [00:22<11:54, 10753.85it/s] [VALIDATION] openwebtext | lines=333999 corrupted=0 encoding_errors=396
+Normalizing openwebtext:   4%|4         | 333993/8013769 [00:28<16:47, 7625.31it/s] [VALIDATION] openwebtext | lines=334997 corrupted=0 encoding_errors=396
+Normalizing openwebtext:   4%|4         | 335992/8013769 [00:40<16:46, 7625.31it/s][VALIDATION] openwebtext | lines=335998 corrupted=0 encoding_errors=398
+Normalizing openwebtext:   4%|4         | 335993/8013769 [00:41<30:27, 4200.60it/s][VALIDATION] openwebtext | lines=336999 corrupted=0 encoding_errors=398
+Normalizing openwebtext:   4%|4         | 336993/8013769 [00:48<39:58, 3200.00it/s][VALIDATION] openwebtext | lines=337997 corrupted=0 encoding_errors=399
+Normalizing openwebtext:   4%|4         | 338992/8013769 [01:00<39:58, 3200.00it/s][VALIDATION] openwebtext | lines=338999 corrupted=0 encoding_errors=400
+Normalizing openwebtext:   4%|4         | 338993/8013769 [01:01<1:06:04, 1935.94it/s][VALIDATION] openwebtext | lines=339999 corrupted=0 encoding_errors=402
+Normalizing openwebtext:   4%|4         | 339993/8013769 [01:07<1:23:44, 1527.27it/s][VALIDATION] openwebtext | lines=340998 corrupted=0 encoding_errors=402
+Normalizing openwebtext:   4%|4         | 341715/8013769 [01:14<1:45:27, 1212.56it/s][VALIDATION] openwebtext | lines=341999 corrupted=0 encoding_errors=402
+Normalizing openwebtext:   4%|4         | 342825/8013769 [01:20<2:16:04, 939.54it/s] [VALIDATION] openwebtext | lines=342998 corrupted=0 encoding_errors=405
+Normalizing openwebtext:   4%|4         | 343564/8013769 [01:27<2:58:52, 714.64it/s][VALIDATION] openwebtext | lines=343999 corrupted=0 encoding_errors=408
+Normalizing openwebtext:   4%|4         | 344065/8013769 [01:33<3:58:34, 535.81it/s][VALIDATION] openwebtext | lines=344999 corrupted=0 encoding_errors=411
+Normalizing openwebtext:   4%|4         | 344993/8013769 [01:40<5:02:27, 422.58it/s][VALIDATION] openwebtext | lines=345999 corrupted=0 encoding_errors=413
+Normalizing openwebtext:   4%|4         | 345993/8013769 [01:46<6:12:02, 343.50it/s][VALIDATION] openwebtext | lines=346999 corrupted=0 encoding_errors=414
+Normalizing openwebtext:   4%|4         | 346993/8013769 [01:53<7:25:15, 286.97it/s][VALIDATION] openwebtext | lines=347999 corrupted=0 encoding_errors=415
+Normalizing openwebtext:   4%|4         | 347993/8013769 [02:00<8:38:04, 246.61it/s][VALIDATION] openwebtext | lines=348998 corrupted=0 encoding_errors=419
+Normalizing openwebtext:   4%|4         | 348993/8013769 [02:06<9:47:15, 217.53it/s][VALIDATION] openwebtext | lines=349998 corrupted=0 encoding_errors=420
+Normalizing openwebtext:   4%|4         | 349993/8013769 [02:13<10:47:35, 197.24it/s][VALIDATION] openwebtext | lines=350999 corrupted=0 encoding_errors=423
+Normalizing openwebtext:   4%|4         | 350993/8013769 [02:20<11:38:47, 182.76it/s][VALIDATION] openwebtext | lines=351999 corrupted=0 encoding_errors=424
+Normalizing openwebtext:   4%|4         | 351993/8013769 [02:26<12:19:25, 172.70it/s][VALIDATION] openwebtext | lines=352998 corrupted=0 encoding_errors=427
+Normalizing openwebtext:   4%|4         | 352993/8013769 [02:33<12:52:16, 165.33it/s][VALIDATION] openwebtext | lines=353997 corrupted=0 encoding_errors=430
+Normalizing openwebtext:   4%|4         | 353993/8013769 [02:40<13:18:02, 159.97it/s][VALIDATION] openwebtext | lines=354998 corrupted=0 encoding_errors=431
+Normalizing openwebtext:   4%|4         | 354993/8013769 [02:47<13:38:12, 156.01it/s][VALIDATION] openwebtext | lines=355997 corrupted=0 encoding_errors=431
+Normalizing openwebtext:   4%|4         | 355993/8013769 [02:54<13:53:42, 153.09it/s][VALIDATION] openwebtext | lines=357000 corrupted=0 encoding_errors=433
+Normalizing openwebtext:   4%|4         | 356993/8013769 [03:00<14:04:14, 151.16it/s][VALIDATION] openwebtext | lines=357998 corrupted=0 encoding_errors=436
+Normalizing openwebtext:   4%|4         | 357993/8013769 [03:07<14:12:53, 149.60it/s][VALIDATION] openwebtext | lines=358998 corrupted=0 encoding_errors=436
+Normalizing openwebtext:   4%|4         | 358993/8013769 [03:14<14:18:25, 148.62it/s][VALIDATION] openwebtext | lines=359999 corrupted=0 encoding_errors=439
+Normalizing openwebtext:   4%|4         | 359993/8013769 [03:21<14:23:31, 147.72it/s][VALIDATION] openwebtext | lines=361000 corrupted=0 encoding_errors=440
+Normalizing openwebtext:   5%|4         | 360993/8013769 [03:28<14:27:37, 147.01it/s][VALIDATION] openwebtext | lines=362000 corrupted=0 encoding_errors=443
+Normalizing openwebtext:   5%|4         | 361993/8013769 [03:35<14:31:27, 146.34it/s][VALIDATION] openwebtext | lines=362999 corrupted=0 encoding_errors=445
+Normalizing openwebtext:   5%|4         | 362993/8013769 [03:42<14:34:03, 145.89it/s][VALIDATION] openwebtext | lines=363998 corrupted=0 encoding_errors=445
+Normalizing openwebtext:   5%|4         | 363993/8013769 [03:49<14:36:56, 145.39it/s][VALIDATION] openwebtext | lines=364998 corrupted=0 encoding_errors=445
+Normalizing openwebtext:   5%|4         | 364993/8013769 [03:56<14:39:59, 144.87it/s][VALIDATION] openwebtext | lines=365998 corrupted=0 encoding_errors=446
+Normalizing openwebtext:   5%|4         | 365993/8013769 [04:03<14:44:22, 144.13it/s][VALIDATION] openwebtext | lines=366998 corrupted=0 encoding_errors=447
+Normalizing openwebtext:   5%|4         | 366993/8013769 [04:10<14:47:16, 143.64it/s][VALIDATION] openwebtext | lines=367999 corrupted=0 encoding_errors=447
+Normalizing openwebtext:   5%|4         | 367993/8013769 [04:17<14:50:17, 143.13it/s][VALIDATION] openwebtext | lines=368998 corrupted=0 encoding_errors=449
+Normalizing openwebtext:   5%|4         | 368993/8013769 [04:24<14:52:28, 142.76it/s][VALIDATION] openwebtext | lines=369997 corrupted=0 encoding_errors=451
+Normalizing openwebtext:   5%|4         | 369993/8013769 [04:31<14:54:34, 142.41it/s][VALIDATION] openwebtext | lines=370998 corrupted=0 encoding_errors=454
+Normalizing openwebtext:   5%|4         | 370993/8013769 [04:38<14:56:21, 142.11it/s][VALIDATION] openwebtext | lines=371997 corrupted=0 encoding_errors=455
+Normalizing openwebtext:   5%|4         | 371993/8013769 [04:45<14:58:11, 141.80it/s][VALIDATION] openwebtext | lines=372998 corrupted=0 encoding_errors=456
+Normalizing openwebtext:   5%|4         | 372993/8013769 [04:52<15:01:25, 141.27it/s][VALIDATION] openwebtext | lines=373997 corrupted=0 encoding_errors=456
+Normalizing openwebtext:   5%|4         | 373993/8013769 [04:59<15:03:21, 140.95it/s][VALIDATION] openwebtext | lines=374999 corrupted=0 encoding_errors=458
+Normalizing openwebtext:   5%|4         | 374993/8013769 [05:06<15:04:58, 140.68it/s][VALIDATION] openwebtext | lines=375998 corrupted=0 encoding_errors=459
+Normalizing openwebtext:   5%|4         | 375993/8013769 [05:13<15:07:08, 140.33it/s][VALIDATION] openwebtext | lines=376998 corrupted=0 encoding_errors=459
+Normalizing openwebtext:   5%|4         | 376993/8013769 [05:21<15:09:00, 140.02it/s][VALIDATION] openwebtext | lines=377999 corrupted=0 encoding_errors=463
+Normalizing openwebtext:   5%|4         | 377993/8013769 [05:28<15:13:07, 139.37it/s][VALIDATION] openwebtext | lines=378998 corrupted=0 encoding_errors=464
+Normalizing openwebtext:   5%|4         | 378993/8013769 [05:35<15:15:39, 138.97it/s][VALIDATION] openwebtext | lines=379999 corrupted=0 encoding_errors=468
+[STOP] openwebtext chunk limit
+Normalizing openwebtext:   5%|4         | 379992/8013769 [05:50<15:15:32, 138.97it/s][VALIDATION] openwebtext | lines=379999 corrupted=0 encoding_errors=468
+[DONE] openwebtext → 50000 docs
+[STATS] {'total_seen': 50000, 'written': 50000, 'no_text': 0, 'empty_text': 0, 'error': 0}
+[RESUME] namuwiki from index 294994
+
+Normalizing namuwiki:   0%|          | 0/565293 [00:00<?, ?it/s][ANormalizing openwebtext:   5%|4         | 379992/8013769 [05:50<1:57:14, 1085.20it/s]
+
+Normalizing namuwiki:  52%|#####2    | 294995/565293 [00:18<00:17, 15705.75it/s][A

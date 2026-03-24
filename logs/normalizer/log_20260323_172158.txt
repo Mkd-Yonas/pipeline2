@@ -1,0 +1,10 @@
+
+[Stage0.5] Normalizer START
+
+
+===== NORMALIZATION (RAW → JSONL) START =====
+
+[SKIP] openwebtext (already done)
+[SKIP] namuwiki (already done)
+[RESUME] arxiv-tex-corpus-full from index 1089468
+Normalizing arxiv-tex-corpus-full:   0%|          | 0/1089469 [00:00<?, ?it/s]Normalizing arxiv-tex-corpus-full: 100%|##########| 1089469/1089469 [02:59<00:00, 6069.93it/s]

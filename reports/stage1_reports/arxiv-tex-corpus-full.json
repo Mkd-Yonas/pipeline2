@@ -1,0 +1,10 @@
+{
+  "dataset": "arxiv-tex-corpus-full",
+  "timestamp": "2026-03-23 15:45:04",
+  "processed": 3454,
+  "non_text": 0,
+  "norm_fail": 0,
+  "quality": 68439,
+  "lang_low": 2591,
+  "toxic": 25517
+}

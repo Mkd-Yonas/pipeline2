@@ -9,7 +9,9 @@ BOILERPLATE_PHRASES = [
             "cookie policy",
             "privacy policy",
             "terms of service",
-            "all rights reserved"
+            "all rights reserved",
+            "buy now", "limited offer", "click here",
+            "free trial", "earn money", "work from home"
         ]
 
 
@@ -155,12 +157,15 @@ class QualityFilter:
 
     #     return text
 
-    def repetition_ratio(self, text, n=3):
+    def repetition_ratio(self, text, n=3, max_tokens=1000):
         tokens = text.split()
 
         if len(tokens) < n:
             return 0
         
+        if len(tokens) > max_tokens:
+            tokens = tokens[:max_tokens]
+
         ngrams = zip(*[tokens[i:] for i in range(n)])
 
         counts = Counter(ngrams)
@@ -177,13 +182,17 @@ class QualityFilter:
         text = text.lower()
         return any(p in text for p in BOILERPLATE_PHRASES)
 
-    def low_entropy(self, text):
+    def low_entropy(self, text, sample_size=5000):
         """
         Shannon entropy 계산 및 threshold
         """
 
         if not text:
             return True
+
+        if len(text) > sample_size:
+            step = len(text) // sample_size
+            text = text[::step]
 
         counts = Counter(text)
         total = len(text)
