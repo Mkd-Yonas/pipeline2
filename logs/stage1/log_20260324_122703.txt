@@ -1,0 +1,893 @@
+
+[Stage1] Processing START
+
+
+===== STAGE1 START: openwebtext =====
+[RESUME] openwebtext from index 2420000
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
+openwebtext:   0%|          | 0/8013779 [00:00<?, ?it/s]openwebtext:   0%|          | 1044/8013779 [00:00<12:59, 10280.86it/s]openwebtext:   0%|          | 2453/8013779 [00:00<10:40, 12498.24it/s]openwebtext:   0%|          | 3705/8013779 [00:00<15:22, 8685.34it/s] openwebtext:   0%|          | 5737/8013779 [00:00<10:50, 12302.26it/s]openwebtext:   0%|          | 9080/8013779 [00:00<07:05, 18799.69it/s]openwebtext:   0%|          | 13742/8013779 [00:00<04:53, 27291.03it/s]openwebtext:   0%|          | 18092/8013779 [00:00<04:09, 32011.20it/s]openwebtext:   0%|          | 22024/8013779 [00:00<03:53, 34211.22it/s]openwebtext:   0%|          | 26909/8013779 [00:01<03:26, 38614.35it/s]openwebtext:   0%|          | 31795/8013779 [00:01<03:11, 41689.60it/s]openwebtext:   0%|          | 36669/8013779 [00:01<03:02, 43806.14it/s]openwebtext:   1%|          | 41600/8013779 [00:01<02:55, 45457.69it/s]openwebtext:   1%|          | 46493/8013779 [00:01<02:51, 46499.23it/s]openwebtext:   1%|          | 51352/8013779 [00:01<02:48, 47126.39it/s]openwebtext:   1%|          | 56364/8013779 [00:01<02:45, 48019.59it/s]openwebtext:   1%|          | 61372/8013779 [00:01<02:43, 48636.30it/s]openwebtext:   1%|          | 66299/8013779 [00:01<02:42, 48825.29it/s]openwebtext:   1%|          | 71204/8013779 [00:01<02:42, 48892.40it/s]openwebtext:   1%|          | 76100/8013779 [00:02<02:42, 48713.08it/s]openwebtext:   1%|1         | 81026/8013779 [00:02<02:42, 48875.90it/s]openwebtext:   1%|1         | 85964/8013779 [00:02<02:41, 49025.62it/s]openwebtext:   1%|1         | 90921/8013779 [00:02<02:41, 49184.25it/s]openwebtext:   1%|1         | 95905/8013779 [00:02<02:40, 49380.18it/s]openwebtext:   1%|1         | 100845/8013779 [00:02<02:41, 48950.84it/s]openwebtext:   1%|1         | 105742/8013779 [00:02<02:42, 48714.95it/s]openwebtext:   1%|1         | 110615/8013779 [00:02<02:42, 48504.07it/s]openwebtext:   1%|1         | 115467/8013779 [00:02<02:43, 48438.05it/s]openwebtext:   2%|1         | 120312/8013779 [00:02<02:43, 48283.18it/s]openwebtext:   2%|1         | 125175/8013779 [00:03<02:43, 48386.00it/s]openwebtext:   2%|1         | 130058/8013779 [00:03<02:42, 48516.94it/s]openwebtext:   2%|1         | 134911/8013779 [00:03<03:19, 39451.87it/s]openwebtext:   2%|1         | 139131/8013779 [00:03<03:17, 39883.98it/s]openwebtext:   2%|1         | 144082/8013779 [00:03<03:05, 42458.99it/s]openwebtext:   2%|1         | 148951/8013779 [00:03<02:58, 44182.41it/s]openwebtext:   2%|1         | 153862/8013779 [00:03<02:52, 45569.97it/s]openwebtext:   2%|1         | 158740/8013779 [00:03<02:48, 46493.86it/s]openwebtext:   2%|2         | 163526/8013779 [00:03<02:47, 46872.18it/s]openwebtext:   2%|2         | 168512/8013779 [00:03<02:44, 47748.57it/s]openwebtext:   2%|2         | 173327/8013779 [00:04<02:44, 47727.24it/s]openwebtext:   2%|2         | 178207/8013779 [00:04<02:43, 48044.52it/s]openwebtext:   2%|2         | 183091/8013779 [00:04<02:42, 48278.75it/s]openwebtext:   2%|2         | 187938/8013779 [00:04<02:41, 48334.32it/s]openwebtext:   2%|2         | 192782/8013779 [00:04<02:42, 48276.88it/s]openwebtext:   2%|2         | 197759/8013779 [00:04<02:40, 48722.27it/s]openwebtext:   3%|2         | 202724/8013779 [00:04<02:39, 48999.42it/s]openwebtext:   3%|2         | 207738/8013779 [00:04<02:38, 49337.02it/s]openwebtext:   3%|2         | 212675/8013779 [00:04<02:38, 49150.27it/s]openwebtext:   3%|2         | 217677/8013779 [00:04<02:37, 49395.31it/s]openwebtext:   3%|2         | 222618/8013779 [00:05<02:38, 49211.25it/s]openwebtext:   3%|2         | 227541/8013779 [00:05<02:38, 49185.32it/s]openwebtext:   3%|2         | 232530/8013779 [00:05<02:37, 49395.10it/s]openwebtext:   3%|2         | 237471/8013779 [00:05<02:37, 49319.81it/s]openwebtext:   3%|3         | 242404/8013779 [00:05<02:37, 49192.06it/s]openwebtext:   3%|3         | 247324/8013779 [00:05<02:38, 48879.29it/s]openwebtext:   3%|3         | 252273/8013779 [00:05<02:38, 49060.95it/s]openwebtext:   3%|3         | 257180/8013779 [00:05<02:39, 48759.81it/s]openwebtext:   3%|3         | 262102/8013779 [00:05<02:38, 48896.34it/s]openwebtext:   3%|3         | 267003/8013779 [00:06<02:38, 48927.48it/s]openwebtext:   3%|3         | 271910/8013779 [00:06<02:38, 48965.93it/s]openwebtext:   3%|3         | 276846/8013779 [00:06<02:37, 49082.57it/s]openwebtext:   4%|3         | 281764/8013779 [00:06<02:37, 49110.32it/s]openwebtext:   4%|3         | 286676/8013779 [00:06<02:37, 49047.58it/s]openwebtext:   4%|3         | 291581/8013779 [00:06<02:38, 48573.95it/s]openwebtext:   4%|3         | 296450/8013779 [00:06<02:38, 48604.88it/s]openwebtext:   4%|3         | 301325/8013779 [00:06<02:38, 48646.93it/s]openwebtext:   4%|3         | 306231/8013779 [00:06<02:38, 48767.86it/s]openwebtext:   4%|3         | 311174/8013779 [00:06<02:37, 48964.55it/s]openwebtext:   4%|3         | 316071/8013779 [00:07<02:37, 48789.42it/s]openwebtext:   4%|4         | 321046/8013779 [00:07<02:36, 49075.38it/s]openwebtext:   4%|4         | 326017/8013779 [00:07<02:36, 49263.85it/s]openwebtext:   4%|4         | 330944/8013779 [00:07<02:36, 49015.63it/s]openwebtext:   4%|4         | 335874/8013779 [00:07<02:36, 49099.84it/s]openwebtext:   4%|4         | 340785/8013779 [00:07<02:37, 48862.75it/s]openwebtext:   4%|4         | 345672/8013779 [00:07<02:37, 48655.40it/s]openwebtext:   4%|4         | 350538/8013779 [00:07<02:37, 48581.16it/s]openwebtext:   4%|4         | 355397/8013779 [00:07<02:37, 48576.21it/s]openwebtext:   4%|4         | 360255/8013779 [00:07<02:37, 48535.71it/s]openwebtext:   5%|4         | 365166/8013779 [00:08<02:37, 48703.63it/s]openwebtext:   5%|4         | 370060/8013779 [00:08<02:36, 48771.62it/s]openwebtext:   5%|4         | 375070/8013779 [00:08<02:35, 49153.86it/s]openwebtext:   5%|4         | 379986/8013779 [00:08<02:36, 48744.90it/s]openwebtext:   5%|4         | 384937/8013779 [00:08<02:35, 48972.05it/s]openwebtext:   5%|4         | 389933/8013779 [00:08<02:34, 49259.64it/s]openwebtext:   5%|4         | 394860/8013779 [00:08<02:34, 49200.23it/s]openwebtext:   5%|4         | 399799/8013779 [00:08<02:34, 49255.02it/s]openwebtext:   5%|5         | 404750/8013779 [00:08<02:34, 49329.58it/s]openwebtext:   5%|5         | 409698/8013779 [00:08<02:34, 49374.26it/s]openwebtext:   5%|5         | 414668/8013779 [00:09<02:33, 49454.85it/s]openwebtext:   5%|5         | 419614/8013779 [00:09<02:34, 49226.45it/s]openwebtext:   5%|5         | 424537/8013779 [00:09<02:35, 48955.85it/s]openwebtext:   5%|5         | 429573/8013779 [00:09<02:33, 49371.35it/s]openwebtext:   5%|5         | 434511/8013779 [00:09<02:33, 49335.73it/s]openwebtext:   5%|5         | 439550/8013779 [00:09<02:32, 49634.90it/s]openwebtext:   6%|5         | 444580/8013779 [00:09<02:31, 49822.95it/s]openwebtext:   6%|5         | 449563/8013779 [00:09<02:32, 49483.15it/s]openwebtext:   6%|5         | 454512/8013779 [00:09<02:33, 49245.32it/s]openwebtext:   6%|5         | 459523/8013779 [00:09<02:32, 49501.69it/s]openwebtext:   6%|5         | 464474/8013779 [00:10<02:34, 48895.22it/s]openwebtext:   6%|5         | 469433/8013779 [00:10<02:33, 49098.67it/s]openwebtext:   6%|5         | 474394/8013779 [00:10<02:33, 49250.11it/s]openwebtext:   6%|5         | 479389/8013779 [00:10<02:32, 49449.23it/s]openwebtext:   6%|6         | 484335/8013779 [00:10<02:32, 49381.08it/s]openwebtext:   6%|6         | 489353/8013779 [00:10<02:31, 49612.96it/s]openwebtext:   6%|6         | 494315/8013779 [00:10<02:32, 49196.75it/s]openwebtext:   6%|6         | 499236/8013779 [00:10<02:32, 49194.60it/s]openwebtext:   6%|6         | 504157/8013779 [00:10<02:33, 49062.85it/s]openwebtext:   6%|6         | 509111/8013779 [00:10<02:32, 49203.90it/s]openwebtext:   6%|6         | 514091/8013779 [00:11<02:31, 49366.28it/s]openwebtext:   6%|6         | 519071/8013779 [00:11<02:31, 49494.45it/s]openwebtext:   7%|6         | 524032/8013779 [00:11<02:31, 49526.75it/s]openwebtext:   7%|6         | 528985/8013779 [00:11<02:31, 49267.42it/s]openwebtext:   7%|6         | 533935/8013779 [00:11<02:31, 49336.59it/s]openwebtext:   7%|6         | 538914/8013779 [00:11<02:31, 49471.61it/s]openwebtext:   7%|6         | 543862/8013779 [00:11<02:31, 49327.64it/s]openwebtext:   7%|6         | 548796/8013779 [00:11<02:31, 49206.24it/s]openwebtext:   7%|6         | 553717/8013779 [00:11<02:32, 49004.45it/s]openwebtext:   7%|6         | 558666/8013779 [00:11<02:31, 49148.91it/s]openwebtext:   7%|7         | 563582/8013779 [00:12<02:32, 48860.60it/s]openwebtext:   7%|7         | 568566/8013779 [00:12<02:31, 49151.69it/s]openwebtext:   7%|7         | 573482/8013779 [00:12<02:31, 49037.17it/s]openwebtext:   7%|7         | 578563/8013779 [00:12<02:30, 49565.51it/s]openwebtext:   7%|7         | 583521/8013779 [00:12<02:30, 49499.48it/s]openwebtext:   7%|7         | 588472/8013779 [00:12<02:30, 49490.61it/s]openwebtext:   7%|7         | 593422/8013779 [00:12<02:31, 49001.85it/s]openwebtext:   7%|7         | 598349/8013779 [00:12<02:31, 49080.73it/s]openwebtext:   8%|7         | 603271/8013779 [00:12<02:30, 49121.29it/s]openwebtext:   8%|7         | 608184/8013779 [00:12<02:31, 49030.01it/s]openwebtext:   8%|7         | 613088/8013779 [00:13<02:31, 48949.87it/s]openwebtext:   8%|7         | 618035/8013779 [00:13<02:30, 49100.50it/s]openwebtext:   8%|7         | 623017/8013779 [00:13<02:29, 49304.32it/s]openwebtext:   8%|7         | 627948/8013779 [00:13<02:30, 49233.66it/s]openwebtext:   8%|7         | 632895/8013779 [00:13<02:29, 49302.21it/s]openwebtext:   8%|7         | 637826/8013779 [00:13<02:30, 49107.63it/s]openwebtext:   8%|8         | 642769/8013779 [00:13<02:29, 49202.38it/s]openwebtext:   8%|8         | 647690/8013779 [00:13<02:30, 49017.26it/s]openwebtext:   8%|8         | 652592/8013779 [00:13<02:30, 48966.89it/s]openwebtext:   8%|8         | 657489/8013779 [00:13<02:30, 48878.66it/s]openwebtext:   8%|8         | 662415/8013779 [00:14<02:30, 48989.08it/s]openwebtext:   8%|8         | 667315/8013779 [00:14<02:30, 48901.76it/s]openwebtext:   8%|8         | 672206/8013779 [00:14<02:30, 48826.30it/s]openwebtext:   8%|8         | 677089/8013779 [00:14<02:30, 48694.63it/s]openwebtext:   9%|8         | 681968/8013779 [00:14<02:30, 48721.84it/s]openwebtext:   9%|8         | 687031/8013779 [00:14<02:28, 49290.70it/s]openwebtext:   9%|8         | 691961/8013779 [00:14<02:29, 48997.65it/s]openwebtext:   9%|8         | 696974/8013779 [00:14<02:28, 49333.32it/s]openwebtext:   9%|8         | 701908/8013779 [00:14<02:28, 49194.00it/s]openwebtext:   9%|8         | 706865/8013779 [00:14<02:28, 49305.78it/s]openwebtext:   9%|8         | 711918/8013779 [00:15<02:27, 49669.90it/s]openwebtext:   9%|8         | 716912/8013779 [00:15<02:26, 49750.11it/s]openwebtext:   9%|9         | 721980/8013779 [00:15<02:25, 50025.76it/s]openwebtext:   9%|9         | 726983/8013779 [00:15<02:26, 49899.07it/s]openwebtext:   9%|9         | 731974/8013779 [00:15<02:26, 49739.10it/s]openwebtext:   9%|9         | 736949/8013779 [00:15<02:27, 49413.15it/s]openwebtext:   9%|9         | 741891/8013779 [00:15<02:27, 49204.20it/s]openwebtext:   9%|9         | 746907/8013779 [00:15<02:26, 49485.88it/s]openwebtext:   9%|9         | 751857/8013779 [00:15<02:27, 49323.02it/s]openwebtext:   9%|9         | 756854/8013779 [00:15<02:26, 49514.36it/s]openwebtext:  10%|9         | 761838/8013779 [00:16<02:26, 49609.79it/s]openwebtext:  10%|9         | 766817/8013779 [00:16<02:25, 49655.41it/s]openwebtext:  10%|9         | 771786/8013779 [00:16<02:25, 49663.61it/s]openwebtext:  10%|9         | 776793/8013779 [00:16<02:25, 49767.14it/s]openwebtext:  10%|9         | 781787/8013779 [00:16<02:25, 49818.44it/s]openwebtext:  10%|9         | 786769/8013779 [00:16<02:26, 49290.24it/s]openwebtext:  10%|9         | 791826/8013779 [00:16<02:25, 49667.92it/s]openwebtext:  10%|9         | 796795/8013779 [00:16<02:26, 49342.12it/s]openwebtext:  10%|#         | 801731/8013779 [00:16<02:26, 49322.94it/s]openwebtext:  10%|#         | 806665/8013779 [00:16<02:26, 49265.48it/s]openwebtext:  10%|#         | 811638/8013779 [00:17<02:25, 49403.85it/s]openwebtext:  10%|#         | 816579/8013779 [00:17<02:26, 49046.23it/s]openwebtext:  10%|#         | 821485/8013779 [00:17<02:27, 48870.13it/s]openwebtext:  10%|#         | 826437/8013779 [00:17<02:26, 49062.36it/s]openwebtext:  10%|#         | 831352/8013779 [00:17<02:26, 49087.68it/s]openwebtext:  10%|#         | 836340/8013779 [00:17<02:25, 49321.57it/s]openwebtext:  10%|#         | 841273/8013779 [00:17<02:26, 49019.86it/s]openwebtext:  11%|#         | 846269/8013779 [00:17<02:25, 49298.28it/s]openwebtext:  11%|#         | 851266/8013779 [00:17<02:24, 49497.68it/s]openwebtext:  11%|#         | 856217/8013779 [00:17<02:25, 49197.74it/s]openwebtext:  11%|#         | 861187/8013779 [00:18<02:24, 49344.40it/s]openwebtext:  11%|#         | 866123/8013779 [00:18<02:25, 49250.16it/s]openwebtext:  11%|#         | 871049/8013779 [00:18<02:25, 49056.69it/s]openwebtext:  11%|#         | 875969/8013779 [00:18<02:25, 49099.12it/s]openwebtext:  11%|#         | 880893/8013779 [00:18<02:25, 49140.38it/s]openwebtext:  11%|#1        | 885808/8013779 [00:18<02:25, 48892.16it/s]openwebtext:  11%|#1        | 890754/8013779 [00:18<02:25, 49061.22it/s]openwebtext:  11%|#1        | 895835/8013779 [00:18<02:23, 49583.11it/s]openwebtext:  11%|#1        | 900794/8013779 [00:18<02:24, 49355.45it/s]openwebtext:  11%|#1        | 905764/8013779 [00:18<02:23, 49455.83it/s]openwebtext:  11%|#1        | 910710/8013779 [00:19<02:24, 49296.40it/s]openwebtext:  11%|#1        | 915640/8013779 [00:19<02:24, 49279.22it/s]openwebtext:  11%|#1        | 920569/8013779 [00:19<02:23, 49281.37it/s]openwebtext:  12%|#1        | 925536/8013779 [00:19<02:23, 49397.18it/s]openwebtext:  12%|#1        | 930476/8013779 [00:19<02:24, 49150.89it/s]openwebtext:  12%|#1        | 935392/8013779 [00:19<02:24, 49005.99it/s]openwebtext:  12%|#1        | 940343/8013779 [00:19<02:23, 49154.91it/s]openwebtext:  12%|#1        | 945260/8013779 [00:19<02:23, 49156.18it/s]openwebtext:  12%|#1        | 950176/8013779 [00:19<02:24, 49049.68it/s]openwebtext:  12%|#1        | 955235/8013779 [00:19<02:22, 49507.94it/s]openwebtext:  12%|#1        | 960187/8013779 [00:20<02:23, 49260.57it/s]openwebtext:  12%|#2        | 965114/8013779 [00:20<02:23, 48953.52it/s]openwebtext:  12%|#2        | 970055/8013779 [00:20<02:23, 49088.32it/s]openwebtext:  12%|#2        | 975004/8013779 [00:20<02:23, 49205.42it/s]openwebtext:  12%|#2        | 979961/8013779 [00:20<02:22, 49310.12it/s]openwebtext:  12%|#2        | 984983/8013779 [00:20<02:21, 49581.71it/s]openwebtext:  12%|#2        | 989942/8013779 [00:20<02:21, 49472.44it/s]openwebtext:  12%|#2        | 994941/8013779 [00:20<02:21, 49624.21it/s]openwebtext:  12%|#2        | 999904/8013779 [00:20<02:21, 49551.62it/s]openwebtext:  13%|#2        | 1004860/8013779 [00:20<02:22, 49189.35it/s]openwebtext:  13%|#2        | 1009784/8013779 [00:21<02:22, 49203.37it/s]openwebtext:  13%|#2        | 1014705/8013779 [00:21<02:22, 49175.61it/s]openwebtext:  13%|#2        | 1019623/8013779 [00:21<02:24, 48454.59it/s]openwebtext:  13%|#2        | 1024471/8013779 [00:21<02:32, 45716.42it/s]openwebtext:  13%|#2        | 1029335/8013779 [00:21<02:30, 46548.59it/s]openwebtext:  13%|#2        | 1034298/8013779 [00:21<02:27, 47439.40it/s]openwebtext:  13%|#2        | 1039209/8013779 [00:21<02:25, 47906.24it/s]openwebtext:  13%|#3        | 1044235/8013779 [00:21<02:23, 48597.83it/s]openwebtext:  13%|#3        | 1049122/8013779 [00:21<02:23, 48676.47it/s]openwebtext:  13%|#3        | 1054116/8013779 [00:22<02:21, 49047.84it/s]openwebtext:  13%|#3        | 1059033/8013779 [00:22<02:21, 49082.50it/s]openwebtext:  13%|#3        | 1063946/8013779 [00:22<02:21, 49004.16it/s]openwebtext:  13%|#3        | 1068893/8013779 [00:22<02:21, 49140.37it/s]openwebtext:  13%|#3        | 1073840/8013779 [00:22<02:20, 49238.01it/s]openwebtext:  13%|#3        | 1078791/8013779 [00:22<02:20, 49319.05it/s]openwebtext:  14%|#3        | 1083725/8013779 [00:22<02:21, 49144.91it/s]openwebtext:  14%|#3        | 1088697/8013779 [00:22<02:20, 49314.85it/s]openwebtext:  14%|#3        | 1093630/8013779 [00:22<02:20, 49290.46it/s]openwebtext:  14%|#3        | 1098595/8013779 [00:22<02:19, 49395.42it/s]openwebtext:  14%|#3        | 1103571/8013779 [00:23<02:19, 49503.15it/s]openwebtext:  14%|#3        | 1108522/8013779 [00:23<02:20, 49118.46it/s]openwebtext:  14%|#3        | 1113585/8013779 [00:23<02:19, 49568.11it/s]openwebtext:  14%|#3        | 1118598/8013779 [00:23<02:18, 49733.18it/s]openwebtext:  14%|#4        | 1123572/8013779 [00:23<02:19, 49534.59it/s]openwebtext:  14%|#4        | 1128527/8013779 [00:23<02:19, 49469.14it/s]openwebtext:  14%|#4        | 1133475/8013779 [00:23<02:19, 49196.16it/s]openwebtext:  14%|#4        | 1138398/8013779 [00:23<02:19, 49205.83it/s]openwebtext:  14%|#4        | 1143322/8013779 [00:23<02:19, 49214.47it/s]openwebtext:  14%|#4        | 1148244/8013779 [00:23<02:20, 48956.91it/s]openwebtext:  14%|#4        | 1153141/8013779 [00:24<02:20, 48945.34it/s]openwebtext:  14%|#4        | 1158036/8013779 [00:24<02:20, 48842.63it/s]openwebtext:  15%|#4        | 1162938/8013779 [00:24<02:20, 48894.84it/s]openwebtext:  15%|#4        | 1167828/8013779 [00:24<02:21, 48520.05it/s]openwebtext:  15%|#4        | 1172813/8013779 [00:24<02:19, 48915.18it/s]openwebtext:  15%|#4        | 1177725/8013779 [00:24<02:19, 48975.06it/s]openwebtext:  15%|#4        | 1182624/8013779 [00:24<02:19, 48940.79it/s]openwebtext:  15%|#4        | 1187548/8013779 [00:24<02:19, 49029.86it/s]openwebtext:  15%|#4        | 1192452/8013779 [00:24<02:19, 48882.49it/s]openwebtext:  15%|#4        | 1197341/8013779 [00:24<02:19, 48833.07it/s]openwebtext:  15%|#5        | 1202273/8013779 [00:25<02:19, 48978.15it/s]openwebtext:  15%|#5        | 1207249/8013779 [00:25<02:18, 49211.18it/s]openwebtext:  15%|#5        | 1212171/8013779 [00:25<02:19, 48931.17it/s]openwebtext:  15%|#5        | 1217218/8013779 [00:25<02:17, 49385.73it/s]openwebtext:  15%|#5        | 1222189/8013779 [00:25<02:17, 49481.61it/s]openwebtext:  15%|#5        | 1227162/8013779 [00:25<02:16, 49555.38it/s]openwebtext:  15%|#5        | 1232118/8013779 [00:25<02:18, 49097.93it/s]openwebtext:  15%|#5        | 1237115/8013779 [00:25<02:17, 49354.69it/s]openwebtext:  15%|#5        | 1242052/8013779 [00:25<02:17, 49180.75it/s]openwebtext:  16%|#5        | 1246998/8013779 [00:25<02:17, 49263.06it/s]openwebtext:  16%|#5        | 1251925/8013779 [00:26<02:17, 49151.61it/s]openwebtext:  16%|#5        | 1256863/8013779 [00:26<02:17, 49219.47it/s]openwebtext:  16%|#5        | 1261786/8013779 [00:26<02:17, 49061.09it/s]openwebtext:  16%|#5        | 1266776/8013779 [00:26<02:16, 49306.80it/s]openwebtext:  16%|#5        | 1271707/8013779 [00:26<02:16, 49232.00it/s]openwebtext:  16%|#5        | 1276631/8013779 [00:26<02:17, 48995.62it/s]openwebtext:  16%|#5        | 1281598/8013779 [00:26<02:16, 49195.66it/s]openwebtext:  16%|#6        | 1286541/8013779 [00:26<02:16, 49265.09it/s]openwebtext:  16%|#6        | 1291468/8013779 [00:26<02:16, 49250.07it/s]openwebtext:  16%|#6        | 1296448/8013779 [00:26<02:15, 49414.34it/s]openwebtext:  16%|#6        | 1301390/8013779 [00:27<02:16, 49147.76it/s]openwebtext:  16%|#6        | 1306306/8013779 [00:27<02:17, 48667.55it/s]openwebtext:  16%|#6        | 1311175/8013779 [00:27<02:17, 48671.51it/s]openwebtext:  16%|#6        | 1316136/8013779 [00:27<02:16, 48950.08it/s]openwebtext:  16%|#6        | 1321057/8013779 [00:27<02:16, 49024.53it/s]openwebtext:  17%|#6        | 1326076/8013779 [00:27<02:15, 49369.32it/s]openwebtext:  17%|#6        | 1331014/8013779 [00:27<02:15, 49329.11it/s]openwebtext:  17%|#6        | 1336026/8013779 [00:27<02:14, 49562.87it/s]openwebtext:  17%|#6        | 1340983/8013779 [00:27<02:14, 49515.03it/s]openwebtext:  17%|#6        | 1345935/8013779 [00:27<02:15, 49280.79it/s]openwebtext:  17%|#6        | 1350864/8013779 [00:28<02:15, 49279.10it/s]openwebtext:  17%|#6        | 1355793/8013779 [00:28<02:15, 49189.13it/s]openwebtext:  17%|#6        | 1360897/8013779 [00:28<02:13, 49731.92it/s]openwebtext:  17%|#7        | 1365871/8013779 [00:28<02:14, 49378.39it/s]openwebtext:  17%|#7        | 1370822/8013779 [00:28<02:14, 49416.74it/s]openwebtext:  17%|#7        | 1375765/8013779 [00:28<02:14, 49401.48it/s]openwebtext:  17%|#7        | 1380706/8013779 [00:28<02:14, 49301.98it/s]openwebtext:  17%|#7        | 1385727/8013779 [00:28<02:13, 49572.10it/s]openwebtext:  17%|#7        | 1390685/8013779 [00:28<02:14, 49340.04it/s]openwebtext:  17%|#7        | 1395620/8013779 [00:28<02:14, 49090.44it/s]openwebtext:  17%|#7        | 1400532/8013779 [00:29<02:14, 49098.18it/s]openwebtext:  18%|#7        | 1405443/8013779 [00:29<02:15, 48782.78it/s]openwebtext:  18%|#7        | 1410322/8013779 [00:29<02:15, 48674.75it/s]openwebtext:  18%|#7        | 1415220/8013779 [00:29<02:15, 48764.67it/s]openwebtext:  18%|#7        | 1420285/8013779 [00:29<02:13, 49324.96it/s]openwebtext:  18%|#7        | 1425250/8013779 [00:29<02:13, 49420.16it/s]openwebtext:  18%|#7        | 1430259/8013779 [00:29<02:12, 49618.38it/s]openwebtext:  18%|#7        | 1435222/8013779 [00:29<02:13, 49452.44it/s]openwebtext:  18%|#7        | 1440168/8013779 [00:29<02:13, 49165.80it/s]openwebtext:  18%|#8        | 1445086/8013779 [00:29<02:15, 48655.52it/s]openwebtext:  18%|#8        | 1449962/8013779 [00:30<02:14, 48685.50it/s]openwebtext:  18%|#8        | 1454917/8013779 [00:30<02:14, 48940.73it/s]openwebtext:  18%|#8        | 1459812/8013779 [00:30<02:14, 48787.73it/s]openwebtext:  18%|#8        | 1464692/8013779 [00:30<02:14, 48771.85it/s]openwebtext:  18%|#8        | 1469570/8013779 [00:30<02:15, 48240.35it/s]openwebtext:  18%|#8        | 1474509/8013779 [00:30<02:14, 48581.22it/s]openwebtext:  18%|#8        | 1479410/8013779 [00:30<02:14, 48707.21it/s]openwebtext:  19%|#8        | 1484294/8013779 [00:30<02:13, 48742.82it/s]openwebtext:  19%|#8        | 1489286/8013779 [00:30<02:12, 49086.75it/s]openwebtext:  19%|#8        | 1494225/8013779 [00:30<02:12, 49176.92it/s]openwebtext:  19%|#8        | 1499144/8013779 [00:31<02:12, 49124.88it/s]openwebtext:  19%|#8        | 1504057/8013779 [00:31<02:14, 48552.81it/s]openwebtext:  19%|#8        | 1508945/8013779 [00:31<02:13, 48647.06it/s]openwebtext:  19%|#8        | 1513873/8013779 [00:31<02:13, 48833.22it/s]openwebtext:  19%|#8        | 1518806/8013779 [00:31<02:12, 48980.99it/s]openwebtext:  19%|#9        | 1523705/8013779 [00:31<02:13, 48787.21it/s]openwebtext:  19%|#9        | 1528733/8013779 [00:31<02:11, 49232.28it/s]openwebtext:  19%|#9        | 1533657/8013779 [00:31<02:12, 48945.89it/s]openwebtext:  19%|#9        | 1538698/8013779 [00:31<02:11, 49380.77it/s]openwebtext:  19%|#9        | 1543637/8013779 [00:31<02:12, 48918.97it/s]openwebtext:  19%|#9        | 1548544/8013779 [00:32<02:12, 48963.40it/s]openwebtext:  19%|#9        | 1553442/8013779 [00:32<02:12, 48580.06it/s]openwebtext:  19%|#9        | 1558415/8013779 [00:32<02:11, 48920.46it/s]openwebtext:  20%|#9        | 1563369/8013779 [00:32<02:11, 49103.58it/s]openwebtext:  20%|#9        | 1568281/8013779 [00:32<02:12, 48828.18it/s]openwebtext:  20%|#9        | 1573190/8013779 [00:32<02:11, 48905.90it/s]openwebtext:  20%|#9        | 1578082/8013779 [00:32<02:11, 48827.55it/s]openwebtext:  20%|#9        | 1583045/8013779 [00:32<02:11, 49059.53it/s]openwebtext:  20%|#9        | 1587952/8013779 [00:32<02:11, 48963.95it/s]openwebtext:  20%|#9        | 1592849/8013779 [00:32<02:11, 48888.59it/s]openwebtext:  20%|#9        | 1597754/8013779 [00:33<02:11, 48931.30it/s]openwebtext:  20%|#9        | 1602648/8013779 [00:33<02:11, 48751.15it/s]openwebtext:  20%|##        | 1607524/8013779 [00:33<02:11, 48634.10it/s]openwebtext:  20%|##        | 1612388/8013779 [00:33<02:11, 48589.15it/s]openwebtext:  20%|##        | 1617253/8013779 [00:33<02:11, 48605.09it/s]openwebtext:  20%|##        | 1622155/8013779 [00:33<02:11, 48727.62it/s]openwebtext:  20%|##        | 1627028/8013779 [00:33<02:11, 48644.29it/s]openwebtext:  20%|##        | 1631896/8013779 [00:33<02:11, 48651.03it/s]openwebtext:  20%|##        | 1636762/8013779 [00:33<02:11, 48508.35it/s]openwebtext:  20%|##        | 1641705/8013779 [00:33<02:10, 48779.36it/s]openwebtext:  21%|##        | 1646584/8013779 [00:34<02:11, 48556.60it/s]openwebtext:  21%|##        | 1651482/8013779 [00:34<02:10, 48679.44it/s]openwebtext:  21%|##        | 1656498/8013779 [00:34<02:09, 49119.67it/s]openwebtext:  21%|##        | 1661489/8013779 [00:34<02:08, 49352.73it/s]openwebtext:  21%|##        | 1666425/8013779 [00:34<02:09, 49027.81it/s]openwebtext:  21%|##        | 1671329/8013779 [00:34<02:09, 48991.37it/s]openwebtext:  21%|##        | 1676247/8013779 [00:34<02:09, 49046.83it/s]openwebtext:  21%|##        | 1681153/8013779 [00:34<02:09, 48922.82it/s]openwebtext:  21%|##1       | 1686063/8013779 [00:34<02:09, 48975.00it/s]openwebtext:  21%|##1       | 1691027/8013779 [00:34<02:08, 49167.52it/s]openwebtext:  21%|##1       | 1695962/8013779 [00:35<02:08, 49219.28it/s]openwebtext:  21%|##1       | 1700885/8013779 [00:35<02:08, 49099.22it/s]openwebtext:  21%|##1       | 1705827/8013779 [00:35<02:08, 49194.39it/s]openwebtext:  21%|##1       | 1710793/8013779 [00:35<02:07, 49332.15it/s]openwebtext:  21%|##1       | 1715727/8013779 [00:35<02:08, 49087.73it/s]openwebtext:  21%|##1       | 1720637/8013779 [00:35<02:08, 48971.94it/s]openwebtext:  22%|##1       | 1725535/8013779 [00:35<02:08, 48943.63it/s]openwebtext:  22%|##1       | 1730477/8013779 [00:35<02:08, 49085.24it/s]openwebtext:  22%|##1       | 1735433/8013779 [00:35<02:07, 49225.08it/s]openwebtext:  22%|##1       | 1740356/8013779 [00:36<02:07, 49198.09it/s]openwebtext:  22%|##1       | 1745299/8013779 [00:36<02:07, 49265.65it/s]openwebtext:  22%|##1       | 1750292/8013779 [00:36<02:06, 49464.01it/s]openwebtext:  22%|##1       | 1755239/8013779 [00:36<02:06, 49408.52it/s]openwebtext:  22%|##1       | 1760180/8013779 [00:36<02:06, 49328.26it/s]openwebtext:  22%|##2       | 1765151/8013779 [00:36<02:06, 49441.53it/s]openwebtext:  22%|##2       | 1770154/8013779 [00:36<02:05, 49615.72it/s]openwebtext:  22%|##2       | 1775116/8013779 [00:36<02:06, 49381.72it/s]openwebtext:  22%|##2       | 1780055/8013779 [00:36<02:06, 49184.58it/s]openwebtext:  22%|##2       | 1785127/8013779 [00:36<02:05, 49631.16it/s]openwebtext:  22%|##2       | 1790091/8013779 [00:37<02:06, 49253.90it/s]openwebtext:  22%|##2       | 1795028/8013779 [00:37<02:06, 49288.11it/s]openwebtext:  22%|##2       | 1799958/8013779 [00:37<02:06, 49146.32it/s]openwebtext:  23%|##2       | 1804952/8013779 [00:37<02:05, 49381.43it/s]openwebtext:  23%|##2       | 1809891/8013779 [00:37<02:06, 49154.54it/s]openwebtext:  23%|##2       | 1814807/8013779 [00:37<02:07, 48666.25it/s]openwebtext:  23%|##2       | 1819675/8013779 [00:37<02:07, 48639.63it/s]openwebtext:  23%|##2       | 1824590/8013779 [00:37<02:06, 48790.49it/s]openwebtext:  23%|##2       | 1829470/8013779 [00:37<02:07, 48572.52it/s]openwebtext:  23%|##2       | 1834482/8013779 [00:37<02:06, 49029.76it/s]openwebtext:  23%|##2       | 1839541/8013779 [00:38<02:04, 49493.83it/s]openwebtext:  23%|##3       | 1844511/8013779 [00:38<02:04, 49553.49it/s]openwebtext:  23%|##3       | 1849467/8013779 [00:38<02:04, 49497.15it/s]openwebtext:  23%|##3       | 1854441/8013779 [00:38<02:04, 49567.99it/s]openwebtext:  23%|##3       | 1859399/8013779 [00:38<02:04, 49568.52it/s]openwebtext:  23%|##3       | 1864398/8013779 [00:38<02:03, 49693.42it/s]openwebtext:  23%|##3       | 1869368/8013779 [00:38<02:04, 49501.85it/s]openwebtext:  23%|##3       | 1874319/8013779 [00:38<02:04, 49486.24it/s]openwebtext:  23%|##3       | 1879268/8013779 [00:38<02:04, 49426.21it/s]openwebtext:  24%|##3       | 1884211/8013779 [00:38<02:04, 49257.54it/s]openwebtext:  24%|##3       | 1889137/8013779 [00:39<02:05, 48991.86it/s]openwebtext:  24%|##3       | 1894037/8013779 [00:39<02:05, 48953.48it/s]openwebtext:  24%|##3       | 1898991/8013779 [00:39<02:04, 49128.26it/s]openwebtext:  24%|##3       | 1903905/8013779 [00:39<02:04, 48926.99it/s]openwebtext:  24%|##3       | 1908969/8013779 [00:39<02:03, 49436.86it/s]openwebtext:  24%|##3       | 1913914/8013779 [00:39<02:04, 49179.59it/s]openwebtext:  24%|##3       | 1918833/8013779 [00:39<02:05, 48749.86it/s]openwebtext:  24%|##4       | 1923749/8013779 [00:39<02:04, 48865.24it/s]openwebtext:  24%|##4       | 1928712/8013779 [00:39<02:03, 49092.11it/s]openwebtext:  24%|##4       | 1933716/8013779 [00:39<02:03, 49373.78it/s]openwebtext:  24%|##4       | 1938655/8013779 [00:40<02:03, 49161.69it/s]openwebtext:  24%|##4       | 1943634/8013779 [00:40<02:03, 49348.10it/s]openwebtext:  24%|##4       | 1948570/8013779 [00:40<02:03, 49137.69it/s]openwebtext:  24%|##4       | 1953485/8013779 [00:40<02:03, 49019.27it/s]openwebtext:  24%|##4       | 1958414/8013779 [00:40<02:03, 49095.00it/s]openwebtext:  24%|##4       | 1963324/8013779 [00:40<02:03, 49023.18it/s]openwebtext:  25%|##4       | 1968227/8013779 [00:40<02:03, 48998.60it/s]openwebtext:  25%|##4       | 1973127/8013779 [00:40<02:03, 48981.95it/s]openwebtext:  25%|##4       | 1978123/8013779 [00:40<02:02, 49270.90it/s]openwebtext:  25%|##4       | 1983051/8013779 [00:40<02:03, 49028.53it/s]openwebtext:  25%|##4       | 1988039/8013779 [00:41<02:02, 49280.85it/s]openwebtext:  25%|##4       | 1992996/8013779 [00:41<02:01, 49365.49it/s]openwebtext:  25%|##4       | 1997958/8013779 [00:41<02:01, 49439.95it/s]openwebtext:  25%|##4       | 2002903/8013779 [00:41<02:01, 49283.17it/s]openwebtext:  25%|##5       | 2007832/8013779 [00:41<02:02, 48987.72it/s]openwebtext:  25%|##5       | 2012732/8013779 [00:41<02:03, 48761.38it/s]openwebtext:  25%|##5       | 2017609/8013779 [00:41<02:03, 48746.25it/s]openwebtext:  25%|##5       | 2022689/8013779 [00:41<02:01, 49355.68it/s]openwebtext:  25%|##5       | 2027642/8013779 [00:41<02:01, 49404.50it/s]openwebtext:  25%|##5       | 2032583/8013779 [00:41<02:01, 49397.35it/s]openwebtext:  25%|##5       | 2037529/8013779 [00:42<02:00, 49406.35it/s]openwebtext:  25%|##5       | 2042470/8013779 [00:42<02:01, 49335.98it/s]openwebtext:  26%|##5       | 2047404/8013779 [00:42<02:01, 49266.10it/s]openwebtext:  26%|##5       | 2052331/8013779 [00:42<02:01, 49153.24it/s]openwebtext:  26%|##5       | 2057247/8013779 [00:42<02:02, 48783.13it/s]openwebtext:  26%|##5       | 2062126/8013779 [00:42<02:02, 48675.98it/s]openwebtext:  26%|##5       | 2066994/8013779 [00:42<02:02, 48544.06it/s]openwebtext:  26%|##5       | 2071849/8013779 [00:42<02:02, 48507.42it/s]openwebtext:  26%|##5       | 2076712/8013779 [00:42<02:02, 48540.98it/s]openwebtext:  26%|##5       | 2081568/8013779 [00:42<02:02, 48545.26it/s]openwebtext:  26%|##6       | 2086431/8013779 [00:43<02:02, 48563.66it/s]openwebtext:  26%|##6       | 2091339/8013779 [00:43<02:01, 48717.96it/s]openwebtext:  26%|##6       | 2096315/8013779 [00:43<02:00, 49011.46it/s]openwebtext:  26%|##6       | 2101274/8013779 [00:43<02:00, 49184.23it/s]openwebtext:  26%|##6       | 2106193/8013779 [00:43<02:00, 48862.24it/s]openwebtext:  26%|##6       | 2111080/8013779 [00:43<02:01, 48778.91it/s]openwebtext:  26%|##6       | 2115964/8013779 [00:43<02:00, 48794.70it/s]openwebtext:  26%|##6       | 2120928/8013779 [00:43<02:00, 49045.68it/s]openwebtext:  27%|##6       | 2125876/8013779 [00:43<01:59, 49173.49it/s]openwebtext:  27%|##6       | 2130803/8013779 [00:43<01:59, 49201.78it/s]openwebtext:  27%|##6       | 2135770/8013779 [00:44<01:59, 49340.89it/s]openwebtext:  27%|##6       | 2140705/8013779 [00:44<01:59, 49037.87it/s]openwebtext:  27%|##6       | 2145610/8013779 [00:44<02:00, 48749.58it/s]openwebtext:  27%|##6       | 2150568/8013779 [00:44<01:59, 48994.24it/s]openwebtext:  27%|##6       | 2155469/8013779 [00:44<01:59, 48959.29it/s]openwebtext:  27%|##6       | 2160525/8013779 [00:44<01:58, 49436.58it/s]openwebtext:  27%|##7       | 2165470/8013779 [00:44<01:58, 49248.52it/s]openwebtext:  27%|##7       | 2170396/8013779 [00:44<01:58, 49218.71it/s]openwebtext:  27%|##7       | 2175319/8013779 [00:44<01:58, 49214.32it/s]openwebtext:  27%|##7       | 2180241/8013779 [00:44<01:59, 48994.55it/s]openwebtext:  27%|##7       | 2185141/8013779 [00:45<01:59, 48797.75it/s]openwebtext:  27%|##7       | 2190043/8013779 [00:45<01:59, 48858.24it/s]openwebtext:  27%|##7       | 2194930/8013779 [00:45<01:59, 48813.81it/s]openwebtext:  27%|##7       | 2199883/8013779 [00:45<01:58, 49025.78it/s]openwebtext:  28%|##7       | 2204886/8013779 [00:45<01:57, 49325.91it/s]openwebtext:  28%|##7       | 2209850/8013779 [00:45<01:57, 49416.65it/s]openwebtext:  28%|##7       | 2214817/8013779 [00:45<01:57, 49492.14it/s]openwebtext:  28%|##7       | 2219767/8013779 [00:45<01:57, 49224.87it/s]openwebtext:  28%|##7       | 2224690/8013779 [00:45<01:57, 49189.50it/s]openwebtext:  28%|##7       | 2229610/8013779 [00:45<01:57, 49057.85it/s]openwebtext:  28%|##7       | 2234517/8013779 [00:46<01:58, 48674.71it/s]openwebtext:  28%|##7       | 2239468/8013779 [00:46<01:58, 48922.93it/s]openwebtext:  28%|##8       | 2244370/8013779 [00:46<01:57, 48950.84it/s]openwebtext:  28%|##8       | 2249266/8013779 [00:46<01:59, 48427.52it/s]openwebtext:  28%|##8       | 2254111/8013779 [00:46<01:58, 48401.25it/s]openwebtext:  28%|##8       | 2259044/8013779 [00:46<01:58, 48677.35it/s]openwebtext:  28%|##8       | 2263949/8013779 [00:46<01:57, 48787.88it/s]openwebtext:  28%|##8       | 2268829/8013779 [00:46<01:57, 48760.43it/s]openwebtext:  28%|##8       | 2273706/8013779 [00:46<01:58, 48523.79it/s]openwebtext:  28%|##8       | 2278579/8013779 [00:46<01:58, 48574.67it/s]openwebtext:  28%|##8       | 2283581/8013779 [00:47<01:56, 49003.32it/s]openwebtext:  29%|##8       | 2288482/8013779 [00:47<01:57, 48818.65it/s]openwebtext:  29%|##8       | 2293398/8013779 [00:47<01:56, 48917.49it/s]openwebtext:  29%|##8       | 2298403/8013779 [00:47<01:56, 49255.41it/s]openwebtext:  29%|##8       | 2303333/8013779 [00:47<01:55, 49267.47it/s]openwebtext:  29%|##8       | 2308332/8013779 [00:47<01:55, 49483.67it/s]openwebtext:  29%|##8       | 2313281/8013779 [00:47<01:56, 48965.47it/s]openwebtext:  29%|##8       | 2318179/8013779 [00:47<01:58, 48162.60it/s]openwebtext:  29%|##8       | 2323079/8013779 [00:47<01:57, 48408.50it/s]openwebtext:  29%|##9       | 2327954/8013779 [00:47<01:57, 48483.37it/s]openwebtext:  29%|##9       | 2332822/8013779 [00:48<01:57, 48541.36it/s]openwebtext:  29%|##9       | 2337678/8013779 [00:48<01:57, 48291.26it/s]openwebtext:  29%|##9       | 2342564/8013779 [00:48<01:57, 48458.76it/s]openwebtext:  29%|##9       | 2347489/8013779 [00:48<01:56, 48693.16it/s]openwebtext:  29%|##9       | 2352360/8013779 [00:48<01:56, 48501.99it/s]openwebtext:  29%|##9       | 2357254/8013779 [00:48<01:56, 48632.04it/s]openwebtext:  29%|##9       | 2362185/8013779 [00:48<01:55, 48828.48it/s]openwebtext:  30%|##9       | 2367243/8013779 [00:48<01:54, 49346.22it/s]openwebtext:  30%|##9       | 2372179/8013779 [00:48<01:54, 49112.83it/s]openwebtext:  30%|##9       | 2377091/8013779 [00:48<01:54, 49050.43it/s]openwebtext:  30%|##9       | 2382181/8013779 [00:49<01:53, 49600.20it/s]openwebtext:  30%|##9       | 2387142/8013779 [00:49<01:53, 49497.37it/s]openwebtext:  30%|##9       | 2392093/8013779 [00:49<01:55, 48625.91it/s]openwebtext:  30%|##9       | 2397192/8013779 [00:49<01:53, 49323.25it/s]openwebtext:  30%|##9       | 2402128/8013779 [00:49<01:54, 49212.17it/s]openwebtext:  30%|###       | 2407052/8013779 [00:49<01:54, 49179.47it/s]openwebtext:  30%|###       | 2411972/8013779 [00:49<01:54, 49095.84it/s]openwebtext:  30%|###       | 2416889/8013779 [00:49<01:53, 49116.43it/s]
+=== STAGE1 REPORT ===
+dataset: openwebtext
+timestamp: 2026-03-24 12:29:06
+processed: 1404248
+non_text: 0
+norm_fail: 0
+quality: 167569
+lang_low: 19297
+toxic: 823623
+====================
+
+[RESOURCE] STAGE1-openwebtext | CPU=12.9% MEM=13.0%
+[openwebtext] progress=30.20% saved=2420000 speed=28139.53 docs/sec
+[openwebtext] 0.78% | 13,957,025/1,800,000,000 tokens | 279,683 tok/sec | ETA 1.77h | Finish 2026-03-24 14:15:31 (KST)
+openwebtext:  30%|###       | 2416889/8013779 [00:59<01:53, 49116.43it/s]Process Process-52:
+Process Process-18:
+Process Process-10:
+Process Process-2:
+Process Process-38:
+Process Process-54:
+Process Process-12:
+Process Process-3:
+Process Process-11:
+Process Process-8:
+Process Process-24:
+Process Process-51:
+Process Process-5:
+Process Process-7:
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 52, in toxic_worker
+    item = toxic_queue.get(timeout=0.1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 108, in get
+    if not self._rlock.acquire(block, timeout):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 52, in toxic_worker
+    item = toxic_queue.get(timeout=0.1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 113, in get
+    if not self._poll(timeout):
+           ^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 257, in poll
+    return self._poll(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 440, in _poll
+    r = wait([self], timeout)
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 1136, in wait
+    ready = selector.select(timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+  File "/usr/lib/python3.12/selectors.py", line 415, in select
+    fd_event_list = self._selector.poll(timeout)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 103, in get
+    res = self._recv_bytes()
+          ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 216, in recv_bytes
+    buf = self._recv_bytes(maxlength)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 430, in _recv_bytes
+    buf = self._recv(4)
+          ^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/connection.py", line 395, in _recv
+    chunk = read(handle, remaining)
+            ^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Process Process-48:
+Process Process-9:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Process Process-19:
+Process Process-25:
+Process Process-6:
+Process Process-21:
+Process Process-39:
+Process Process-17:
+Process Process-40:
+Process Process-31:
+Process Process-1:
+Process Process-36:
+Process Process-23:
+openwebtext:  30%|###       | 2421051/8013779 [30:34<1:10:37, 1319.71it/s]
+Process Process-42:
+Process Process-33:
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 52, in toxic_worker
+    item = toxic_queue.get(timeout=0.1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 108, in get
+    if not self._rlock.acquire(block, timeout):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Traceback (most recent call last):
+KeyboardInterrupt
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+KeyboardInterrupt
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Process Process-29:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Process Process-13:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Process Process-22:
+Process Process-16:
+Process Process-14:
+Process Process-35:
+Process Process-50:
+Process Process-47:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Process Process-49:
+Process Process-45:
+Process Process-41:
+Process Process-28:
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+KeyboardInterrupt
+Process Process-37:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Process Process-43:
+Process Process-34:
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+KeyboardInterrupt
+Process Process-32:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Process Process-15:
+Process Process-30:
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Process Process-20:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Process Process-53:
+Process Process-44:
+Process Process-27:
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+KeyboardInterrupt
+KeyboardInterrupt
+Process Process-26:
+Process Process-4:
+Process Process-46:
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 52, in toxic_worker
+    item = toxic_queue.get(timeout=0.1)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 108, in get
+    if not self._rlock.acquire(block, timeout):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 176, in worker
+    rid, is_toxic = result_queue.get()
+                    ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/queues.py", line 102, in get
+    with self._rlock:
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/multiprocessing/synchronize.py", line 95, in __enter__
+    return self._semlock.__enter__()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+KeyboardInterrupt

@@ -1,5 +1,13 @@
 {
-  "round": 0,
-  "stage": "normalizer",
-  "quota": null
+  "round": 1,
+  "stage": null,
+  "quota": {
+    "domain_tokens": {
+      "english": 3723508390,
+      "science": 308366671,
+      "korean": 847231503,
+      "code": 185772963
+    },
+    "total_tokens": 5064879527
+  }
 }

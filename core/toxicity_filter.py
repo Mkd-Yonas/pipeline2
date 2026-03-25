@@ -1,41 +1,89 @@
-from better_profanity import profanity
-from detoxify import Detoxify
-import random
+
+import re
+
+
+# ─────────────────────────────────────────
+# PII 패턴 (Stage H)
+# ─────────────────────────────────────────
+PII_PATTERNS = {
+    "korean_resident_num": re.compile(r"\d{6}-[1-4]\d{6}"),
+    "korean_phone":        re.compile(r"01[016789]-\d{3,4}-\d{4}"),
+    "email":               re.compile(r"[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"),
+    "credit_card":         re.compile(r"\d{4}[-\s]\d{4}[-\s]\d{4}[-\s]\d{4}"),
+}
+
+
+# ─────────────────────────────────────────
+# Toxic 패턴 (Stage H)
+# ─────────────────────────────────────────
+TOXIC_PATTERNS = [
+    re.compile(r"(스팸|광고|클릭하세요|무료체험|대출|카지노|도박)", re.IGNORECASE),
+    re.compile(r"(click here|buy now|free money|casino|poker|gambling)", re.IGNORECASE),
+    re.compile(r"(.)\1{20,}")
+]
+
+
+def remove_pii(text):
+    # 주민번호 → 문서 제거
+    if PII_PATTERNS["korean_resident_num"].search(text):
+        return None
+
+    # 카드번호 → 문서 제거
+    if PII_PATTERNS["credit_card"].search(text):
+        return None
+
+    # 전화번호 → 마스킹
+    text = PII_PATTERNS["korean_phone"].sub("[PHONE]", text)
+
+    # 이메일 → 마스킹
+    text = PII_PATTERNS["email"].sub("[EMAIL]", text)
+
+    return text
+
+
+def is_toxic(text):
+    for pattern in TOXIC_PATTERNS:
+        if pattern.search(text):
+            return True
+    return False
 
 
 class ToxicFilter:
-    def __init__(self, sample_rate=0.05, max_length=512):
-        profanity.load_censor_words()
-
-        self.model = Detoxify("original")
-
-        self.sample_rate = sample_rate   # 5%만 검사
-        self.max_length = max_length     # 길이 제한
-
+    def __init__(self, sample_rate=0.0, max_length=512):
+        # 인터페이스 유지용 (실제로 안 씀)
+        self.sample_rate = sample_rate
+        self.max_length = max_length
 
     def badword_filter(self, text):
-
-        return profanity.contains_profanity(text)
-
+        # 사용 안 하지만 인터페이스 유지
+        return False
 
     def toxicity_filter(self, text, threshold=0.9):
+        """
+        기존 인터페이스 유지:
+        return (is_toxic, score)
+        """
 
-        # 0. cheap filter 먼저
-        if not self.badword_filter(text):
+        if not text:
             return False, 0.0
 
-        # 1. 샘플링
-        if random.random() > self.sample_rate:
-            return False, 0.0
-
-        # 2. 길이 제한
         text = text[:self.max_length]
 
-        # 3. 모델
-        score = self.model.predict(text)
-        toxicity_score = score["toxicity"]
+        # 1. toxic 검사
+        if is_toxic(text):
+            return True, 1.0
 
-        return toxicity_score > threshold, toxicity_score
+        # 2. PII 검사
+        cleaned = remove_pii(text)
+        if cleaned is None:
+            return True, 1.0
+
+        return False, 0.0
+
+
+
+
+
 
 # from better_profanity import profanity
 # import random

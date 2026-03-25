@@ -1,106 +1,74 @@
+
 import re
 import trafilatura
-from simhash import Simhash, SimhashIndex
-from collections import Counter
-import math
 
-BOILERPLATE_PHRASES = [
-            "accept cookies",
-            "cookie policy",
-            "privacy policy",
-            "terms of service",
-            "all rights reserved",
-            "buy now", "limited offer", "click here",
-            "free trial", "earn money", "work from home"
-        ]
+
+# ─────────────────────────────────────────
+# 선임 패턴
+# ─────────────────────────────────────────
+LOREM_PATTERN = re.compile(r"lorem ipsum", re.IGNORECASE)
+HTML_PATTERN  = re.compile(r"<[^>]+>")
+URL_PATTERN   = re.compile(r"https?://\S+|www\.\S+")
 
 
 class QualityFilter:
-    """
-    텍스트 품질 필터링 모듈
-    """
-
-    def __init__(self, min_chars=200, max_chars=200000, simhash_threshold=8):
+    def __init__(self, min_chars=200, max_chars=200_000):
 
         self.min_chars = min_chars
         self.max_chars = max_chars
-        self.simhash_threshold = simhash_threshold
 
-        # 이전 문서 hash 저장 (template detection)
-        # self.index = SimhashIndex([], k=simhash_threshold)
-        self.doc_id = 0
-
-        # URL 패턴
-        self.url_pattern = re.compile(r"http[s]?://")
-
-        # HTML 태그 패턴
-        self.html_pattern = re.compile(r"<[^>]+>")
-
+    # ─────────────────────────────────────────
+    # 핵심 필터 (Stage F 그대로)
+    # ─────────────────────────────────────────
     def keep(self, text):
-        """
-        heuristic 품질 검사
-        """
 
-        if text is None:
+        if not text:
             return False
 
-        length = len(text)
-
-        # 길이 검사
-        if length < self.min_chars:
+        # 1. Length
+        if len(text) < self.min_chars:
+            return False
+        if len(text) > self.max_chars:
             return False
 
-        if length > self.max_chars:
+        # 2. Lorem ipsum
+        if LOREM_PATTERN.search(text):
             return False
 
-        # URL spam 검사
-        if len(self.url_pattern.findall(text)) > 5:
+        # 3. Digit ratio
+        if self.digit_ratio(text) > 0.30:
             return False
 
-        # HTML tag 과다 검사
-        if self.markup_ratio(text) > 0.3:
+        # 4. Punctuation ratio
+        if self.punct_ratio(text) > 0.25:
             return False
 
-        # 문자 다양성 검사
-        if self._low_character_diversity(text):
+        # 5. Repeated lines
+        if self.repeated_line_ratio(text) > 0.20:
             return False
 
-        # # template page 검사
-        # if self._is_template(text):
-        #     return False
-
-        if self.is_repetitive(text):
+        # 6. URL density
+        if self.url_density(text) > 5:
             return False
 
-        if self.has_boilerplate(text):
+        # 7. Bullet ratio
+        if self.bullet_ratio(text) > 0.90:
             return False
 
-        if self.low_entropy(text):
+        # 8. HTML ratio
+        if self.html_ratio(text) > 0.10:
             return False
 
         return True
 
-    def _low_character_diversity(self, text):
-        """
-        동일 문자 반복 여부 검사
-        """
-
-        tokens = text.split()
-
-        if not tokens:
-            return True
-
-        return len(set(tokens)) / len(tokens) < 0.2
-
+    # ─────────────────────────────────────────
+    # Boilerplate 제거 (선임은 없어도 되지만 유지 추천)
+    # ─────────────────────────────────────────
     def remove_boilerplate(self, text):
-        """
-        HTML boilerplate 제거
-        """
 
         if not text:
             return None
 
-        # HTML이 아닐 경우 extractor 사용하지 않음
         if "<html" not in text and "<body" not in text and "<div" not in text:
             return text
 
@@ -110,14 +78,49 @@ class QualityFilter:
                 include_comments=False,
                 include_tables=False
             )
-
-            if extracted:
-                return extracted
-
-            return text
+            return extracted if extracted else text
 
         except Exception:
             return text
+
+    # ─────────────────────────────────────────
+    # Ratio 함수들 (Stage F 동일)
+    # ─────────────────────────────────────────
+    def char_ratio(self, text, fn):
+        return sum(1 for c in text if fn(c)) / len(text) if text else 0.0
+
+    def digit_ratio(self, text):
+        return self.char_ratio(text, str.isdigit)
+
+    def punct_ratio(self, text):
+        return self.char_ratio(text, lambda c: not c.isalnum() and not c.isspace())
+
+    def html_ratio(self, text):
+        tags = HTML_PATTERN.findall(text)
+        return sum(len(t) for t in tags) / len(text) if text else 0.0
+
+    def repeated_line_ratio(self, text):
+        lines = [l.strip() for l in text.split("\n") if l.strip()]
+        if len(lines) < 5:
+            return 0.0
+        return 1.0 - (len(set(lines)) / len(lines))
+
+    def url_density(self, text):
+        words = text.split()
+        if len(words) < 10:
+            return 0.0
+        urls = URL_PATTERN.findall(text)
+        return (len(urls) / len(words)) * 100
+
+    def bullet_ratio(self, text):
+        lines = [l.strip() for l in text.split("\n") if l.strip()]
+        if not lines:
+            return 0.0
+        bullet_lines = sum(1 for l in lines if l.startswith(("-", "*", "•", "·")))
+        return bullet_lines / len(lines)
+
+
+
 
     # def _is_template(self, text):
     #     """

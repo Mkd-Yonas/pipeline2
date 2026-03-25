@@ -6,6 +6,11 @@ from queue import Empty
 import threading
 from datetime import datetime, timezone, timedelta
 import time
+from tqdm import tqdm
+
+def count_lines(path):
+    with open(path, "r", encoding="utf-8") as f:
+        return sum(1 for _ in f)
 
 from stage2.router import Router
 from stage2.writer import Writer
@@ -139,7 +144,7 @@ def run_routing(files, ckpt):
 
     print("\n[STEP1] Routing (id-based partition)\n")
 
-    for file_path in files:
+    for file_path in tqdm(files, desc="  Routing files"):
 
         last_line = ckpt.get(file_path)
 
@@ -235,7 +240,8 @@ def process_bucket(args):
 
     with open(bucket_path, "r", encoding="utf-8") as f_in:
 
-        for line in f_in:
+        total_lines = count_lines(bucket_path)
+        for line in tqdm(f_in, desc=f"  Bucket {os.path.basename(bucket_path)}", unit="doc", total=total_lines, mininterval=2):
 
             try:
                 doc = json.loads(line)

@@ -17,6 +17,7 @@ class Stage2Checkpoint:
     def __init__(self, path="stage2_checkpoint/stage2_checkpoint.json"):
         self.path = path
         self.lock = threading.Lock()
+        os.makedirs(os.path.dirname(self.path), exist_ok=True)
 
         if os.path.exists(self.path):
             try:

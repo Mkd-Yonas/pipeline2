@@ -1,13 +1,14 @@
 datasets:
-  # falcon-refinedweb:
-  #   hf_name: tiiuae/falcon-refinedweb
-  #   config: None
-  #   split: train
-  #   field: content
-  #   domain: english
-  #   language: en
-  #   streaming: false
-  #   url: https://huggingface.co/datasets/tiiuae/falcon-refinedweb
+  falcon-refinedweb:
+    hf_name: tiiuae/falcon-refinedweb
+    config: None
+    split: train
+    field: content
+    domain: english
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/tiiuae/falcon-refinedweb
+    target_tokens: 1800000000
 
   openwebtext:
     hf_name: openwebtext
@@ -31,7 +32,7 @@ datasets:
     url: https://huggingface.co/datasets/heegyu/namuwiki-extracted
     target_tokens: 1800000000 # stage 1  
 
-  # cc100-ko-only:
+  # cc100-ko-only:  # low quality
   #   hf_name: lcw99/cc100-ko-only
   #   config: None
   #   split: train

@@ -15,7 +15,7 @@ language_filter:
 
 quality_filter:
   min_chars: 200
-  max_chars: 2000000
+  max_chars: 200000
 
 domains:
   english: 900000000

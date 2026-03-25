@@ -1,0 +1,24 @@
+
+[Stage0] RAW Downloader START
+
+
+===== RAW DOWNLOAD START =====
+
+
+[DATASET] openwebtext
+[SKIP] already completed: openwebtext
+
+[DATASET] namuwiki
+[SKIP] already completed: namuwiki
+
+[DATASET] arxiv-tex-corpus-full
+[SKIP] already completed: arxiv-tex-corpus-full
+
+[DATASET] github-top-code
+[SKIP] already completed: github-top-code
+
+===== RAW DOWNLOAD COMPLETE =====
+
+
+[Stage0] RAW Downloader DONE
+

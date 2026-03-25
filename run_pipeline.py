@@ -118,7 +118,7 @@ def main():
     if quota_state:
         quota.load_state(quota_state)
 
-    MAX_ROUNDS = 1000  # 테스트용
+    MAX_ROUNDS = 1 # 본래로 돌아가기
 
     # =================================================
     # Stage0: RAW DOWNLOADER

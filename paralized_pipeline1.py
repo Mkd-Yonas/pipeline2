@@ -17,7 +17,7 @@ from core.toxicity_filter import ToxicFilter
 from core.Savepoint1 import Savepoint
 from core.resourcemonitor import ResourceMonitor
 
-NUM_WORKERS = 50
+NUM_WORKERS = 40
 QUEUE_SIZE = 1000
 
 OUTPUT_DIR = "data/middle/"
@@ -135,22 +135,23 @@ def worker(worker_id, queue, result_queue, cfg, dataset_name, domain):
                 }) + "\n")
                 continue
 
-            lang, conf = lang_filter.detect_language(text)
-            if conf < 0.7:
-                result_queue.put({"lang_low": 1})
+            if domain != "code":
+                lang, conf = lang_filter.detect_language(text)
+                if conf < 0.75:
+                    result_queue.put({"lang_low": 1})
 
-                meta_f.write(json.dumps({
-                    "dataset": dataset_name,
-                    "status": "lang_low",
-                    "lang": lang,
-                    "confidence": conf,
-                    "index": i
-                }) + "\n")
-                continue
+                    meta_f.write(json.dumps({
+                        "dataset": dataset_name,
+                        "status": "lang_low",
+                        "lang": lang,
+                        "confidence": conf,
+                        "index": i
+                    }) + "\n")
+                    continue
 
             if not toxic_filter.badword_filter(text):
                 pass
-            else toxic_filter.toxicity_filter(text):
+            elif toxic_filter.toxicity_filter(text):
                 result_queue.put({"toxic": 1})
 
                 meta_f.write(json.dumps({
