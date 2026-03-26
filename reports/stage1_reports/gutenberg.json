@@ -1,0 +1,10 @@
+{
+  "dataset": "gutenberg",
+  "timestamp": "2026-03-26 11:35:36",
+  "processed": 0,
+  "non_text": 0,
+  "norm_fail": 0,
+  "quality": 0,
+  "lang_low": 0,
+  "toxic": 0
+}

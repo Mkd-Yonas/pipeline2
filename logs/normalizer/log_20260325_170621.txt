@@ -1,0 +1,16 @@
+
+[Stage0.5] Normalizer START
+
+
+===== NORMALIZATION (RAW → JSONL) START =====
+
+[SKIP] openwebtext (already done)
+[SKIP] namuwiki (already done)
+[SKIP] arxiv-tex-corpus-full (already done)
+[SKIP] github-top-code (already done)
+
+===== NORMALIZATION COMPLETE =====
+
+
+[Stage0.5] Normalizer DONE
+

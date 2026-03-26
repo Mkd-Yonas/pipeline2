@@ -1,0 +1,10 @@
+{
+  "dataset": "aihub_books",
+  "timestamp": "2026-03-26 11:42:19",
+  "processed": 24,
+  "non_text": 0,
+  "norm_fail": 0,
+  "quality": 5799,
+  "lang_low": 0,
+  "toxic": 0
+}

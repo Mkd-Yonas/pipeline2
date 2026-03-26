@@ -1,6 +1,6 @@
 tokenizer_path: tokenizer/keural_tokenizer.model
 
-global_target_tokens: 2000000000
+global_target_tokens: 20000000000
 
 shard_size_tokens: 50000
 
@@ -15,10 +15,10 @@ language_filter:
 
 quality_filter:
   min_chars: 200
-  max_chars: 200000
+  max_chars: 1000000
 
 domains:
-  english: 900000000
-  korean: 900000000
-  code: 100000000
-  science: 100000000
+  english: 9000000000
+  korean: 9000000000
+  code: 1000000000
+  science: 1000000000

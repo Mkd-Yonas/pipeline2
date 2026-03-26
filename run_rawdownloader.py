@@ -142,12 +142,15 @@ def download_readme(dataset_name, save_dir):
 # =========================
 def run_raw_downloader():
 
-    print("\n===== RAW DOWNLOAD START =====\n")
+    print("\n===== HUGGING FACE RAW DOWNLOAD START =====\n")
 
     datasets = load_config()
 
     for name, source in datasets.items():
-        
+        if source.get("type") != "hugg":
+            print(f"[SKIP] AI Hub data: {name}")
+            continue
+
         hf_name = source.get("hf_name")
         if not hf_name:
             continue

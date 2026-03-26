@@ -1,0 +1,60 @@
+{
+  "summary": {
+    "total_input": 7125578,
+    "filter_removed": 693733,
+    "dedup_removed": 4644,
+    "final_docs_est": 6427203
+  },
+  "datasets": [
+    {
+      "dataset": "arxiv-tex-corpus-full",
+      "input": 122113,
+      "passed_filter": 37681,
+      "removed_filter": 84432,
+      "filter_ratio": 0.6914,
+      "final_ratio": 0.3079,
+      "dedup_removed_est": 79,
+      "final": 37602
+    },
+    {
+      "dataset": "namuwiki",
+      "input": 565294,
+      "passed_filter": 474600,
+      "removed_filter": 90694,
+      "filter_ratio": 0.1604,
+      "final_ratio": 0.8389,
+      "dedup_removed_est": 368,
+      "final": 474232
+    },
+    {
+      "dataset": "cc100-ko-only",
+      "input": 100001,
+      "passed_filter": 6545,
+      "removed_filter": 93456,
+      "filter_ratio": 0.9346,
+      "final_ratio": 0.0648,
+      "dedup_removed_est": 65,
+      "final": 6480
+    },
+    {
+      "dataset": "openwebtext",
+      "input": 6116407,
+      "passed_filter": 5769776,
+      "removed_filter": 346631,
+      "filter_ratio": 0.0567,
+      "final_ratio": 0.9427,
+      "dedup_removed_est": 3986,
+      "final": 5765790
+    },
+    {
+      "dataset": "github-top-code",
+      "input": 221763,
+      "passed_filter": 143243,
+      "removed_filter": 78520,
+      "filter_ratio": 0.3541,
+      "final_ratio": 0.6453,
+      "dedup_removed_est": 144,
+      "final": 143099
+    }
+  ]
+}

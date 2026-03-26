@@ -1,66 +1,106 @@
 {
   "openwebtext": {
-    "index": 0,
+    "index": 8013769,
     "stats": {
-      "processed": 3911040,
+      "processed": 7559789,
       "non_text": 0,
       "norm_fail": 0,
-      "quality": 185511,
-      "lang_low": 60124,
-      "toxic": 826698,
-      "tokens_est": 4038909154
+      "quality": 54443,
+      "lang_low": 173126,
+      "toxic": 226414,
+      "tokens_est": 12098507290
     },
-    "updated_at": "2026-03-24T20:10:24.074360+09:00"
+    "updated_at": "2026-03-26T11:35:35.391557+09:00"
   },
   "namuwiki": {
     "index": 565293,
     "stats": {
-      "processed": 462801,
+      "processed": 474601,
       "non_text": 0,
-      "norm_fail": 596,
-      "quality": 53924,
-      "lang_low": 3549,
-      "toxic": 34446,
-      "tokens_est": 313921636
+      "norm_fail": 600,
+      "quality": 52411,
+      "lang_low": 5317,
+      "toxic": 32366,
+      "tokens_est": 757727569
     },
-    "updated_at": "2026-03-24T20:11:08.674206+09:00"
-  },
-  "cc100-ko-only": {
-    "index": 99999,
-    "stats": {
-      "processed": 6545,
-      "non_text": 0,
-      "norm_fail": 0,
-      "quality": 93374,
-      "lang_low": 35,
-      "toxic": 47
-    },
-    "updated_at": "2026-03-23T14:41:13.823010+09:00"
+    "updated_at": "2026-03-26T11:36:24.009875+09:00"
   },
   "arxiv-tex-corpus-full": {
     "index": 0,
     "stats": {
-      "processed": 26398,
+      "processed": 37681,
       "non_text": 0,
       "norm_fail": 0,
-      "quality": 99538,
-      "lang_low": 13947,
-      "toxic": 25517,
-      "tokens_est": 335684275
+      "quality": 59353,
+      "lang_low": 25005,
+      "toxic": 75,
+      "tokens_est": 527786345
     },
-    "updated_at": "2026-03-24T20:12:25.358155+09:00"
+    "updated_at": "2026-03-26T11:38:18.870294+09:00"
   },
   "github-top-code": {
-    "index": 270366,
+    "index": 0,
     "stats": {
-      "processed": 116434,
+      "processed": 143244,
       "non_text": 0,
-      "norm_fail": 128,
-      "quality": 110821,
-      "lang_low": 42278,
-      "toxic": 709,
-      "tokens_est": 206663894
+      "norm_fail": 125,
+      "quality": 78395,
+      "lang_low": 0,
+      "toxic": 0,
+      "tokens_est": 207650780
     },
-    "updated_at": "2026-03-24T20:12:47.392970+09:00"
+    "updated_at": "2026-03-26T11:38:35.612197+09:00"
+  },
+  "gutenberg": {
+    "index": 0,
+    "stats": {
+      "processed": 0,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 0,
+      "lang_low": 0,
+      "toxic": 0,
+      "tokens_est": 0
+    },
+    "updated_at": "2026-03-26T11:35:36.015918+09:00"
+  },
+  "aihub_modu": {
+    "index": 58996,
+    "stats": {
+      "processed": 53604,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 2515,
+      "lang_low": 12,
+      "toxic": 2866,
+      "tokens_est": 1452878266
+    },
+    "updated_at": "2026-03-26T11:40:20.213979+09:00"
+  },
+  "aihub_books": {
+    "index": 5822,
+    "stats": {
+      "processed": 24,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 5799,
+      "lang_low": 0,
+      "toxic": 0,
+      "tokens_est": 810383
+    },
+    "updated_at": "2026-03-26T11:42:19.294601+09:00"
+  },
+  "aihub_online_colloquial": {
+    "index": 22858,
+    "stats": {
+      "processed": 19840,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 59,
+      "lang_low": 57,
+      "toxic": 2903,
+      "tokens_est": 47703663
+    },
+    "updated_at": "2026-03-26T11:42:24.364188+09:00"
   }
 }

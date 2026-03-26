@@ -11,7 +11,7 @@ class Router:
     - bucket 기반 병렬 처리 지원
     """
 
-    def __init__(self, bucket_dir, num_buckets=256, mode="id"):
+    def __init__(self, bucket_dir, num_buckets=32, mode="id"):
         """
         mode:
             - "id": doc_id 기반

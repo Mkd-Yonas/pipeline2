@@ -2,26 +2,41 @@
   "openwebtext": {
     "last_index": 8013768,
     "status": "done",
-    "updated_at": "2026-03-23T16:58:09.826966+09:00"
+    "updated_at": "2026-03-25T12:44:24.411441+09:00"
   },
   "namuwiki": {
     "last_index": 565292,
     "status": "done",
-    "updated_at": "2026-03-23T17:01:07.059079+09:00"
-  },
-  "cc100-ko-only": {
-    "last_index": 8212424,
-    "status": "running",
-    "updated_at": "2026-03-23T16:57:04.312724+09:00"
+    "updated_at": "2026-03-25T12:47:21.215072+09:00"
   },
   "arxiv-tex-corpus-full": {
     "last_index": 1089468,
     "status": "done",
-    "updated_at": "2026-03-23T17:24:57.759552+09:00"
+    "updated_at": "2026-03-25T12:51:43.429612+09:00"
   },
   "github-top-code": {
     "last_index": 1122138,
-    "status": "partial",
-    "updated_at": "2026-03-23T17:26:44.328646+09:00"
+    "status": "done",
+    "updated_at": "2026-03-25T12:57:41.589303+09:00"
+  },
+  "aihub_modu": {
+    "last_index": 117993,
+    "status": "done",
+    "updated_at": "2026-03-26T10:32:50.274264+09:00"
+  },
+  "aihub_books": {
+    "last_index": 5973,
+    "status": "done",
+    "updated_at": "2026-03-26T10:56:34.221935+09:00"
+  },
+  "gutenberg": {
+    "last_index": 48283,
+    "status": "done",
+    "updated_at": "2026-03-26T11:25:41.656047+09:00"
+  },
+  "aihub_online_colloquial": {
+    "last_index": 45893,
+    "status": "done",
+    "updated_at": "2026-03-26T11:29:40.844277+09:00"
   }
 }

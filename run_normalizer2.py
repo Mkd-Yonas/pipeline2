@@ -89,7 +89,7 @@ def save_metadata(meta_out_path, name, domain, raw_path, output_path, stats, sta
 # -------------------------
 def run_normalizer(quota):
 
-    print("\n===== NORMALIZATION (RAW → JSONL) START =====\n")
+    print("\n===== NORMALIZATION (RAW → JSONL) START (HUGGING FACE) =====\n")
 
     source_manager = SourceManager("config/datasets.yaml")
     sources = source_manager.list_sources()
@@ -107,6 +107,9 @@ def run_normalizer(quota):
     KST = timezone(timedelta(hours=9))
 
     for name, source in sources.items():
+        if source.get("type") != "hugg":
+            print(f"[SKIP] AI Hub data: {name}")
+            continue
 
         domain = source.get("domain")
 
@@ -204,7 +207,7 @@ def run_normalizer(quota):
                     # text 추출
                     # -------------------------
                     try:
-                        text = sample.get(source["field"])
+                        text = sample.get(source["field"]) # if와 none 즉 ai_hub과 hugg 따로 
                     except:
                         stats["error"] += 1
                         continue

@@ -60,8 +60,14 @@ def load_datasets():
 # =========================
 def run_rawdownloader():
     print("\n[Stage0] RAW Downloader START\n")
-    from run_rawdownloader import run_raw_downloader as _run
-    _run()
+
+    from run_rawdownloader import run_raw_downloader as hf_run
+    hf_run()
+
+    # 🔥 AI HUB 추가
+    from run_rawdownloader_aihub import run_aihub_downloader as aihub_run
+    aihub_run()
+
     print("\n[Stage0] RAW Downloader DONE\n")
 
 
@@ -70,8 +76,14 @@ def run_rawdownloader():
 # =========================
 def run_normalizer2(quota):
     print("\n[Stage0.5] Normalizer START\n")
-    from run_normalizer2 import run_normalizer as _run
-    _run(quota)
+
+    from run_normalizer2 import run_normalizer as hf_run
+    hf_run(quota)
+
+    # 🔥 AI HUB 추가
+    from run_normalizer2_aihub import run_normalizer_aihub as aihub_run
+    aihub_run(quota)
+
     print("\n[Stage0.5] Normalizer DONE\n")
 
 
@@ -94,6 +106,8 @@ def run_stage2():
     quota = stage2.main()
     print("\n[Stage2] Dedup + Shard DONE\n")
     return quota
+
+
 
 
 # =========================

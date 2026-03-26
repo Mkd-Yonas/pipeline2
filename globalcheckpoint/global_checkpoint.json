@@ -1,13 +1,13 @@
 {
-  "round": 1,
-  "stage": null,
+  "round": 0,
+  "stage": "stage1",
   "quota": {
     "domain_tokens": {
-      "english": 3723508390,
-      "science": 308366671,
-      "korean": 847231503,
-      "code": 185772963
+      "english": 0,
+      "science": 0,
+      "korean": 0,
+      "code": 0
     },
-    "total_tokens": 5064879527
+    "total_tokens": 0
   }
 }

@@ -1,0 +1,17 @@
+
+[Stage0.5] Normalizer START
+
+
+===== NORMALIZATION (RAW → JSONL) START (HUGGING FACE) =====
+
+[SKIP] quota full: openwebtext
+[SKIP] quota full: gutenberg
+[SKIP] quota full: namuwiki
+[SKIP] quota full: arxiv-tex-corpus-full
+[SKIP] quota full: github-top-code
+[SKIP] AI Hub data: aihub_modu
+[SKIP] AI Hub data: aihub_books
+[SKIP] AI Hub data: aihub_online_colloquial
+
+===== NORMALIZATION COMPLETE =====
+

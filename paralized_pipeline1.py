@@ -148,12 +148,12 @@ def worker(worker_id, queue, result_queue, cfg, dataset_name, domain):
                         "index": i
                     }) + "\n")
                     continue
-
-            if not toxic_filter.badword_filter(text):
-                pass
-            elif toxic_filter.toxicity_filter(text):
+            
+            is_toxic_flag, _ = toxic_filter.toxicity_filter(text)
+                
+            if domain != "code" and is_toxic_flag:
                 result_queue.put({"toxic": 1})
-
+   
                 meta_f.write(json.dumps({
                     "dataset": dataset_name,
                     "status": "toxic",

@@ -19,7 +19,20 @@ datasets:
     language: en
     streaming: false
     url: https://huggingface.co/datasets/openwebtext
-    target_tokens: 1800000000 # stage 1    
+    target_tokens: 10800000000 # stage 1  
+    type: hugg
+
+  gutenberg:
+    hf_name: sedthh/gutenberg_english
+    config: None
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/sedthh/gutenberg_english
+    target_tokens: 1800000000
+    type: hugg
 
   namuwiki:
     hf_name: heegyu/namuwiki-extracted
@@ -30,9 +43,10 @@ datasets:
     language: ko
     streaming: false
     url: https://huggingface.co/datasets/heegyu/namuwiki-extracted
-    target_tokens: 1800000000 # stage 1  
+    target_tokens: 3600000000 # stage 1  
+    type: hugg
 
-  # cc100-ko-only:  # low quality
+  # cc100-ko-only:  # too low quality so i deleted
   #   hf_name: lcw99/cc100-ko-only
   #   config: None
   #   split: train
@@ -52,6 +66,7 @@ datasets:
     streaming: false
     url: https://huggingface.co/datasets/KiteFishAI/arxiv-tex-corpus-full
     target_tokens: 200000000 # stage 1
+    type: hugg
 
   github-top-code:
     hf_name: ronantakizawa/github-top-code
@@ -63,6 +78,42 @@ datasets:
     streaming: false
     url: https://huggingface.co/datasets/ronantakizawa/github-top-code
     target_tokens: 200000000 # stage 1
+    type: hugg
 
-  
+  aihub_modu:
+    hf_name: None
+    config: None
+    split: None
+    field: None
+    domain: korean
+    language: ko
+    streaming: false
+    url: None
+    target_tokens: 1800000000
+    type: aihub
+
+  aihub_books:
+    hf_name: None
+    config: None
+    split: None
+    field: None
+    domain: korean
+    language: ko
+    streaming: false
+    url: None
+    target_tokens: 1800000000
+    type: aihub
+
+  aihub_online_colloquial:
+    hf_name: None
+    config: None
+    split: None
+    field: None
+    domain: korean
+    language: ko
+    streaming: false
+    url: None
+    target_tokens: 1800000000
+    type: aihub
+
 

@@ -1,5 +1,6 @@
 import os
 import glob
+import psutil
 import json
 import multiprocessing as mp
 from queue import Empty
@@ -27,7 +28,7 @@ INPUT_DIR = "data/middle"
 BUCKET_DIR = "data/stage2/buckets"
 SHARD_DIR = "data/stage2/shards"
 
-NUM_WORKERS = 32
+NUM_WORKERS = 10
 QUEUE_SIZE = 1000
 
 class Stage2Reporter:
@@ -124,10 +125,13 @@ def monitor_progress(total_buckets, progress_file, start_time):
         # KST 시간
         now = datetime.now(KST).strftime("%Y-%m-%d %H:%M:%S")
 
+        cpu = psutil.cpu_percent(interval=None)
+        mem = psutil.virtual_memory().percent
         print(
             f"[{now}][STAGE2] "
             f"{progress:.2f}% ({done}/{total_buckets}) | "
-            f"{rate:.2f} buckets/sec"
+            f"{rate:.2f} buckets/sec | "
+            f"CPU={cpu:.1f}% MEM={mem:.1f}%"
         )
 
         if done >= total_buckets:
@@ -139,10 +143,17 @@ def monitor_progress(total_buckets, progress_file, start_time):
 # =========================
 def run_routing(files, ckpt):
 
+    # 재실행 시 중복 문서 방지 — 버킷 초기화
+    if os.path.exists(BUCKET_DIR):
+        for f in os.listdir(BUCKET_DIR):
+            if f.startswith("bucket_") and f.endswith(".jsonl"):
+                os.remove(os.path.join(BUCKET_DIR, f))
+
     router = Router(BUCKET_DIR)
     writer = Writer()
 
-    print("\n[STEP1] Routing (id-based partition)\n")
+    print("\n[STEP1] Routing (id-based partition)")
+    print("[WARNING] Routing is a fast operation. Do NOT interrupt — a mid-run crash will require full re-routing from scratch.\n")
 
     for file_path in tqdm(files, desc="  Routing files"):
 
@@ -183,7 +194,11 @@ def process_bucket(args):
     meta_path = os.path.join(meta_dir, f"document_meta_{os.getpid()}.jsonl")
     meta_f = open(meta_path, "a", encoding="utf-8")
 
-    bucket_path, shard_dir = args
+    bucket_path, shard_dir, start_line = args
+
+    ckpt_dir = "stage2_checkpoint"
+    os.makedirs(ckpt_dir, exist_ok=True)
+    ckpt_path = os.path.join(ckpt_dir, os.path.basename(bucket_path) + ".ckpt")
 
     dedup = Deduplicator()
     auditor = Auditor()
@@ -227,6 +242,7 @@ def process_bucket(args):
 
         return writers[domain][-1]
 
+    # .ckpt에서 누적 stats/tokens 로드
     local_domain_tokens = {}
     local_dataset_tokens = {}
     stats = {
@@ -237,11 +253,35 @@ def process_bucket(args):
         "audit_fail": 0,
         "final": 0
     }
+    if os.path.exists(ckpt_path):
+        try:
+            with open(ckpt_path, "r") as _f:
+                ckpt_data = json.load(_f)
+                if isinstance(ckpt_data, dict) and "stats" in ckpt_data:
+                    stats = ckpt_data.get("stats", stats)
+                    local_domain_tokens = ckpt_data.get("domain_tokens", {})
+                    local_dataset_tokens = ckpt_data.get("dataset_tokens", {})
+        except:
+            pass
 
     with open(bucket_path, "r", encoding="utf-8") as f_in:
 
         total_lines = count_lines(bucket_path)
-        for line in tqdm(f_in, desc=f"  Bucket {os.path.basename(bucket_path)}", unit="doc", total=total_lines, mininterval=2):
+        for line_idx, line in enumerate(tqdm(f_in, desc=f"  Bucket {os.path.basename(bucket_path)}", unit="doc", total=total_lines, initial=start_line, mininterval=2)):
+
+            if line_idx < start_line:
+                continue
+
+            if line_idx % 1000 == 0 and line_idx > 0:
+                tmp = ckpt_path + ".tmp"
+                with open(tmp, "w") as _f:
+                    json.dump({
+                        "offset": line_idx,
+                        "stats": stats,
+                        "domain_tokens": local_domain_tokens,
+                        "dataset_tokens": local_dataset_tokens
+                    }, _f)
+                os.replace(tmp, ckpt_path)
 
             try:
                 doc = json.loads(line)
@@ -418,14 +458,33 @@ def run_bucket_stage():
 
     results = []
 
+    def _read_ckpt(path):
+        ckpt_file = os.path.join("stage2_checkpoint", os.path.basename(path) + ".ckpt")
+        if os.path.exists(ckpt_file):
+            try:
+                with open(ckpt_file, "r") as f:
+                    data = json.load(f)
+                    if isinstance(data, dict):
+                        return data.get("offset", 0)
+                    return int(data)  # 구버전 포맷 호환
+            except:
+                return 0
+        return 0
+
     for res in pool.imap_unordered(
         process_bucket,
-        [(path, SHARD_DIR) for path in bucket_files]
+        [(path, SHARD_DIR, _read_ckpt(path)) for path in bucket_files]
     ):
         results.append(res)
 
     pool.close()
     pool.join()
+
+    ckpt_dir = "stage2_checkpoint"
+    for path in bucket_files:
+        ckpt_file = os.path.join(ckpt_dir, os.path.basename(path) + ".ckpt")
+        if os.path.exists(ckpt_file):
+            os.remove(ckpt_file)
 
     # =========================
     # aggregate quota
@@ -485,8 +544,14 @@ def run_stage2():
 
     ckpt = Stage2Checkpoint()
 
-    # 1. routing
-    run_routing(files, ckpt)
+    ROUTING_FLAG = os.path.join(BUCKET_DIR, "routing_done.flag")
+
+    # 1. routing (플래그 있으면 스킵)
+    if os.path.exists(ROUTING_FLAG):
+        print("[SKIP] Routing already done — skipping to bucket stage")
+    else:
+        run_routing(files, ckpt)
+        open(ROUTING_FLAG, "w").close()
 
     # 2. bucket parallel dedup
     res = run_bucket_stage()
@@ -502,6 +567,10 @@ def run_stage2():
         res["domain_tokens"],
         res["dataset_tokens"]
     )
+
+    # 라우팅 플래그 삭제 — 다음 실행 시 라우팅 다시 수행
+    if os.path.exists(ROUTING_FLAG):
+        os.remove(ROUTING_FLAG)
 
     print("\n===== STAGE2 COMPLETE =====\n")
 

@@ -17,9 +17,48 @@ PII_PATTERNS = {
 # Toxic 패턴 (Stage H)
 # ─────────────────────────────────────────
 TOXIC_PATTERNS = [
-    re.compile(r"(스팸|광고|클릭하세요|무료체험|대출|카지노|도박)", re.IGNORECASE),
-    re.compile(r"(click here|buy now|free money|casino|poker|gambling)", re.IGNORECASE),
-    re.compile(r"(.)\1{20,}")
+
+    # =========================
+    # 1. 영어 욕설 (강력)
+    # =========================
+    re.compile(r"\b(fuck|fucking|fucked|fucker|motherfucker)\b", re.IGNORECASE),
+    re.compile(r"\b(shit|bullshit|shithead)\b", re.IGNORECASE),
+    re.compile(r"\b(bitch|bitches|son of a bitch)\b", re.IGNORECASE),
+    re.compile(r"\b(asshole|assholes|dumbass|jackass)\b", re.IGNORECASE),
+    re.compile(r"\b(bastard|bastards)\b", re.IGNORECASE),
+    re.compile(r"\b(dick|dickhead|prick)\b", re.IGNORECASE),
+    re.compile(r"\b(cunt|slut|whore)\b", re.IGNORECASE),
+    re.compile(r"\b(retard|retarded|idiot|moron|stupid)\b", re.IGNORECASE),
+    re.compile(r"\b(kill yourself|kys|die bitch)\b", re.IGNORECASE),
+
+    # =========================
+    # 2. 한국어 욕설
+    # =========================
+    re.compile(r"(씨발|시발|병신|좆|존나|개새끼|미친놈|지랄|꺼져|죽어|니애미|창녀|애미|애비|ㅗ|씹|섹스|보지|자지|젖)", re.IGNORECASE),
+
+    # =========================
+    # 3. 스팸 / 광고 (영어)
+    # =========================
+    re.compile(r"(click here|buy now|limited offer|act now)", re.IGNORECASE),
+    re.compile(r"(free money|get rich quick|make money fast)", re.IGNORECASE),
+    re.compile(r"(earn \$?\d+|work from home|passive income)", re.IGNORECASE),
+    re.compile(r"(subscribe now|sign up now|join now)", re.IGNORECASE),
+    re.compile(r"(winner|you have won|claim your prize)", re.IGNORECASE),
+
+    # =========================
+    # 4. 스팸 / 광고 (한국어)
+    # =========================
+    re.compile(r"(무료체험|지금가입|즉시지급|당첨|클릭하세요)", re.IGNORECASE),
+    re.compile(r"(대출|무직자대출|저금리|한도조회)", re.IGNORECASE),
+    re.compile(r"(카지노|바카라|슬롯|도박)", re.IGNORECASE),
+
+    # =========================
+    # 5. 반복 문자 (완화)
+    # =========================
+    re.compile(r"(.)\1{5,}"),  # 6번 이상 반복
+
+    re.compile(r"https?://\S+", re.IGNORECASE),
+    re.compile(r"<a\s+href=.*?>", re.IGNORECASE)
 ]
 
 
@@ -56,7 +95,7 @@ class ToxicFilter:
 
     def badword_filter(self, text):
         # 사용 안 하지만 인터페이스 유지
-        return False
+        return True
 
     def toxicity_filter(self, text, threshold=0.9):
         """

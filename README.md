@@ -22,10 +22,12 @@ The system is designed as a **modular, restartable, multi-stage pipeline**.
 ```bash
 python run_pipeline.py
 python run_generate_charts.py
+python final_report.py
 ```
 
 - `run_pipeline.py`: full pipeline execution
 - `run_generate_charts.py`: chart generation
+- `python final_report.py`: audit reporter
 
 ---
 

@@ -1,0 +1,38 @@
+
+[Stage0.5] Normalizer START
+
+
+===== NORMALIZATION (RAW → JSONL) START =====
+
+[RESUME] openwebtext from index 8013768
+Normalizing openwebtext:   0%|          | 0/8013769 [00:00<?, ?it/s]Normalizing openwebtext: 100%|##########| 8013769/8013769 [00:45<00:00, 175305.37it/s]Normalizing openwebtext: 100%|##########| 8013769/8013769 [01:00<00:00, 175305.37it/s][VALIDATION] openwebtext | lines=8013769 corrupted=0 encoding_errors=11484
+[DONE] openwebtext → 1 docs
+[STATS] {'total_seen': 1, 'written': 1, 'no_text': 0, 'empty_text': 0, 'error': 0}
+[RESUME] namuwiki from index 565292
+
+Normalizing namuwiki:   0%|          | 0/565293 [00:00<?, ?it/s][ANormalizing openwebtext: 100%|##########| 8013769/8013769 [03:23<00:00, 39445.72it/s] 
+
+Normalizing namuwiki: 100%|##########| 565293/565293 [00:19<00:00, 29439.45it/s][A
+Normalizing namuwiki: 100%|##########| 565293/565293 [00:39<00:00, 29439.45it/s][A[VALIDATION] namuwiki | lines=565293 corrupted=0 encoding_errors=32
+[DONE] namuwiki → 1 docs
+[STATS] {'total_seen': 1, 'written': 1, 'no_text': 0, 'empty_text': 0, 'error': 0}
+[RESUME] arxiv-tex-corpus-full from index 1089468
+Normalizing arxiv-tex-corpus-full:   0%|          | 0/1089469 [00:00<?, ?it/s]Normalizing namuwiki: 100%|##########| 565293/565293 [00:50<00:00, 11292.95it/s]
+Normalizing arxiv-tex-corpus-full: 100%|##########| 1089469/1089469 [03:51<00:00, 4705.50it/s]Normalizing arxiv-tex-corpus-full: 100%|##########| 1089469/1089469 [04:09<00:00, 4705.50it/s][VALIDATION] arxiv-tex-corpus-full | lines=1089470 corrupted=0 encoding_errors=32664
+[DONE] arxiv-tex-corpus-full → 1 docs
+[STATS] {'total_seen': 1, 'written': 1, 'no_text': 0, 'empty_text': 0, 'error': 0}
+[RESUME] github-top-code from index 1122138
+
+Normalizing github-top-code:   0%|          | 0/1122139 [00:00<?, ?it/s][ANormalizing arxiv-tex-corpus-full: 100%|##########| 1089469/1089469 [09:19<00:00, 1947.33it/s]
+
+Normalizing github-top-code: 100%|##########| 1122139/1122139 [00:30<00:00, 37151.75it/s][A
+Normalizing github-top-code: 100%|##########| 1122139/1122139 [00:40<00:00, 37151.75it/s][A[VALIDATION] github-top-code | lines=1121474 corrupted=0 encoding_errors=228
+[DONE] github-top-code → 1 docs
+[STATS] {'total_seen': 1, 'written': 1, 'no_text': 0, 'empty_text': 0, 'error': 0}
+
+===== NORMALIZATION COMPLETE =====
+
+Normalizing github-top-code: 100%|##########| 1122139/1122139 [01:09<00:00, 16069.38it/s]
+
+[Stage0.5] Normalizer DONE
+
