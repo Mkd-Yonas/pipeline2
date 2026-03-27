@@ -1,76 +1,76 @@
 datasets:
-  # aihub_modu:   # 대규모 웹데이터 기반 한국어 말뭉치 데이터 
-  #   type: aihub
-  #   url: https://aihub.or.kr/aihubdata/data/view.do?pageIndex=1&currMenu=115&topMenu=100&srchOptnCnd=OPTNCND001&searchKeyword=%EB%8C%80%EA%B7%9C%EB%AA%A8+%EC%9B%B9%EB%8D%B0%EC%9D%B4%ED%84%B0&srchDetailCnd=DETAILCND001&srchOrder=ORDER001&srchPagePer=20&aihubDataSe=data&dataSetSn=624
-  #   dataset_key: 624
-  #   domain: korean
-  #   language: ko
-  #   license: "AI Hub Terms"  
-  #   quality: Very High
-  #   priority: 1
-  #   expected_total_gb: 8.95
-  #   extraction:
-  #     sample_root: null
-  #     paths:
-  #       - "named_entity[].content[].sentence"
-  #     join_with: " "
-  #     dedup: true
-  #     strip: true
-  #     min_length: 1
-
-  # aihub_books:  # 대규모 구매도서 기반 한국어 말뭉치 데이터
-  #   type: aihub
-  #   url: https://aihub.or.kr/aihubdata/data/view.do?pageIndex=1&currMenu=115&topMenu=100&srchOptnCnd=OPTNCND001&searchKeyword=%EB%8C%80%EA%B7%9C%EB%AA%A8+%EA%B5%AC%EB%A7%A4%EB%8F%84%EC%84%9C&srchDetailCnd=DETAILCND001&srchOrder=ORDER001&srchPagePer=20&aihubDataSe=data&dataSetSn=653
-  #   dataset_key: 653
-  #   domain: korean
-  #   language: ko
-  #   license: "AI Hub Terms"
-  #   quality: Very High
-  #   priority: 1
-  #   expected_total_gb: 18.10
-  #   extraction:
-  #     sample_root: null
-  #     paths:
-  #       - "paragraphs[].sentences[].text"
-  #     join_with: " "
-  #     dedup: false
-  #     strip: true
-  #     min_length: 1
-
-  # aihub_online_colloquial: # 온라인 구어체 말뭉치 데이터 
-  #   type: aihub
-  #   url: https://aihub.or.kr/aihubdata/data/view.do?pageIndex=1&currMenu=115&topMenu=100&srchOptnCnd=OPTNCND001&searchKeyword=sns&srchDetailCnd=DETAILCND001&srchOrder=ORDER001&srchPagePer=20&srchDataRealmCode=REALM002&aihubDataSe=data&dataSetSn=625
-  #   dataset_key: 625
-  #   domain: korean
-  #   language: ko
-  #   license: "AI Hub Terms"
-  #   quality: Very High
-  #   priority: 1
-  #   expected_total_gb: 1.59
-  #   extraction:
-  #     sample_root: null
-  #     paths:
-  #       - "named_entity[].content[].sentence"
-  #     join_with: " "
-  #     dedup: true
-  #     strip: true
-  #     min_length: 1
-
-  aihub_legal_medi_text: # 의료, 법률 전문 서적 말뭉치 -- 제
+  aihub_modu:   # 대규모 웹데이터 기반 한국어 말뭉치 데이터 
     type: aihub
-    url: https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&dataSetSn=71487&topMenu=100
-    dataset_key: 71487
+    url: https://aihub.or.kr/aihubdata/data/view.do?pageIndex=1&currMenu=115&topMenu=100&srchOptnCnd=OPTNCND001&searchKeyword=%EB%8C%80%EA%B7%9C%EB%AA%A8+%EC%9B%B9%EB%8D%B0%EC%9D%B4%ED%84%B0&srchDetailCnd=DETAILCND001&srchOrder=ORDER001&srchPagePer=20&aihubDataSe=data&dataSetSn=624
+    dataset_key: 624
+    domain: korean
+    language: ko
+    license: "AI Hub Terms"  
+    quality: Very High
+    priority: 1
+    expected_total_gb: 8.95
+    extraction:
+      sample_root: null
+      paths:
+        - "named_entity[].content[].sentence"
+      join_with: " "
+      dedup: true
+      strip: true
+      min_length: 1
+
+  aihub_books:  # 대규모 구매도서 기반 한국어 말뭉치 데이터
+    type: aihub
+    url: https://aihub.or.kr/aihubdata/data/view.do?pageIndex=1&currMenu=115&topMenu=100&srchOptnCnd=OPTNCND001&searchKeyword=%EB%8C%80%EA%B7%9C%EB%AA%A8+%EA%B5%AC%EB%A7%A4%EB%8F%84%EC%84%9C&srchDetailCnd=DETAILCND001&srchOrder=ORDER001&srchPagePer=20&aihubDataSe=data&dataSetSn=653
+    dataset_key: 653
     domain: korean
     language: ko
     license: "AI Hub Terms"
     quality: Very High
     priority: 1
-    expected_total_gb: 0.69
+    expected_total_gb: 18.10
     extraction:
       sample_root: null
       paths:
-        - "data[].text"
+        - "paragraphs[].sentences[].text"
+      join_with: " "
+      dedup: false
+      strip: true
+      min_length: 1
+
+  aihub_online_colloquial: # 온라인 구어체 말뭉치 데이터 
+    type: aihub
+    url: https://aihub.or.kr/aihubdata/data/view.do?pageIndex=1&currMenu=115&topMenu=100&srchOptnCnd=OPTNCND001&searchKeyword=sns&srchDetailCnd=DETAILCND001&srchOrder=ORDER001&srchPagePer=20&srchDataRealmCode=REALM002&aihubDataSe=data&dataSetSn=625
+    dataset_key: 625
+    domain: korean
+    language: ko
+    license: "AI Hub Terms"
+    quality: Very High
+    priority: 1
+    expected_total_gb: 1.59
+    extraction:
+      sample_root: null
+      paths:
+        - "named_entity[].content[].sentence"
       join_with: " "
       dedup: true
       strip: true
       min_length: 1
+
+  # aihub_legal_medi_text: # 의료, 법률 전문 서적 말뭉치 -- 제
+  #   type: aihub
+  #   url: https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&dataSetSn=71487&topMenu=100
+  #   dataset_key: 71487
+  #   domain: korean
+  #   language: ko
+  #   license: "AI Hub Terms"
+  #   quality: Very High
+  #   priority: 1
+  #   expected_total_gb: 0.69
+  #   extraction:
+  #     sample_root: null
+  #     paths:
+  #       - "data[].text"
+  #     join_with: " "
+  #     dedup: true
+  #     strip: true
+  #     min_length: 1

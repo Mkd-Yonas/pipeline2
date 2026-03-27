@@ -22,170 +22,170 @@ datasets:
     target_tokens: 40000000000 ## 20B
     type: hugg
 
-  # namuwiki:
-  #   hf_name: heegyu/namuwiki-extracted
-  #   config: None
-  #   split: train
-  #   field: text
-  #   domain: korean
-  #   language: ko
-  #   streaming: false
-  #   url: https://huggingface.co/datasets/heegyu/namuwiki-extracted
-  #   target_tokens: 20000000000 ## 10B
-  #   type: hugg
-
-  # arxiv:
-  #   hf_name: KiteFishAI/arxiv-tex-corpus-full
-  #   config: None
-  #   split: train
-  #   field: text
-  #   domain: science
-  #   language: en
-  #   streaming: false
-  #   url: https://huggingface.co/datasets/KiteFishAI/arxiv-tex-corpus-full
-  #   target_tokens: 20000000000 ## 10B
-  #   type: hugg
-
-  # github-top-code:
-  #   hf_name: ronantakizawa/github-top-code
-  #   config: None
-  #   split: train
-  #   field: content
-  #   domain: code
-  #   language: en
-  #   streaming: false
-  #   url: https://huggingface.co/datasets/ronantakizawa/github-top-code
-  #   target_tokens: 20000000000 ## 10B
-  #   type: hugg
-
-  # aihub_modu:
-  #   hf_name: None
-  #   config: None
-  #   split: None
-  #   field: None
-  #   domain: korean
-  #   language: ko
-  #   streaming: false
-  #   url: None
-  #   target_tokens: 60000000000 ## 30B
-  #   type: aihub
-
-  # aihub_books:
-  #   hf_name: None
-  #   config: None
-  #   split: None
-  #   field: None
-  #   domain: korean
-  #   language: ko
-  #   streaming: false
-  #   url: None
-  #   target_tokens: 20000000000 ## 1B - nonlimit because it is small data
-  #   type: aihub
-
-  # aihub_online_colloquial:
-  #   hf_name: None
-  #   config: None
-  #   split: None
-  #   field: None
-  #   domain: korean
-  #   language: ko
-  #   streaming: false
-  #   url: None
-  #   target_tokens: 20000000000 # 10B
-  #   type: aihub
-
-  # openwebtext2:
-  #   hf_name: segyges/OpenWebText2
-  #   config: None
-  #   split: train
-  #   field: text
-  #   domain: english
-  #   language: en
-  #   streaming: false
-  #   url: https://huggingface.co/datasets/segyges/OpenWebText2
-  #   target_tokens: 40000000000 # 20B
-  #   type: hugg
-
-  # ccnews:
-  #   hf_name: stanford-oval/ccnews
-  #   config: None
-  #   split: train
-  #   field: plain_text
-  #   domain: english
-  #   language: en
-  #   streaming: false
-  #   url: https://huggingface.co/datasets/stanford-oval/ccnews
-  #   target_tokens: 40000000000 # 20B
-  #   type: hugg
-
-  # open-web-math:
-  #   hf_name: open-web-math/open-web-math
-  #   config: None
-  #   split: train
-  #   field: text
-  #   domain: science
-  #   language: en
-  #   streaming: false
-  #   url: https://huggingface.co/datasets/open-web-math/open-web-math
-  #   target_tokens: 40000000000 # 20B
-  #   type: hugg
-
-  # wikipedia_ko:
-  #   hf_name: lcw99/wikipedia-korean-20240501
-  #   config: None
-  #   split: train
-  #   field: text
-  #   domain: korean
-  #   language: ko
-  #   streaming: false
-  #   url: https://huggingface.co/datasets/lcw99/wikipedia-korean-20240501
-  #   target_tokens: 20000000000 # 10B
-  #   type: hugg
-
-  aihub_legal_medi_text:  ## 제거 
-    hf_name: None
+  namuwiki:
+    hf_name: heegyu/namuwiki-extracted
     config: None
-    split: None
+    split: train
     field: text
     domain: korean
     language: ko
     streaming: false
-    url: https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&dataSetSn=71487&topMenu=100
+    url: https://huggingface.co/datasets/heegyu/namuwiki-extracted
+    target_tokens: 20000000000 ## 10B
+    type: hugg
+
+  arxiv:
+    hf_name: KiteFishAI/arxiv-tex-corpus-full
+    config: None
+    split: train
+    field: text
+    domain: science
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/KiteFishAI/arxiv-tex-corpus-full
+    target_tokens: 20000000000 ## 10B
+    type: hugg
+
+  github-top-code:
+    hf_name: ronantakizawa/github-top-code
+    config: None
+    split: train
+    field: content
+    domain: code
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/ronantakizawa/github-top-code
+    target_tokens: 20000000000 ## 10B
+    type: hugg
+
+  aihub_modu:
+    hf_name: None
+    config: None
+    split: None
+    field: None
+    domain: korean
+    language: ko
+    streaming: false
+    url: None
+    target_tokens: 60000000000 ## 30B
+    type: aihub
+
+  aihub_books:
+    hf_name: None
+    config: None
+    split: None
+    field: None
+    domain: korean
+    language: ko
+    streaming: false
+    url: None
     target_tokens: 20000000000 ## 1B - nonlimit because it is small data
     type: aihub
 
-  # starcoderdata:
-  #   hf_name: bigcode/starcoderdata
-  #   config: None
-  #   split: train
-  #   field: content
-  #   domain: code
-  #   language: en
-  #   streaming: false
-  #   url: https://huggingface.co/datasets/bigcode/starcoderdata
-  #   target_tokens: 40000000000 # 20B
-  #   type: hugg
-  
-  # peS2o:
-  #   hf_name: allenai/peS2o
-  #   config: None
-  #   split: train
-  #   field: text
-  #   domain: science
-  #   language: en
-  #   streaming: false
-  #   url: https://huggingface.co/datasets/allenai/peS2o
-  #   target_tokens: 40000000000 # 20B
-  #   type: hugg
+  aihub_online_colloquial:
+    hf_name: None
+    config: None
+    split: None
+    field: None
+    domain: korean
+    language: ko
+    streaming: false
+    url: None
+    target_tokens: 20000000000 # 10B
+    type: aihub
 
-  # oscar_ko_only:
-  #   hf_name: lcw99/oscar-ko-only
+  openwebtext2:
+    hf_name: segyges/OpenWebText2
+    config: None
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/segyges/OpenWebText2
+    target_tokens: 40000000000 # 20B
+    type: hugg
+
+  ccnews:
+    hf_name: stanford-oval/ccnews
+    config: None
+    split: train
+    field: plain_text
+    domain: english
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/stanford-oval/ccnews
+    target_tokens: 40000000000 # 20B
+    type: hugg
+
+  open-web-math:
+    hf_name: open-web-math/open-web-math
+    config: None
+    split: train
+    field: text
+    domain: science
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/open-web-math/open-web-math
+    target_tokens: 40000000000 # 20B
+    type: hugg
+
+  wikipedia_ko:
+    hf_name: lcw99/wikipedia-korean-20240501
+    config: None
+    split: train
+    field: text
+    domain: korean
+    language: ko
+    streaming: false
+    url: https://huggingface.co/datasets/lcw99/wikipedia-korean-20240501
+    target_tokens: 20000000000 # 10B
+    type: hugg
+
+  # aihub_legal_medi_text:  ## 제거 
+  #   hf_name: None
   #   config: None
-  #   split: train
+  #   split: None
   #   field: text
   #   domain: korean
   #   language: ko
   #   streaming: false
-  #   url: https://huggingface.co/datasets/lcw99/oscar-ko-only
-  #   target_tokens: 40000000000 # 20B
-  #   type: hugg
+  #   url: https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&dataSetSn=71487&topMenu=100
+  #   target_tokens: 20000000000 ## 1B - nonlimit because it is small data
+  #   type: aihub
+
+  starcoderdata:
+    hf_name: bigcode/starcoderdata
+    config: None
+    split: train
+    field: content
+    domain: code
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/bigcode/starcoderdata
+    target_tokens: 40000000000 # 20B
+    type: hugg
+  
+  peS2o:
+    hf_name: allenai/peS2o
+    config: None
+    split: train
+    field: text
+    domain: science
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/allenai/peS2o
+    target_tokens: 40000000000 # 20B
+    type: hugg
+
+  oscar_ko_only:
+    hf_name: lcw99/oscar-ko-only
+    config: None
+    split: train
+    field: text
+    domain: korean
+    language: ko
+    streaming: false
+    url: https://huggingface.co/datasets/lcw99/oscar-ko-only
+    target_tokens: 40000000000 # 20B
+    type: hugg

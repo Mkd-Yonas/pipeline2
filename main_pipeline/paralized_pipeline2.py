@@ -239,9 +239,10 @@ def process_bucket(args):
             domain_dir = os.path.join(shard_dir, domain)
             os.makedirs(domain_dir, exist_ok=True)
 
+            bucket_id = os.path.basename(bucket_path).replace("bucket_", "").replace(".jsonl", "")
             shard_path = os.path.join(
                 domain_dir,
-                f"shard_{shard_idx}.jsonl"
+                f"shard_{bucket_id}_{shard_idx}.jsonl"
             )
 
             f = open(shard_path, "a", encoding="utf-8")
