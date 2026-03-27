@@ -1,9 +1,0 @@
-{
-  "dataset": "cc100-ko-only",
-  "file_path": "data/normalized/cc100-ko-only.jsonl",
-  "total_lines": 99992,
-  "corrupted_lines": 0,
-  "encoding_errors": 27,
-  "valid": false,
-  "timestamp": "2026-03-23T13:32:02.584713"
-}

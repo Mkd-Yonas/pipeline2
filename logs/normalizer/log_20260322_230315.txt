@@ -1,26 +1,0 @@
-
-[Stage0.5] Normalizer START
-
-
-===== NORMALIZATION (RAW → JSONL) START =====
-
-[RESUME] openwebtext from index 161996
-Normalizing openwebtext:   0%|          | 0/8013769 [00:00<?, ?it/s]Normalizing openwebtext:   2%|2         | 161997/8013769 [00:01<01:08, 114386.87it/s][2026-03-22 23:03:17][STAGE2] 100.00% (256/256) | 3.94 buckets/sec
-[VALIDATION] openwebtext | lines=162999 corrupted=0 encoding_errors=187
-[VALIDATION] openwebtext | lines=163998 corrupted=0 encoding_errors=188
-[VALIDATION] openwebtext | lines=165000 corrupted=0 encoding_errors=191
-[VALIDATION] openwebtext | lines=165999 corrupted=0 encoding_errors=195
-[VALIDATION] openwebtext | lines=166999 corrupted=0 encoding_errors=197
-Normalizing openwebtext:   2%|2         | 167996/8013769 [00:18<01:08, 114386.87it/s][VALIDATION] openwebtext | lines=167999 corrupted=0 encoding_errors=199
-Normalizing openwebtext:   2%|2         | 167997/8013769 [00:20<22:04, 5922.47it/s]  [VALIDATION] openwebtext | lines=168998 corrupted=0 encoding_errors=199
-Normalizing openwebtext:   2%|2         | 168997/8013769 [00:23<26:50, 4869.82it/s][VALIDATION] openwebtext | lines=169998 corrupted=0 encoding_errors=199
-[VALIDATION] openwebtext | lines=170997 corrupted=0 encoding_errors=200
-[VALIDATION] openwebtext | lines=171999 corrupted=0 encoding_errors=202
-[VALIDATION] openwebtext | lines=173000 corrupted=0 encoding_errors=202
-Normalizing openwebtext:   2%|2         | 173726/8013769 [00:37<51:55, 2516.63it/s][VALIDATION] openwebtext | lines=173999 corrupted=0 encoding_errors=202
-Normalizing openwebtext:   2%|2         | 173997/8013769 [00:40<1:01:11, 2135.35it/s][VALIDATION] openwebtext | lines=174998 corrupted=0 encoding_errors=204
-[VALIDATION] openwebtext | lines=175998 corrupted=0 encoding_errors=205
-Normalizing openwebtext:   2%|2         | 176570/8013769 [00:47<1:22:45, 1578.39it/s][VALIDATION] openwebtext | lines=176999 corrupted=0 encoding_errors=206
-[VALIDATION] openwebtext | lines=177999 corrupted=0 encoding_errors=206
-Normalizing openwebtext:   2%|2         | 178143/8013769 [00:54<1:52:48, 1157.65it/s][VALIDATION] openwebtext | lines=178999 corrupted=0 encoding_errors=206
-Normalizing openwebtext:   2%|2         | 179157/8013769 [00:57<2:10:41, 999.11it/s] [VALIDATION] openwebtext | lines=179998 corrupted=0 encoding_errors=207

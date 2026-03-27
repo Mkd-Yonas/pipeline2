@@ -1,9 +1,0 @@
-
-[Stage0.5] Normalizer START
-
-
-===== NORMALIZATION (RAW → JSONL) START =====
-
-[INFO] counting total samples: falcon-refinedweb
-[START] falcon-refinedweb
-Normalizing falcon-refinedweb:   0%|          | 0/18541414 [00:00<?, ?it/s][VALIDATION] falcon-refinedweb | lines=0 corrupted=0 encoding_errors=0

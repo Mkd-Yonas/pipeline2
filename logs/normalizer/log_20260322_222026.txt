@@ -1,182 +1,0 @@
-
-[Stage0.5] Normalizer START
-
-
-===== NORMALIZATION (RAW → JSONL) START =====
-
-[RESUME] openwebtext from index 111997
-Normalizing openwebtext:   0%|          | 0/8013769 [00:00<?, ?it/s]Normalizing openwebtext:   1%|1         | 111998/8013769 [00:01<02:05, 63008.65it/s][VALIDATION] openwebtext | lines=112999 corrupted=0 encoding_errors=134
-[VALIDATION] openwebtext | lines=113999 corrupted=0 encoding_errors=134
-[VALIDATION] openwebtext | lines=114998 corrupted=0 encoding_errors=136
-[VALIDATION] openwebtext | lines=115999 corrupted=0 encoding_errors=137
-[VALIDATION] openwebtext | lines=116998 corrupted=0 encoding_errors=138
-[VALIDATION] openwebtext | lines=117998 corrupted=0 encoding_errors=139
-Normalizing openwebtext:   1%|1         | 118299/8013769 [00:15<23:03, 5708.62it/s] [VALIDATION] openwebtext | lines=119000 corrupted=0 encoding_errors=140
-Normalizing openwebtext:   1%|1         | 118998/8013769 [00:17<27:50, 4725.99it/s][VALIDATION] openwebtext | lines=119999 corrupted=0 encoding_errors=140
-[VALIDATION] openwebtext | lines=120999 corrupted=0 encoding_errors=144
-Normalizing openwebtext:   2%|1         | 121611/8013769 [00:22<40:10, 3274.66it/s][VALIDATION] openwebtext | lines=121999 corrupted=0 encoding_errors=144
-[VALIDATION] openwebtext | lines=122999 corrupted=0 encoding_errors=145
-Normalizing openwebtext:   2%|1         | 123056/8013769 [00:27<57:30, 2287.13it/s][VALIDATION] openwebtext | lines=123999 corrupted=0 encoding_errors=146
-Normalizing openwebtext:   2%|1         | 123998/8013769 [00:29<1:08:32, 1918.51it/s][VALIDATION] openwebtext | lines=124998 corrupted=0 encoding_errors=146
-Normalizing openwebtext:   2%|1         | 124998/8013769 [00:32<1:22:47, 1587.94it/s][VALIDATION] openwebtext | lines=125999 corrupted=0 encoding_errors=150
-Normalizing openwebtext:   2%|1         | 125998/8013769 [00:34<1:40:42, 1305.42it/s][VALIDATION] openwebtext | lines=127000 corrupted=0 encoding_errors=153
-Normalizing openwebtext:   2%|1         | 126998/8013769 [00:36<2:02:16, 1074.99it/s][VALIDATION] openwebtext | lines=127999 corrupted=0 encoding_errors=154
-Normalizing openwebtext:   2%|1         | 127998/8013769 [00:39<2:27:03, 893.72it/s] [VALIDATION] openwebtext | lines=129000 corrupted=0 encoding_errors=155
-Normalizing openwebtext:   2%|1         | 128998/8013769 [00:41<2:54:01, 755.11it/s][VALIDATION] openwebtext | lines=129998 corrupted=0 encoding_errors=155
-Normalizing openwebtext:   2%|1         | 129998/8013769 [00:44<3:21:28, 652.15it/s][VALIDATION] openwebtext | lines=130999 corrupted=0 encoding_errors=157
-Normalizing openwebtext:   2%|1         | 130998/8013769 [00:47<3:48:10, 575.78it/s][VALIDATION] openwebtext | lines=131999 corrupted=0 encoding_errors=159
-Normalizing openwebtext:   2%|1         | 131998/8013769 [00:49<4:12:05, 521.10it/s][VALIDATION] openwebtext | lines=132999 corrupted=0 encoding_errors=159
-Normalizing openwebtext:   2%|1         | 132998/8013769 [00:52<4:32:59, 481.15it/s][VALIDATION] openwebtext | lines=133999 corrupted=0 encoding_errors=159
-Normalizing openwebtext:   2%|1         | 133998/8013769 [00:54<4:50:05, 452.71it/s][VALIDATION] openwebtext | lines=134999 corrupted=0 encoding_errors=160
-Normalizing openwebtext:   2%|1         | 134998/8013769 [00:57<5:04:32, 431.18it/s][VALIDATION] openwebtext | lines=135999 corrupted=0 encoding_errors=160
-Normalizing openwebtext:   2%|1         | 135998/8013769 [00:59<5:15:50, 415.70it/s][VALIDATION] openwebtext | lines=136999 corrupted=0 encoding_errors=161
-Normalizing openwebtext:   2%|1         | 136998/8013769 [01:02<5:24:38, 404.37it/s][VALIDATION] openwebtext | lines=137997 corrupted=0 encoding_errors=161
-Normalizing openwebtext:   2%|1         | 137998/8013769 [01:05<5:32:13, 395.11it/s][VALIDATION] openwebtext | lines=139000 corrupted=0 encoding_errors=162
-Normalizing openwebtext:   2%|1         | 138998/8013769 [01:07<5:37:50, 388.49it/s][VALIDATION] openwebtext | lines=139998 corrupted=0 encoding_errors=163
-Normalizing openwebtext:   2%|1         | 139998/8013769 [01:10<5:43:04, 382.51it/s][VALIDATION] openwebtext | lines=140999 corrupted=0 encoding_errors=164
-Normalizing openwebtext:   2%|1         | 140998/8013769 [01:13<5:47:33, 377.52it/s][VALIDATION] openwebtext | lines=141999 corrupted=0 encoding_errors=164
-Normalizing openwebtext:   2%|1         | 141998/8013769 [01:16<5:50:58, 373.81it/s][VALIDATION] openwebtext | lines=142999 corrupted=0 encoding_errors=166
-Normalizing openwebtext:   2%|1         | 142998/8013769 [01:18<5:53:50, 370.73it/s][VALIDATION] openwebtext | lines=143998 corrupted=0 encoding_errors=166
-Normalizing openwebtext:   2%|1         | 143998/8013769 [01:21<5:57:20, 367.05it/s][VALIDATION] openwebtext | lines=144998 corrupted=0 encoding_errors=166
-Normalizing openwebtext:   2%|1         | 144998/8013769 [01:24<6:00:19, 363.96it/s][VALIDATION] openwebtext | lines=146000 corrupted=0 encoding_errors=167
-Normalizing openwebtext:   2%|1         | 145998/8013769 [01:27<6:02:51, 361.37it/s][VALIDATION] openwebtext | lines=146998 corrupted=0 encoding_errors=168
-Normalizing openwebtext:   2%|1         | 146998/8013769 [01:30<6:06:21, 357.88it/s][VALIDATION] openwebtext | lines=147998 corrupted=0 encoding_errors=170
-Normalizing openwebtext:   2%|1         | 147998/8013769 [01:33<6:08:57, 355.31it/s][VALIDATION] openwebtext | lines=148998 corrupted=0 encoding_errors=170
-Normalizing openwebtext:   2%|1         | 148998/8013769 [01:35<6:11:32, 352.80it/s][VALIDATION] openwebtext | lines=149999 corrupted=0 encoding_errors=174
-Normalizing openwebtext:   2%|1         | 149998/8013769 [01:38<6:13:39, 350.76it/s][VALIDATION] openwebtext | lines=150999 corrupted=0 encoding_errors=175
-Normalizing openwebtext:   2%|1         | 150998/8013769 [01:41<6:16:25, 348.14it/s][VALIDATION] openwebtext | lines=151999 corrupted=0 encoding_errors=177
-Normalizing openwebtext:   2%|1         | 151998/8013769 [01:44<6:18:49, 345.88it/s][VALIDATION] openwebtext | lines=152999 corrupted=0 encoding_errors=177
-Normalizing openwebtext:   2%|1         | 152998/8013769 [01:47<6:21:01, 343.85it/s][VALIDATION] openwebtext | lines=153999 corrupted=0 encoding_errors=178
-Normalizing openwebtext:   2%|1         | 153998/8013769 [01:50<6:23:42, 341.39it/s][VALIDATION] openwebtext | lines=154999 corrupted=0 encoding_errors=178
-Normalizing openwebtext:   2%|1         | 154998/8013769 [01:53<6:26:36, 338.78it/s][VALIDATION] openwebtext | lines=155997 corrupted=0 encoding_errors=181
-Normalizing openwebtext:   2%|1         | 155998/8013769 [01:56<6:29:03, 336.61it/s][VALIDATION] openwebtext | lines=156999 corrupted=0 encoding_errors=181
-Normalizing openwebtext:   2%|1         | 156998/8013769 [01:59<6:31:27, 334.51it/s][VALIDATION] openwebtext | lines=157999 corrupted=0 encoding_errors=182
-Normalizing openwebtext:   2%|1         | 157998/8013769 [02:02<6:33:35, 332.65it/s][VALIDATION] openwebtext | lines=158999 corrupted=0 encoding_errors=184
-Normalizing openwebtext:   2%|1         | 158998/8013769 [02:05<6:36:54, 329.83it/s][VALIDATION] openwebtext | lines=160000 corrupted=0 encoding_errors=185
-Normalizing openwebtext:   2%|1         | 159998/8013769 [02:08<6:39:48, 327.40it/s][VALIDATION] openwebtext | lines=160999 corrupted=0 encoding_errors=187
-Normalizing openwebtext:   2%|2         | 160998/8013769 [02:12<6:42:08, 325.46it/s][VALIDATION] openwebtext | lines=161998 corrupted=0 encoding_errors=187
-[STOP] openwebtext chunk limit
-[VALIDATION] openwebtext | lines=161998 corrupted=0 encoding_errors=187
-[DONE] openwebtext → 50000 docs
-[STATS] {'total_seen': 50000, 'written': 50000, 'no_text': 0, 'empty_text': 0, 'error': 0}
-[RESUME] namuwiki from index 99998
-
-Normalizing namuwiki:   0%|          | 0/565293 [00:00<?, ?it/s][ANormalizing openwebtext:   2%|2         | 161997/8013769 [02:18<1:51:42, 1171.48it/s]
-
-Normalizing namuwiki:  18%|#7        | 99999/565293 [00:18<01:27, 5312.03it/s][A[VALIDATION] namuwiki | lines=100999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  18%|#7        | 100999/565293 [00:24<02:03, 3765.86it/s][A[VALIDATION] namuwiki | lines=101999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  18%|#8        | 101999/565293 [00:30<02:52, 2679.45it/s][A[VALIDATION] namuwiki | lines=103000 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  18%|#8        | 102999/565293 [00:36<04:01, 1915.97it/s][A[VALIDATION] namuwiki | lines=103999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  18%|#8        | 103999/565293 [00:41<05:33, 1384.06it/s][A[VALIDATION] namuwiki | lines=105000 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  19%|#8        | 104999/565293 [00:47<07:33, 1014.22it/s][A[VALIDATION] namuwiki | lines=105999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  19%|#8        | 105999/565293 [00:53<10:07, 755.98it/s] [A
-Normalizing namuwiki:  19%|#8        | 106909/565293 [00:53<09:21, 816.81it/s][A[VALIDATION] namuwiki | lines=106999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  19%|#8        | 107218/565293 [00:59<14:33, 524.70it/s][A[VALIDATION] namuwiki | lines=107999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  19%|#9        | 107999/565293 [01:05<19:51, 383.88it/s][A
-Normalizing namuwiki:  19%|#9        | 108806/565293 [01:05<16:58, 448.31it/s][A[VALIDATION] namuwiki | lines=109000 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  19%|#9        | 109159/565293 [01:11<26:44, 284.22it/s][A[VALIDATION] namuwiki | lines=109999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  19%|#9        | 109999/565293 [01:18<33:17, 227.98it/s][A[VALIDATION] namuwiki | lines=111000 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  20%|#9        | 110999/565293 [01:24<37:03, 204.32it/s][A[VALIDATION] namuwiki | lines=111997 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  20%|#9        | 111999/565293 [01:30<39:54, 189.34it/s][A[VALIDATION] namuwiki | lines=112998 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  20%|#9        | 112999/565293 [01:36<42:07, 178.96it/s][A[VALIDATION] namuwiki | lines=113999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  20%|##        | 113999/565293 [01:43<43:44, 171.92it/s][A[VALIDATION] namuwiki | lines=114997 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  20%|##        | 114999/565293 [01:49<45:02, 166.64it/s][A[VALIDATION] namuwiki | lines=116000 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  21%|##        | 115999/565293 [01:56<46:03, 162.56it/s][A[VALIDATION] namuwiki | lines=116998 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  21%|##        | 116999/565293 [02:02<46:49, 159.56it/s][A[VALIDATION] namuwiki | lines=117999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  21%|##        | 117999/565293 [02:09<47:26, 157.16it/s][A[VALIDATION] namuwiki | lines=119000 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  21%|##1       | 118999/565293 [02:15<47:57, 155.08it/s][A[VALIDATION] namuwiki | lines=119999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  21%|##1       | 119999/565293 [02:22<48:25, 153.24it/s][A[VALIDATION] namuwiki | lines=121000 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  21%|##1       | 120999/565293 [02:29<48:48, 151.69it/s][A[VALIDATION] namuwiki | lines=121999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  22%|##1       | 121999/565293 [02:36<49:11, 150.17it/s][A[VALIDATION] namuwiki | lines=123000 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  22%|##1       | 122999/565293 [02:43<49:32, 148.82it/s][A[VALIDATION] namuwiki | lines=124000 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  22%|##1       | 123999/565293 [02:50<49:53, 147.42it/s][A[VALIDATION] namuwiki | lines=124998 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  22%|##2       | 124999/565293 [02:57<50:12, 146.13it/s][A[VALIDATION] namuwiki | lines=126000 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  22%|##2       | 125999/565293 [03:04<50:28, 145.05it/s][A[VALIDATION] namuwiki | lines=126999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  22%|##2       | 126999/565293 [03:11<50:45, 143.92it/s][A[VALIDATION] namuwiki | lines=127999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  23%|##2       | 127999/565293 [03:18<51:01, 142.86it/s][A[VALIDATION] namuwiki | lines=128999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  23%|##2       | 128999/565293 [03:25<51:17, 141.76it/s][A
-Normalizing namuwiki:  23%|##2       | 129966/565293 [03:25<36:24, 199.29it/s][A[VALIDATION] namuwiki | lines=129997 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  23%|##3       | 130266/565293 [03:32<52:10, 138.98it/s][A[VALIDATION] namuwiki | lines=130998 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  23%|##3       | 130999/565293 [03:40<57:48, 125.21it/s][A[VALIDATION] namuwiki | lines=131999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  23%|##3       | 131999/565293 [03:47<56:05, 128.76it/s][A
-Normalizing namuwiki:  24%|##3       | 132900/565293 [03:47<38:33, 186.89it/s][A[VALIDATION] namuwiki | lines=132997 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  24%|##3       | 133248/565293 [03:54<55:23, 129.98it/s][A[VALIDATION] namuwiki | lines=133999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  24%|##3       | 133999/565293 [04:02<1:00:21, 119.10it/s][A[VALIDATION] namuwiki | lines=135000 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  24%|##3       | 134999/565293 [04:09<57:50, 123.99it/s]  [A[VALIDATION] namuwiki | lines=135999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  24%|##4       | 135999/565293 [04:17<56:26, 126.78it/s][A[VALIDATION] namuwiki | lines=136999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  24%|##4       | 136999/565293 [04:25<55:40, 128.22it/s][A[VALIDATION] namuwiki | lines=137998 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  24%|##4       | 137999/565293 [04:32<55:16, 128.83it/s][A[VALIDATION] namuwiki | lines=138999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  25%|##4       | 138999/565293 [04:40<55:03, 129.05it/s][A[VALIDATION] namuwiki | lines=140000 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  25%|##4       | 139999/565293 [04:48<54:58, 128.95it/s][A[VALIDATION] namuwiki | lines=140998 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  25%|##4       | 140999/565293 [04:55<54:58, 128.63it/s][A
-Normalizing namuwiki:  25%|##5       | 141826/565293 [04:56<40:29, 174.32it/s][A[VALIDATION] namuwiki | lines=141999 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  25%|##5       | 142092/565293 [05:03<58:40, 120.20it/s][A
-Normalizing namuwiki:  25%|##5       | 142751/565293 [05:04<42:34, 165.41it/s][A[VALIDATION] namuwiki | lines=142998 corrupted=0 encoding_errors=6
-
-Normalizing namuwiki:  25%|##5       | 143080/565293 [05:11<1:03:32, 110.73it/s][A[VALIDATION] namuwiki | lines=144000 corrupted=0 encoding_errors=7
-
-Normalizing namuwiki:  25%|##5       | 143999/565293 [05:19<1:02:32, 112.27it/s][A[VALIDATION] namuwiki | lines=144999 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  26%|##5       | 144999/565293 [05:28<1:00:09, 116.43it/s][A[VALIDATION] namuwiki | lines=145999 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  26%|##5       | 145999/565293 [05:36<58:55, 118.58it/s]  [A
-Normalizing namuwiki:  26%|##5       | 146937/565293 [05:36<40:09, 173.66it/s][A[VALIDATION] namuwiki | lines=146998 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  26%|##6       | 147280/565293 [05:44<58:07, 119.88it/s][A[VALIDATION] namuwiki | lines=147999 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  26%|##6       | 147999/565293 [05:52<1:04:32, 107.77it/s][A[VALIDATION] namuwiki | lines=149000 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  26%|##6       | 148999/565293 [06:00<1:01:51, 112.16it/s][A[VALIDATION] namuwiki | lines=149999 corrupted=0 encoding_errors=8
-[STOP] namuwiki chunk limit
-[VALIDATION] namuwiki | lines=149999 corrupted=0 encoding_errors=8
-[DONE] namuwiki → 50000 docs
-[STATS] {'total_seen': 50000, 'written': 50000, 'no_text': 0, 'empty_text': 0, 'error': 0}
-
-===== NORMALIZATION COMPLETE =====
-
-Normalizing namuwiki:  27%|##6       | 149998/565293 [06:18<17:26, 396.74it/s]  
-
-[Stage0.5] Normalizer DONE
-

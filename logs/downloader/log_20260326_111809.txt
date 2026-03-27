@@ -1,40 +1,0 @@
-
-[Stage0] RAW Downloader START
-
-
-===== HUGGING FACE RAW DOWNLOAD START =====
-
-
-[DATASET] openwebtext
-[SKIP] already completed: openwebtext
-
-[DATASET] gutenberg
-[SKIP] already completed: gutenberg
-
-[DATASET] namuwiki
-[SKIP] already completed: namuwiki
-
-[DATASET] arxiv-tex-corpus-full
-[SKIP] already completed: arxiv-tex-corpus-full
-
-[DATASET] github-top-code
-[SKIP] already completed: github-top-code
-[SKIP] AI Hub data: aihub_modu
-[SKIP] AI Hub data: aihub_books
-[SKIP] AI Hub data: aihub_online_colloquial
-
-===== RAW DOWNLOAD COMPLETE =====
-
-
-===== AIHUB DOWNLOAD START =====
-
-
-[DATASET] aihub_modu
-[SKIP] already completed
-
-[DATASET] aihub_books
-[SKIP] already completed
-
-[DATASET] aihub_online_colloquial
-[CMD] /home/work/trainee/pipeline/aihubshell -mode d -datasetkey 625 -aihubapikey F1F26249-638F-4DB9-AEEB-8A60F832F301
-[11:18:10] downloaded=0B | files=0 | speed=0B/s | elapsed=00:00:00[11:18:12] downloaded=10.04MB | files=1 | speed=5.02MB/s | elapsed=00:00:02[11:18:14] downloaded=41.71MB | files=1 | speed=15.83MB/s | elapsed=00:00:04[11:18:16] downloaded=75.52MB | files=1 | speed=16.90MB/s | elapsed=00:00:06[11:18:18] downloaded=125.69MB | files=1 | speed=25.08MB/s | elapsed=00:00:08[11:18:20] downloaded=176.96MB | files=1 | speed=25.64MB/s | elapsed=00:00:10[11:18:22] downloaded=234.26MB | files=1 | speed=28.64MB/s | elapsed=00:00:12[11:18:24] downloaded=304.86MB | files=1 | speed=35.30MB/s | elapsed=00:00:14[11:18:26] downloaded=353.90MB | files=1 | speed=24.52MB/s | elapsed=00:00:16[11:18:28] downloaded=409.70MB | files=1 | speed=27.90MB/s | elapsed=00:00:18

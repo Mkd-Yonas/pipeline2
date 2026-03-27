@@ -1,155 +1,0 @@
-
-[Stage1] Processing START
-
-
-===== STAGE1 START: openwebtext =====
-[RESUME] openwebtext from index 99999
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-openwebtext:   0%|          | 0/100000 [00:00<?, ?it/s]openwebtext:   2%|2         | 2439/100000 [00:00<00:04, 24386.36it/s]openwebtext:   5%|4         | 4878/100000 [00:00<00:04, 22795.91it/s]openwebtext:   8%|7         | 7620/100000 [00:00<00:03, 24827.48it/s]openwebtext:  10%|#         | 10115/100000 [00:00<00:03, 23832.59it/s]openwebtext:  13%|#2        | 12510/100000 [00:00<00:03, 22122.56it/s]openwebtext:  15%|#4        | 14744/100000 [00:00<00:04, 21220.07it/s]openwebtext:  17%|#7        | 17199/100000 [00:00<00:03, 22218.95it/s]openwebtext:  20%|#9        | 19648/100000 [00:00<00:03, 22011.04it/s]openwebtext:  23%|##2       | 22658/100000 [00:00<00:03, 23283.06it/s]openwebtext:  25%|##5       | 25171/100000 [00:01<00:03, 22774.79it/s]openwebtext:  28%|##7       | 27711/100000 [00:01<00:03, 23507.42it/s]openwebtext:  30%|###       | 30204/100000 [00:01<00:02, 23912.50it/s]openwebtext:  33%|###2      | 32650/100000 [00:01<00:02, 23519.18it/s]openwebtext:  35%|###5      | 35130/100000 [00:01<00:02, 23886.94it/s]openwebtext:  38%|###7      | 37661/100000 [00:01<00:02, 24301.35it/s]openwebtext:  40%|####      | 40233/100000 [00:01<00:02, 24717.26it/s]openwebtext:  43%|####2     | 42710/100000 [00:01<00:02, 23653.52it/s]openwebtext:  45%|####5     | 45088/100000 [00:01<00:02, 23518.88it/s]openwebtext:  47%|####7     | 47449/100000 [00:02<00:02, 23544.97it/s]openwebtext:  50%|#####     | 50461/100000 [00:02<00:02, 24477.49it/s]openwebtext:  53%|#####2    | 52953/100000 [00:02<00:01, 24604.08it/s]openwebtext:  55%|#####5    | 55413/100000 [00:02<00:01, 23660.57it/s]openwebtext:  58%|#####7    | 57948/100000 [00:02<00:01, 24138.72it/s]openwebtext:  61%|######    | 60653/100000 [00:02<00:01, 24980.31it/s]openwebtext:  63%|######3   | 63159/100000 [00:02<00:01, 24926.65it/s]openwebtext:  66%|######5   | 65657/100000 [00:02<00:01, 23929.69it/s]openwebtext:  68%|######8   | 68061/100000 [00:02<00:01, 23790.12it/s]openwebtext:  70%|#######   | 70447/100000 [00:02<00:01, 22990.61it/s]openwebtext:  73%|#######2  | 72846/100000 [00:03<00:01, 22758.56it/s]openwebtext:  75%|#######5  | 75128/100000 [00:03<00:01, 16841.85it/s]openwebtext:  77%|#######7  | 77032/100000 [00:03<00:01, 16135.19it/s]openwebtext:  79%|#######8  | 78796/100000 [00:03<00:01, 15274.07it/s]openwebtext:  80%|########  | 80426/100000 [00:03<00:01, 13547.59it/s]openwebtext:  82%|########1 | 81871/100000 [00:03<00:01, 13083.34it/s]openwebtext:  83%|########3 | 83236/100000 [00:03<00:01, 12930.02it/s]openwebtext:  85%|########4 | 84566/100000 [00:04<00:01, 11297.26it/s]openwebtext:  86%|########5 | 85877/100000 [00:04<00:01, 10818.93it/s]openwebtext:  87%|########6 | 86992/100000 [00:04<00:01, 10436.63it/s]openwebtext:  89%|########8 | 88601/100000 [00:04<00:01, 11385.65it/s]openwebtext:  90%|######### | 90440/100000 [00:04<00:00, 13150.66it/s]openwebtext:  95%|#########5| 95403/100000 [00:04<00:00, 22806.45it/s]openwebtext: 100%|##########| 100000/100000 [00:04<00:00, 20794.21it/s]
-
-=== STAGE1 REPORT ===
-dataset: openwebtext
-timestamp: 2026-03-22 21:19:06
-processed: 59845
-non_text: 0
-norm_fail: 0
-quality: 5042
-lang_low: 299
-toxic: 34817
-====================
-
-Stage1 Done: openwebtext | final index=99999
-
-===== STAGE1 START: namuwiki =====
-[RESUME] namuwiki from index 99000
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-namuwiki:   0%|          | 0/100000 [00:00<?, ?it/s]Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-namuwiki:   1%|          | 897/100000 [00:00<00:12, 8071.77it/s]namuwiki:   2%|1         | 1705/100000 [00:00<00:15, 6383.04it/s]namuwiki:   3%|2         | 2771/100000 [00:00<00:12, 8043.35it/s]namuwiki:   4%|4         | 4280/100000 [00:00<00:09, 10553.42it/s]namuwiki:   5%|5         | 5437/100000 [00:00<00:08, 10895.83it/s]namuwiki:   7%|6         | 6561/100000 [00:00<00:08, 10499.45it/s]namuwiki:   8%|7         | 7636/100000 [00:00<00:09, 9393.70it/s] namuwiki:   9%|8         | 8609/100000 [00:00<00:10, 9106.94it/s]namuwiki:  10%|9         | 9609/100000 [00:01<00:09, 9354.11it/s]namuwiki:  11%|#         | 10563/100000 [00:01<00:09, 9102.37it/s]namuwiki:  11%|#1        | 11486/100000 [00:01<00:09, 9096.90it/s]namuwiki:  12%|#2        | 12405/100000 [00:01<00:10, 8684.70it/s]namuwiki:  13%|#3        | 13330/100000 [00:01<00:09, 8842.95it/s]namuwiki:  14%|#4        | 14347/100000 [00:01<00:09, 9046.52it/s]namuwiki:  15%|#5        | 15257/100000 [00:01<00:09, 8961.60it/s]namuwiki:  16%|#6        | 16297/100000 [00:01<00:08, 9374.85it/s]namuwiki:  17%|#7        | 17239/100000 [00:01<00:08, 9330.43it/s]namuwiki:  18%|#8        | 18175/100000 [00:02<00:09, 8594.31it/s]namuwiki:  19%|#9        | 19477/100000 [00:02<00:08, 9499.21it/s]namuwiki:  21%|##        | 20831/100000 [00:02<00:07, 10618.74it/s]namuwiki:  22%|##1       | 21908/100000 [00:02<00:08, 9188.64it/s] namuwiki:  23%|##2       | 22869/100000 [00:02<00:08, 9214.87it/s]namuwiki:  24%|##3       | 23820/100000 [00:02<00:08, 9155.33it/s]namuwiki:  25%|##4       | 24756/100000 [00:02<00:10, 6930.29it/s]namuwiki:  26%|##5       | 25539/100000 [00:02<00:11, 6534.49it/s]namuwiki:  26%|##6       | 26255/100000 [00:03<00:11, 6594.23it/s]namuwiki:  27%|##7       | 27035/100000 [00:03<00:10, 6686.37it/s]namuwiki:  28%|##7       | 27737/100000 [00:03<00:11, 6138.52it/s]namuwiki:  28%|##8       | 28378/100000 [00:03<00:12, 5814.25it/s]namuwiki:  29%|##9       | 29335/100000 [00:03<00:10, 6746.94it/s]namuwiki:  30%|###       | 30042/100000 [00:03<00:12, 5397.20it/s]namuwiki:  31%|###       | 30678/100000 [00:03<00:12, 5585.34it/s]namuwiki:  31%|###1      | 31285/100000 [00:04<00:14, 4795.79it/s]namuwiki:  32%|###1      | 31812/100000 [00:04<00:15, 4332.93it/s]namuwiki:  33%|###2      | 32618/100000 [00:04<00:13, 5163.04it/s]namuwiki:  33%|###3      | 33188/100000 [00:04<00:14, 4454.20it/s]namuwiki:  34%|###3      | 33684/100000 [00:04<00:14, 4549.85it/s]namuwiki:  34%|###4      | 34177/100000 [00:04<00:15, 4255.20it/s]namuwiki:  36%|###5      | 35691/100000 [00:04<00:09, 6877.67it/s]namuwiki:  38%|###7      | 37665/100000 [00:04<00:06, 10168.82it/s]namuwiki:  40%|###9      | 39725/100000 [00:04<00:04, 12961.59it/s]namuwiki:  41%|####1     | 41458/100000 [00:05<00:04, 14169.19it/s]namuwiki:  43%|####3     | 43381/100000 [00:05<00:03, 15602.41it/s]namuwiki:  46%|####5     | 45561/100000 [00:05<00:03, 17386.88it/s]namuwiki:  47%|####7     | 47357/100000 [00:05<00:03, 17463.73it/s]namuwiki:  49%|####9     | 49144/100000 [00:05<00:03, 15814.09it/s]namuwiki:  51%|#####1    | 51008/100000 [00:05<00:02, 16586.13it/s]namuwiki:  53%|#####2    | 52833/100000 [00:05<00:02, 17048.52it/s]namuwiki:  55%|#####4    | 54575/100000 [00:05<00:02, 16964.13it/s]namuwiki:  56%|#####6    | 56417/100000 [00:05<00:02, 17382.86it/s]namuwiki:  58%|#####8    | 58235/100000 [00:06<00:02, 17612.84it/s]namuwiki:  60%|######    | 60011/100000 [00:06<00:02, 17537.99it/s]namuwiki:  62%|######1   | 61950/100000 [00:06<00:02, 18080.02it/s]namuwiki:  64%|######3   | 63766/100000 [00:06<00:02, 18021.40it/s]namuwiki:  66%|######5   | 65677/100000 [00:06<00:01, 18342.95it/s]namuwiki:  68%|######7   | 67516/100000 [00:06<00:01, 17921.57it/s]namuwiki:  69%|######9   | 69490/100000 [00:06<00:01, 18448.25it/s]namuwiki:  71%|#######1  | 71340/100000 [00:06<00:01, 18156.80it/s]namuwiki:  73%|#######3  | 73340/100000 [00:06<00:01, 18678.89it/s]namuwiki:  75%|#######5  | 75212/100000 [00:06<00:01, 18223.69it/s]namuwiki:  77%|#######7  | 77174/100000 [00:07<00:01, 18628.53it/s]namuwiki:  80%|#######9  | 79531/100000 [00:07<00:01, 20074.59it/s]namuwiki:  82%|########1 | 81545/100000 [00:07<00:00, 19554.27it/s]namuwiki:  84%|########3 | 83508/100000 [00:07<00:00, 18566.58it/s]namuwiki:  85%|########5 | 85397/100000 [00:07<00:00, 18641.53it/s]namuwiki:  87%|########7 | 87378/100000 [00:07<00:00, 18976.47it/s]namuwiki:  89%|########9 | 89284/100000 [00:07<00:00, 18860.88it/s]namuwiki:  91%|#########1| 91176/100000 [00:07<00:00, 18797.98it/s]namuwiki:  93%|#########3| 93315/100000 [00:07<00:00, 19549.82it/s]namuwiki:  95%|#########5| 95275/100000 [00:07<00:00, 19431.24it/s]namuwiki:  97%|#########7| 97222/100000 [00:08<00:00, 18876.58it/s]
-=== STAGE1 REPORT ===
-dataset: namuwiki
-timestamp: 2026-03-22 21:19:19
-processed: 72424
-non_text: 0
-norm_fail: 82
-quality: 4375
-lang_low: 49
-toxic: 12087
-====================
-
-[RESOURCE] STAGE1-namuwiki | CPU=8.4% MEM=7.2%
-[namuwiki] progress=99.00% saved=99000 speed=8842.81 docs/sec
-namuwiki:  99%|#########9| 99149/100000 [00:08<00:00, 18989.71it/s]namuwiki: 100%|##########| 100000/100000 [00:08<00:00, 12007.05it/s]
-
-=== STAGE1 REPORT ===
-dataset: namuwiki
-timestamp: 2026-03-22 21:19:35
-processed: 73263
-non_text: 0
-norm_fail: 82
-quality: 4415
-lang_low: 49
-toxic: 12208
-====================
-
-Stage1 Done: namuwiki | final index=99999
-END
-
-[Stage1] Processing DONE
-

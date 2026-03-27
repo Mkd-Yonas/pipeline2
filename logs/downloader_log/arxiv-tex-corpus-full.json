@@ -1,9 +1,0 @@
-{
-  "dataset": "arxiv-tex-corpus-full",
-  "file_path": "data/normalized/arxiv-tex-corpus-full.jsonl",
-  "total_lines": 1089470,
-  "corrupted_lines": 0,
-  "encoding_errors": 32664,
-  "valid": false,
-  "timestamp": "2026-03-25T12:57:11.363535"
-}

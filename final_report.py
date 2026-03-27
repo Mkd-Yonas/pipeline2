@@ -4,7 +4,7 @@ import os
 # -----------------------------
 # 경로 설정
 # -----------------------------
-BASE = "reports"
+BASE = "evidence/reports"
 
 stage1_dir = os.path.join(BASE, "stage1_reports")
 stage2_path = os.path.join(BASE, "stage2", "stage2_report.jsonl")

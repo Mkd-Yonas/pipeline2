@@ -1,10 +1,10 @@
 tokenizer_path: tokenizer/keural_tokenizer.model
 
-global_target_tokens: 20000000000
+global_target_tokens: 500000000000
 
 shard_size_tokens: 50000
 
-deduplication:
+deduplication:  
   minhash_num_perm: 128
   similarity_threshold: 0.85
 
@@ -18,7 +18,7 @@ quality_filter:
   max_chars: 1000000
 
 domains:
-  english: 9000000000
-  korean: 9000000000
-  code: 1000000000
-  science: 1000000000
+  english: 175000000000
+  korean: 175000000000
+  code: 75000000000
+  science: 75000000000

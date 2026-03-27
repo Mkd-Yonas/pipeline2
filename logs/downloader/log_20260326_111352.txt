@@ -1,51 +1,0 @@
-
-[Stage0] RAW Downloader START
-
-
-===== HUGGING FACE RAW DOWNLOAD START =====
-
-
-[DATASET] openwebtext
-[SKIP] already completed: openwebtext
-
-[DATASET] gutenberg
-[INFO] snapshot_download
-[sedthh/gutenberg_english] 0/39 (0.0%) | 0.00 it/s | elapsed 00:00:00[sedthh/gutenberg_english] 0/39 (0.0%) | 0.00 it/s | elapsed 00:00:01[sedthh/gutenberg_english] 0/39 (0.0%) | 0.00 it/s | elapsed 00:00:02[sedthh/gutenberg_english] 4/39 (10.3%) | 4.00 it/s | elapsed 00:00:03[sedthh/gutenberg_english] 8/39 (20.5%) | 4.00 it/s | elapsed 00:00:04[sedthh/gutenberg_english] 10/39 (25.6%) | 2.00 it/s | elapsed 00:00:05[sedthh/gutenberg_english] 16/39 (41.0%) | 6.00 it/s | elapsed 00:00:06[sedthh/gutenberg_english] 18/39 (46.2%) | 2.00 it/s | elapsed 00:00:07[sedthh/gutenberg_english] 24/39 (61.5%) | 6.00 it/s | elapsed 00:00:08[sedthh/gutenberg_english] 27/39 (69.2%) | 3.00 it/s | elapsed 00:00:09[sedthh/gutenberg_english] 31/39 (79.5%) | 4.00 it/s | elapsed 00:00:10[sedthh/gutenberg_english] 35/39 (89.7%) | 4.00 it/s | elapsed 00:00:11
-[DONE] gutenberg | size=10.75GB files=118
-
-[DATASET] namuwiki
-[SKIP] already completed: namuwiki
-
-[DATASET] arxiv-tex-corpus-full
-[SKIP] already completed: arxiv-tex-corpus-full
-
-[DATASET] github-top-code
-[SKIP] already completed: github-top-code
-[SKIP] AI Hub data: aihub_modu
-[SKIP] AI Hub data: aihub_books
-[SKIP] AI Hub data: aihub_online_colloquial
-[INFO] Removing HF cache: data/hf_cache
-
-===== RAW DOWNLOAD COMPLETE =====
-
-
-===== AIHUB DOWNLOAD START =====
-
-
-[DATASET] aihub_modu
-[SKIP] already completed
-
-[DATASET] aihub_books
-[SKIP] already completed
-
-[DATASET] aihub_online_colloquial
-[CMD] /home/work/trainee/pipeline/aihubshell -mode d -datasetkey 625 -aihubapikey F1F26249-638F-4DB9-AEEB-8A60F832F301
-[11:14:05] downloaded=0B | files=0 | speed=0B/s | elapsed=00:00:00
-[INFO] no zip files found
-[DONE] aihub_online_colloquial | size=0.00GB files=0
-
-===== AIHUB DOWNLOAD COMPLETE =====
-
-
-[Stage0] RAW Downloader DONE
-

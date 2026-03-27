@@ -8,16 +8,16 @@ import glob
 # -------------------------
 # 경로 설정
 # -------------------------
-STAGE1_DIR = "reports/stage1_reports"
-STAGE2_META = "reports/stage2/stage2_report.jsonl"
-OUTPUT_DIR = "charts"
+STAGE1_DIR = "evidence/reports/stage1_reports"
+STAGE2_META = "evidence/reports/stage2/stage2_report.jsonl"
+OUTPUT_DIR = "evidence/charts"
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 
 
 META_DIR = "data/metadata"
-OUTPUT_DIR = "charts"
+OUTPUT_DIR = "evidence/charts"
 
 DATASET_META = "data/metadata/dataset_meta.jsonl"
 def plot_dataset_tokens():
@@ -121,7 +121,7 @@ def plot_filter_breakdown():
 # -------------------------
 # 3. Domain Token Distribution
 # -------------------------
-CHECKPOINT_PATH = "globalcheckpoint/global_checkpoint.json"
+CHECKPOINT_PATH = "checkpoint/globalcheckpoint/global_checkpoint.json"
 
 
 def plot_domain_tokens():
@@ -142,8 +142,8 @@ def plot_domain_tokens():
 # -------------------------
 # 4. Status Distribution
 # -------------------------
-STAGE2_REPORT = "reports/stage2/stage2_report.jsonl"
-OUTPUT_DIR = "charts"
+STAGE2_REPORT = "evidence/reports/stage2/stage2_report.jsonl"
+OUTPUT_DIR = "evidence/charts"
 
 
 def plot_status_distribution():

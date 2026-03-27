@@ -1,232 +1,0 @@
-
-[Stage2] Dedup + Shard START
-
-
-===== STAGE2 (BUCKET PARALLEL) START =====
-
-[SKIP] Routing already done — skipping to bucket stage
-
-[STEP2] Bucket Parallel Processing
-
-[2026-03-26 13:23:34][STAGE2] 0.00% (0/256) | 0.00 buckets/sec | CPU=0.0% MEM=7.4%
-  Bucket bucket_106.jsonl:   0%|          | 0/32548 [00:00<?, ?doc/s]  Bucket bucket_104.jsonl:   0%|          | 0/32265 [00:00<?, ?doc/s]  Bucket bucket_102.jsonl:   0%|          | 0/32356 [00:00<?, ?doc/s]  Bucket bucket_10.jsonl:   0%|          | 0/32600 [00:00<?, ?doc/s]  Bucket bucket_1.jsonl:   0%|          | 0/31991 [00:00<?, ?doc/s]  Bucket bucket_101.jsonl:   0%|          | 0/32694 [00:00<?, ?doc/s]  Bucket bucket_0.jsonl:   0%|          | 0/32454 [00:00<?, ?doc/s]  Bucket bucket_105.jsonl:   0%|          | 0/32485 [00:00<?, ?doc/s]  Bucket bucket_100.jsonl:   0%|          | 0/32357 [00:00<?, ?doc/s]  Bucket bucket_103.jsonl:   0%|          | 0/32276 [00:00<?, ?doc/s]  Bucket bucket_104.jsonl:   1%|          | 275/32265 [00:02<03:53, 137.08doc/s]  Bucket bucket_106.jsonl:   1%|          | 270/32548 [00:02<04:00, 134.27doc/s]  Bucket bucket_1.jsonl:   1%|1         | 333/31991 [00:02<03:10, 166.49doc/s]  Bucket bucket_102.jsonl:   1%|          | 268/32356 [00:02<03:59, 133.84doc/s]  Bucket bucket_10.jsonl:   1%|          | 276/32600 [00:02<03:54, 137.64doc/s]  Bucket bucket_0.jsonl:   1%|          | 276/32454 [00:02<03:55, 136.91doc/s]  Bucket bucket_100.jsonl:   1%|          | 282/32357 [00:02<03:48, 140.49doc/s]  Bucket bucket_103.jsonl:   1%|          | 277/32276 [00:02<03:51, 138.13doc/s]  Bucket bucket_105.jsonl:   1%|          | 267/32485 [00:02<04:02, 132.60doc/s]  Bucket bucket_101.jsonl:   1%|          | 247/32694 [00:02<04:36, 117.24doc/s]  Bucket bucket_104.jsonl:   2%|1         | 557/32265 [00:04<03:47, 139.30doc/s]  Bucket bucket_106.jsonl:   2%|1         | 566/32548 [00:04<03:44, 142.19doc/s]  Bucket bucket_10.jsonl:   2%|1         | 554/32600 [00:04<03:51, 138.39doc/s]  Bucket bucket_102.jsonl:   2%|1         | 555/32356 [00:04<03:49, 138.77doc/s]  Bucket bucket_0.jsonl:   2%|1         | 550/32454 [00:04<03:53, 136.61doc/s]  Bucket bucket_105.jsonl:   2%|1         | 552/32485 [00:04<03:50, 138.33doc/s]  Bucket bucket_100.jsonl:   2%|1         | 574/32357 [00:04<03:47, 139.90doc/s]  Bucket bucket_101.jsonl:   2%|1         | 526/32694 [00:04<04:08, 129.49doc/s]  Bucket bucket_103.jsonl:   2%|1         | 554/32276 [00:04<04:02, 130.72doc/s][2026-03-26 13:23:39][STAGE2] 0.00% (0/256) | 0.00 buckets/sec | CPU=7.3% MEM=7.5%
-  Bucket bucket_1.jsonl:   2%|2         | 666/31991 [00:04<03:29, 149.65doc/s]  Bucket bucket_106.jsonl:   3%|2         | 851/32548 [00:06<03:43, 141.70doc/s]  Bucket bucket_102.jsonl:   3%|2         | 833/32356 [00:06<03:50, 137.00doc/s]  Bucket bucket_0.jsonl:   3%|2         | 824/32454 [00:06<03:54, 135.12doc/s]  Bucket bucket_100.jsonl:   3%|2         | 854/32357 [00:06<03:45, 139.87doc/s]  Bucket bucket_101.jsonl:   3%|2         | 821/32694 [00:06<03:52, 137.06doc/s]  Bucket bucket_104.jsonl:   3%|2         | 836/32265 [00:06<03:55, 133.42doc/s]  Bucket bucket_10.jsonl:   3%|2         | 831/32600 [00:06<04:01, 131.76doc/s]  Bucket bucket_103.jsonl:   3%|2         | 816/32276 [00:06<04:01, 130.49doc/s]  Bucket bucket_105.jsonl:   3%|2         | 829/32485 [00:06<04:04, 129.33doc/s]  Bucket bucket_1.jsonl:   3%|3         | 971/31991 [00:06<03:25, 150.84doc/s]  Bucket bucket_106.jsonl:   4%|3         | 1141/32548 [00:08<03:39, 142.87doc/s]  Bucket bucket_102.jsonl:   4%|3         | 1142/32356 [00:08<03:37, 143.77doc/s]  Bucket bucket_0.jsonl:   3%|3         | 1111/32454 [00:08<03:46, 138.23doc/s]  Bucket bucket_101.jsonl:   3%|3         | 1111/32694 [00:08<03:45, 139.86doc/s]  Bucket bucket_104.jsonl:   4%|3         | 1132/32265 [00:08<03:44, 138.85doc/s]  Bucket bucket_100.jsonl:   4%|3         | 1134/32357 [00:08<03:49, 136.13doc/s]  Bucket bucket_103.jsonl:   3%|3         | 1078/32276 [00:08<04:00, 129.54doc/s]  Bucket bucket_105.jsonl:   3%|3         | 1092/32485 [00:08<04:01, 130.10doc/s]  Bucket bucket_1.jsonl:   4%|3         | 1275/31991 [00:08<03:28, 147.04doc/s]  Bucket bucket_10.jsonl:   3%|3         | 1096/32600 [00:08<04:12, 124.64doc/s][2026-03-26 13:23:44][STAGE2] 0.00% (0/256) | 0.00 buckets/sec | CPU=7.3% MEM=7.5%
-  Bucket bucket_106.jsonl:   4%|4         | 1427/32548 [00:10<03:42, 140.03doc/s]  Bucket bucket_0.jsonl:   4%|4         | 1388/32454 [00:10<03:47, 136.59doc/s]  Bucket bucket_101.jsonl:   4%|4         | 1430/32694 [00:10<03:33, 146.59doc/s]  Bucket bucket_102.jsonl:   4%|4         | 1430/32356 [00:10<03:40, 140.07doc/s]  Bucket bucket_100.jsonl:   4%|4         | 1414/32357 [00:10<03:45, 137.39doc/s]  Bucket bucket_103.jsonl:   4%|4         | 1363/32276 [00:10<03:50, 134.12doc/s]  Bucket bucket_104.jsonl:   4%|4         | 1411/32265 [00:10<03:47, 135.90doc/s]  Bucket bucket_105.jsonl:   4%|4         | 1354/32485 [00:10<04:01, 128.95doc/s]  Bucket bucket_10.jsonl:   4%|4         | 1348/32600 [00:10<04:10, 125.00doc/s]  Bucket bucket_1.jsonl:   5%|4         | 1570/31991 [00:10<03:29, 144.99doc/s]  Bucket bucket_106.jsonl:   5%|5         | 1733/32548 [00:12<03:33, 144.31doc/s]  Bucket bucket_103.jsonl:   5%|4         | 1603/32276 [00:12<03:52, 131.96doc/s]  Bucket bucket_1.jsonl:   6%|5         | 1797/31991 [00:12<03:24, 147.68doc/s]  Bucket bucket_100.jsonl:   5%|5         | 1728/32357 [00:12<03:35, 142.16doc/s]  Bucket bucket_102.jsonl:   5%|5         | 1719/32356 [00:12<03:36, 141.26doc/s]  Bucket bucket_0.jsonl:   5%|5         | 1673/32454 [00:12<03:43, 137.53doc/s]
-
-
-  Bucket bucket_10.jsonl:   5%|4         | 1559/32600 [00:12<04:02, 128.11doc/s]
-  Bucket bucket_106.jsonl:   5%|5         | 1737/32548 [00:12<03:36, 142.62doc/s]
-
-
-  Bucket bucket_104.jsonl:   5%|5         | 1673/32265 [00:12<03:42, 137.41doc/s]Process ForkPoolWorker-2:
-Process ForkPoolWorker-7:
-Process ForkPoolWorker-4:
-Process ForkPoolWorker-6:
-
-Process ForkPoolWorker-3:
-Process ForkPoolWorker-1:
-Process ForkPoolWorker-10:
-Process ForkPoolWorker-8:
-  Bucket bucket_105.jsonl:   5%|4         | 1612/32485 [00:12<03:52, 132.61doc/s]
-Process ForkPoolWorker-9:
-  Bucket bucket_101.jsonl:   5%|5         | 1698/32694 [00:12<03:42, 139.57doc/s]
-Process ForkPoolWorker-5:
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
-    result = (True, func(*args, **kwds))
-                    ^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
-    result = (True, func(*args, **kwds))
-                    ^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
-    result = (True, func(*args, **kwds))
-                    ^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
-    result = (True, func(*args, **kwds))
-                    ^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline2.py", line 318, in process_bucket
-    if dedup.is_near_duplicate(text, doc_id):
-       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
-    result = (True, func(*args, **kwds))
-                    ^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline2.py", line 318, in process_bucket
-    if dedup.is_near_duplicate(text, doc_id):
-       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/pipeline/paralized_pipeline2.py", line 318, in process_bucket
-    if dedup.is_near_duplicate(text, doc_id):
-       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
-    result = (True, func(*args, **kwds))
-                    ^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline2.py", line 318, in process_bucket
-    if dedup.is_near_duplicate(text, doc_id):
-       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/stage2/deduplicator.py", line 76, in is_near_duplicate
-    m = self._create_minhash(text)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline2.py", line 318, in process_bucket
-    if dedup.is_near_duplicate(text, doc_id):
-       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/stage2/deduplicator.py", line 76, in is_near_duplicate
-    m = self._create_minhash(text)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/stage2/deduplicator.py", line 76, in is_near_duplicate
-    m = self._create_minhash(text)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline2.py", line 318, in process_bucket
-    if dedup.is_near_duplicate(text, doc_id):
-       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/stage2/deduplicator.py", line 76, in is_near_duplicate
-    m = self._create_minhash(text)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/stage2/deduplicator.py", line 67, in _create_minhash
-    m.update(shingle.encode("utf-8"))
-  File "/home/work/trainee/pipeline/stage2/deduplicator.py", line 76, in is_near_duplicate
-    m = self._create_minhash(text)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/stage2/deduplicator.py", line 62, in _create_minhash
-    m = MinHash(num_perm=self.num_perm)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/stage2/deduplicator.py", line 62, in _create_minhash
-    m = MinHash(num_perm=self.num_perm)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/pipeline/stage2/deduplicator.py", line 76, in is_near_duplicate
-    m = self._create_minhash(text)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
-    result = (True, func(*args, **kwds))
-                    ^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/stage2/deduplicator.py", line 67, in _create_minhash
-    m.update(shingle.encode("utf-8"))
-  File "/home/work/trainee/pipeline/stage2/deduplicator.py", line 67, in _create_minhash
-    m.update(shingle.encode("utf-8"))
-  File "/home/work/.local/lib/python3.12/site-packages/datasketch/minhash.py", line 223, in update
-    phv = np.bitwise_and((a * hv + b) % _mersenne_prime, _max_hash)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/.local/lib/python3.12/site-packages/datasketch/minhash.py", line 151, in __init__
-    self.permutations = self._init_permutations(num_perm)
-                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/.local/lib/python3.12/site-packages/datasketch/minhash.py", line 151, in __init__
-    self.permutations = self._init_permutations(num_perm)
-                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/stage2/deduplicator.py", line 67, in _create_minhash
-    m.update(shingle.encode("utf-8"))
-  File "/home/work/.local/lib/python3.12/site-packages/datasketch/minhash.py", line 223, in update
-    phv = np.bitwise_and((a * hv + b) % _mersenne_prime, _max_hash)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline2.py", line 330, in process_bucket
-    tokens = token_counter.count(text)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/.local/lib/python3.12/site-packages/datasketch/minhash.py", line 223, in update
-    phv = np.bitwise_and((a * hv + b) % _mersenne_prime, _max_hash)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/.local/lib/python3.12/site-packages/datasketch/minhash.py", line 179, in _init_permutations
-    gen.randint(0, _mersenne_prime, dtype=np.uint64),
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/.local/lib/python3.12/site-packages/datasketch/minhash.py", line 174, in _init_permutations
-    gen = np.random.RandomState(self.seed)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/.local/lib/python3.12/site-packages/datasketch/minhash.py", line 223, in update
-    phv = np.bitwise_and((a * hv + b) % _mersenne_prime, _max_hash)
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/stage2/tokenizer_counter.py", line 35, in count
-    return len(self.sp.encode(text))
-               ^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
-    result = (True, func(*args, **kwds))
-                    ^^^^^^^^^^^^^^^^^^^
-KeyboardInterrupt
-KeyboardInterrupt
-  File "numpy/random/mtrand.pyx", line 184, in numpy.random.mtrand.RandomState.__init__
-KeyboardInterrupt
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/sentencepiece/__init__.py", line 549, in Encode
-    return self._EncodeAsIds(input, enable_sampling, nbest_size,
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-KeyboardInterrupt
-  File "/home/work/trainee/pipeline/paralized_pipeline2.py", line 318, in process_bucket
-    if dedup.is_near_duplicate(text, doc_id):
-       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "_mt19937.pyx", line 131, in numpy.random._mt19937.MT19937.__init__
-KeyboardInterrupt
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/sentencepiece/__init__.py", line 319, in _EncodeAsIds
-    return _sentencepiece.SentencePieceProcessor__EncodeAsIds(self, text, enable_sampling, nbest_size, alpha, add_bos, add_eos, reverse, emit_unk_piece)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "bit_generator.pyx", line 534, in numpy.random.bit_generator.BitGenerator.__init__
-  File "/home/work/trainee/pipeline/stage2/deduplicator.py", line 76, in is_near_duplicate
-    m = self._create_minhash(text)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "<frozen abc>", line 117, in __instancecheck__
-  File "/home/work/trainee/pipeline/stage2/deduplicator.py", line 62, in _create_minhash
-    m = MinHash(num_perm=self.num_perm)
-        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-KeyboardInterrupt
-KeyboardInterrupt
-  File "/home/work/.local/lib/python3.12/site-packages/datasketch/minhash.py", line 151, in __init__
-    self.permutations = self._init_permutations(num_perm)
-                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/.local/lib/python3.12/site-packages/datasketch/minhash.py", line 179, in _init_permutations
-    gen.randint(0, _mersenne_prime, dtype=np.uint64),
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-KeyboardInterrupt
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/pool.py", line 125, in worker
-    result = (True, func(*args, **kwds))
-                    ^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline2.py", line 330, in process_bucket
-    tokens = token_counter.count(text)
-             ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/stage2/tokenizer_counter.py", line 35, in count
-    return len(self.sp.encode(text))
-               ^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/sentencepiece/__init__.py", line 549, in Encode
-    return self._EncodeAsIds(input, enable_sampling, nbest_size,
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/sentencepiece/__init__.py", line 319, in _EncodeAsIds
-    return _sentencepiece.SentencePieceProcessor__EncodeAsIds(self, text, enable_sampling, nbest_size, alpha, add_bos, add_eos, reverse, emit_unk_piece)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Traceback (most recent call last):
-KeyboardInterrupt

@@ -1,1466 +1,0 @@
-
-[Stage1] Processing START
-
-
-===== STAGE1 START: openwebtext =====
-[RESUME] openwebtext from index 2420000
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-openwebtext:   0%|          | 0/8013779 [00:00<?, ?it/s]Warning : `load_model` does not return WordVectorModel or SupervisedModel any more, but a `FastText` object which is very similar.
-openwebtext:   0%|          | 2369/8013779 [00:00<05:38, 23684.66it/s]openwebtext:   0%|          | 5735/8013779 [00:00<04:31, 29546.59it/s]openwebtext:   0%|          | 10654/8013779 [00:00<03:27, 38513.40it/s]openwebtext:   0%|          | 15528/8013779 [00:00<03:07, 42548.18it/s]openwebtext:   0%|          | 20423/8013779 [00:00<02:58, 44852.91it/s]openwebtext:   0%|          | 25251/8013779 [00:00<02:53, 46017.22it/s]openwebtext:   0%|          | 30138/8013779 [00:00<02:50, 46949.13it/s]openwebtext:   0%|          | 35042/8013779 [00:00<02:47, 47614.40it/s]openwebtext:   0%|          | 40019/8013779 [00:00<02:45, 48285.91it/s]openwebtext:   1%|          | 44863/8013779 [00:01<02:44, 48332.75it/s]openwebtext:   1%|          | 49822/8013779 [00:01<02:43, 48715.14it/s]openwebtext:   1%|          | 54772/8013779 [00:01<02:42, 48952.62it/s]openwebtext:   1%|          | 59734/8013779 [00:01<02:41, 49141.38it/s]openwebtext:   1%|          | 64667/8013779 [00:01<02:41, 49197.82it/s]openwebtext:   1%|          | 69587/8013779 [00:01<02:42, 48854.37it/s]openwebtext:   1%|          | 74483/8013779 [00:01<02:42, 48879.49it/s]openwebtext:   1%|          | 79372/8013779 [00:01<02:42, 48735.15it/s]openwebtext:   1%|1         | 84306/8013779 [00:01<02:42, 48912.62it/s]openwebtext:   1%|1         | 89216/8013779 [00:01<02:41, 48967.19it/s]openwebtext:   1%|1         | 94276/8013779 [00:02<02:40, 49453.79it/s]openwebtext:   1%|1         | 99222/8013779 [00:02<02:40, 49418.84it/s]openwebtext:   1%|1         | 104165/8013779 [00:02<02:41, 49092.59it/s]openwebtext:   1%|1         | 109075/8013779 [00:02<02:42, 48763.34it/s]openwebtext:   1%|1         | 113957/8013779 [00:02<02:41, 48778.79it/s]openwebtext:   1%|1         | 118836/8013779 [00:02<02:42, 48630.03it/s]openwebtext:   2%|1         | 123765/8013779 [00:02<02:41, 48824.71it/s]openwebtext:   2%|1         | 128654/8013779 [00:02<02:41, 48843.25it/s]openwebtext:   2%|1         | 133700/8013779 [00:02<02:39, 49324.20it/s]openwebtext:   2%|1         | 138633/8013779 [00:02<02:40, 49189.68it/s]openwebtext:   2%|1         | 143592/8013779 [00:03<02:39, 49308.81it/s]openwebtext:   2%|1         | 148524/8013779 [00:03<02:39, 49252.47it/s]openwebtext:   2%|1         | 153450/8013779 [00:03<02:39, 49252.20it/s]openwebtext:   2%|1         | 158376/8013779 [00:03<02:39, 49244.18it/s]openwebtext:   2%|2         | 163308/8013779 [00:03<02:39, 49265.96it/s]openwebtext:   2%|2         | 168338/8013779 [00:03<02:38, 49575.51it/s]openwebtext:   2%|2         | 173296/8013779 [00:03<02:39, 49012.69it/s]openwebtext:   2%|2         | 178199/8013779 [00:03<02:40, 48906.00it/s]openwebtext:   2%|2         | 183091/8013779 [00:03<02:40, 48821.60it/s]openwebtext:   2%|2         | 187974/8013779 [00:03<02:40, 48674.36it/s]openwebtext:   2%|2         | 192842/8013779 [00:04<02:41, 48553.46it/s]openwebtext:   2%|2         | 197816/8013779 [00:04<02:39, 48906.26it/s]openwebtext:   3%|2         | 202800/8013779 [00:04<02:38, 49183.93it/s]openwebtext:   3%|2         | 207801/8013779 [00:04<02:37, 49430.68it/s]openwebtext:   3%|2         | 212745/8013779 [00:04<02:38, 49352.52it/s]openwebtext:   3%|2         | 217749/8013779 [00:04<02:37, 49557.43it/s]openwebtext:   3%|2         | 222705/8013779 [00:04<02:38, 49264.70it/s]openwebtext:   3%|2         | 227640/8013779 [00:04<02:37, 49289.49it/s]openwebtext:   3%|2         | 232625/8013779 [00:04<02:37, 49453.87it/s]openwebtext:   3%|2         | 237609/8013779 [00:04<02:36, 49566.69it/s]openwebtext:   3%|3         | 242566/8013779 [00:05<02:37, 49421.07it/s]openwebtext:   3%|3         | 247509/8013779 [00:05<02:38, 49065.28it/s]openwebtext:   3%|3         | 252438/8013779 [00:05<02:37, 49131.09it/s]openwebtext:   3%|3         | 257352/8013779 [00:05<02:38, 48912.02it/s]openwebtext:   3%|3         | 262297/8013779 [00:05<02:37, 49069.77it/s]openwebtext:   3%|3         | 267215/8013779 [00:05<02:37, 49101.05it/s]openwebtext:   3%|3         | 272147/8013779 [00:05<02:37, 49165.97it/s]openwebtext:   3%|3         | 277117/8013779 [00:05<02:36, 49323.62it/s]openwebtext:   4%|3         | 282050/8013779 [00:05<02:37, 49203.11it/s]openwebtext:   4%|3         | 286989/8013779 [00:05<02:36, 49258.50it/s]openwebtext:   4%|3         | 291916/8013779 [00:06<02:38, 48782.07it/s]openwebtext:   4%|3         | 296804/8013779 [00:06<02:38, 48810.39it/s]openwebtext:   4%|3         | 301701/8013779 [00:06<02:37, 48851.83it/s]openwebtext:   4%|3         | 306645/8013779 [00:06<02:37, 49027.00it/s]openwebtext:   4%|3         | 311549/8013779 [00:06<02:37, 48965.74it/s]openwebtext:   4%|3         | 316446/8013779 [00:06<02:37, 48926.55it/s]openwebtext:   4%|4         | 321441/8013779 [00:06<02:36, 49228.81it/s]openwebtext:   4%|4         | 326374/8013779 [00:06<02:36, 49256.10it/s]openwebtext:   4%|4         | 331300/8013779 [00:06<02:36, 49181.83it/s]openwebtext:   4%|4         | 336241/8013779 [00:06<02:35, 49248.18it/s]openwebtext:   4%|4         | 341166/8013779 [00:07<02:36, 48932.91it/s]openwebtext:   4%|4         | 346060/8013779 [00:07<02:37, 48826.13it/s]openwebtext:   4%|4         | 350943/8013779 [00:07<02:37, 48612.96it/s]openwebtext:   4%|4         | 355817/8013779 [00:07<02:37, 48650.03it/s]openwebtext:   5%|4         | 360705/8013779 [00:07<02:37, 48713.84it/s]openwebtext:   5%|4         | 365601/8013779 [00:07<02:36, 48786.06it/s]openwebtext:   5%|4         | 370523/8013779 [00:07<02:36, 48913.81it/s]openwebtext:   5%|4         | 375491/8013779 [00:07<02:35, 49138.61it/s]openwebtext:   5%|4         | 380406/8013779 [00:07<02:36, 48851.28it/s]openwebtext:   5%|4         | 385373/8013779 [00:07<02:35, 49091.73it/s]openwebtext:   5%|4         | 390335/8013779 [00:08<02:34, 49245.65it/s]openwebtext:   5%|4         | 395260/8013779 [00:08<02:34, 49212.28it/s]openwebtext:   5%|4         | 400197/8013779 [00:08<02:34, 49259.01it/s]openwebtext:   5%|5         | 405197/8013779 [00:08<02:33, 49480.22it/s]openwebtext:   5%|5         | 410164/8013779 [00:08<02:33, 49536.47it/s]openwebtext:   5%|5         | 415165/8013779 [00:08<02:32, 49675.59it/s]openwebtext:   5%|5         | 420133/8013779 [00:08<02:33, 49461.64it/s]openwebtext:   5%|5         | 425080/8013779 [00:08<02:34, 49212.47it/s]openwebtext:   5%|5         | 430135/8013779 [00:08<02:32, 49610.46it/s]openwebtext:   5%|5         | 435171/8013779 [00:08<02:32, 49834.18it/s]openwebtext:   5%|5         | 440216/8013779 [00:09<02:31, 50014.68it/s]openwebtext:   6%|5         | 445259/8013779 [00:09<02:30, 50138.38it/s]openwebtext:   6%|5         | 450274/8013779 [00:09<02:32, 49602.63it/s]openwebtext:   6%|5         | 455249/8013779 [00:09<02:32, 49642.18it/s]openwebtext:   6%|5         | 460274/8013779 [00:09<02:31, 49793.06it/s]openwebtext:   6%|5         | 465255/8013779 [00:09<02:32, 49580.64it/s]openwebtext:   6%|5         | 470286/8013779 [00:09<02:31, 49787.88it/s]openwebtext:   6%|5         | 475286/8013779 [00:09<02:31, 49848.75it/s]openwebtext:   6%|5         | 480279/8013779 [00:09<02:31, 49864.46it/s]openwebtext:   6%|6         | 485266/8013779 [00:09<02:31, 49685.96it/s]openwebtext:   6%|6         | 490291/8013779 [00:10<02:30, 49836.55it/s]openwebtext:   6%|6         | 495275/8013779 [00:10<02:31, 49583.28it/s]openwebtext:   6%|6         | 500234/8013779 [00:10<02:31, 49550.73it/s]openwebtext:   6%|6         | 505190/8013779 [00:10<02:32, 49361.80it/s]openwebtext:   6%|6         | 510186/8013779 [00:10<02:31, 49525.21it/s]openwebtext:   6%|6         | 515234/8013779 [00:10<02:30, 49809.81it/s]openwebtext:   6%|6         | 520253/8013779 [00:10<02:30, 49909.40it/s]openwebtext:   7%|6         | 525245/8013779 [00:10<02:30, 49729.98it/s]openwebtext:   7%|6         | 530250/8013779 [00:10<02:30, 49821.90it/s]openwebtext:   7%|6         | 535233/8013779 [00:10<02:30, 49804.31it/s]openwebtext:   7%|6         | 540286/8013779 [00:11<02:29, 50017.30it/s]openwebtext:   7%|6         | 545288/8013779 [00:11<02:29, 49921.31it/s]openwebtext:   7%|6         | 550281/8013779 [00:11<02:30, 49606.90it/s]openwebtext:   7%|6         | 555243/8013779 [00:11<02:30, 49568.57it/s]openwebtext:   7%|6         | 560201/8013779 [00:11<02:30, 49440.15it/s]openwebtext:   7%|7         | 565146/8013779 [00:11<02:30, 49427.07it/s]openwebtext:   7%|7         | 570101/8013779 [00:11<02:30, 49463.25it/s]openwebtext:   7%|7         | 575117/8013779 [00:11<02:29, 49667.74it/s]openwebtext:   7%|7         | 580129/8013779 [00:11<02:29, 49801.74it/s]openwebtext:   7%|7         | 585167/8013779 [00:11<02:28, 49971.06it/s]openwebtext:   7%|7         | 590165/8013779 [00:12<02:29, 49711.73it/s]openwebtext:   7%|7         | 595137/8013779 [00:12<02:29, 49464.93it/s]openwebtext:   7%|7         | 600084/8013779 [00:12<02:30, 49310.58it/s]openwebtext:   8%|7         | 605044/8013779 [00:12<02:29, 49393.04it/s]openwebtext:   8%|7         | 609984/8013779 [00:12<02:30, 49301.36it/s]openwebtext:   8%|7         | 614915/8013779 [00:12<02:30, 49144.67it/s]openwebtext:   8%|7         | 619904/8013779 [00:12<02:29, 49364.86it/s]openwebtext:   8%|7         | 624877/8013779 [00:12<02:29, 49472.22it/s]openwebtext:   8%|7         | 629825/8013779 [00:12<02:29, 49337.46it/s]openwebtext:   8%|7         | 634759/8013779 [00:12<02:29, 49209.60it/s]openwebtext:   8%|7         | 639692/8013779 [00:13<02:29, 49244.06it/s]openwebtext:   8%|8         | 644741/8013779 [00:13<02:28, 49616.44it/s]openwebtext:   8%|8         | 649703/8013779 [00:13<02:28, 49482.24it/s]openwebtext:   8%|8         | 654652/8013779 [00:13<02:29, 49163.90it/s]openwebtext:   8%|8         | 659575/8013779 [00:13<02:29, 49180.18it/s]openwebtext:   8%|8         | 664566/8013779 [00:13<02:28, 49391.59it/s]openwebtext:   8%|8         | 669506/8013779 [00:13<02:29, 49209.15it/s]openwebtext:   8%|8         | 674430/8013779 [00:13<02:29, 49217.08it/s]openwebtext:   8%|8         | 679352/8013779 [00:13<02:29, 49037.70it/s]openwebtext:   9%|8         | 684262/8013779 [00:13<02:29, 49050.52it/s]openwebtext:   9%|8         | 689325/8013779 [00:14<02:27, 49516.79it/s]openwebtext:   9%|8         | 694277/8013779 [00:14<02:28, 49300.66it/s]openwebtext:   9%|8         | 699268/8013779 [00:14<02:27, 49482.30it/s]openwebtext:   9%|8         | 704264/8013779 [00:14<02:27, 49623.50it/s]openwebtext:   9%|8         | 709290/8013779 [00:14<02:26, 49813.04it/s]openwebtext:   9%|8         | 714301/8013779 [00:14<02:26, 49896.18it/s]openwebtext:   9%|8         | 719313/8013779 [00:14<02:26, 49960.68it/s]openwebtext:   9%|9         | 724315/8013779 [00:14<02:25, 49971.80it/s]openwebtext:   9%|9         | 729362/8013779 [00:14<02:25, 50119.26it/s]openwebtext:   9%|9         | 734375/8013779 [00:14<02:26, 49678.19it/s]openwebtext:   9%|9         | 739344/8013779 [00:15<02:27, 49350.99it/s]openwebtext:   9%|9         | 744356/8013779 [00:15<02:26, 49577.35it/s]openwebtext:   9%|9         | 749315/8013779 [00:15<02:27, 49375.36it/s]openwebtext:   9%|9         | 754268/8013779 [00:15<02:26, 49417.32it/s]openwebtext:   9%|9         | 759240/8013779 [00:15<02:26, 49506.63it/s]openwebtext:  10%|9         | 764218/8013779 [00:15<02:26, 49587.57it/s]openwebtext:  10%|9         | 769204/8013779 [00:15<02:25, 49668.46it/s]openwebtext:  10%|9         | 774205/8013779 [00:15<02:25, 49769.18it/s]openwebtext:  10%|9         | 779183/8013779 [00:15<02:26, 49437.49it/s]openwebtext:  10%|9         | 784276/8013779 [00:15<02:24, 49881.27it/s]openwebtext:  10%|9         | 789265/8013779 [00:16<02:25, 49594.56it/s]openwebtext:  10%|9         | 794226/8013779 [00:16<02:25, 49498.02it/s]openwebtext:  10%|9         | 799177/8013779 [00:16<02:26, 49335.31it/s]openwebtext:  10%|#         | 804111/8013779 [00:16<02:26, 49314.93it/s]openwebtext:  10%|#         | 809129/8013779 [00:16<02:25, 49569.00it/s]openwebtext:  10%|#         | 814103/8013779 [00:16<02:25, 49616.81it/s]openwebtext:  10%|#         | 819065/8013779 [00:16<02:26, 49108.02it/s]openwebtext:  10%|#         | 823978/8013779 [00:16<02:27, 48761.09it/s]openwebtext:  10%|#         | 828982/8013779 [00:16<02:26, 49136.74it/s]openwebtext:  10%|#         | 833897/8013779 [00:16<02:26, 49135.96it/s]openwebtext:  10%|#         | 838829/8013779 [00:17<02:25, 49188.60it/s]openwebtext:  11%|#         | 843749/8013779 [00:17<02:26, 49019.20it/s]openwebtext:  11%|#         | 848789/8013779 [00:17<02:24, 49428.66it/s]openwebtext:  11%|#         | 853784/8013779 [00:17<02:24, 49579.90it/s]openwebtext:  11%|#         | 858743/8013779 [00:17<02:24, 49384.71it/s]openwebtext:  11%|#         | 863717/8013779 [00:17<02:24, 49489.68it/s]openwebtext:  11%|#         | 868667/8013779 [00:17<02:24, 49305.08it/s]openwebtext:  11%|#         | 873598/8013779 [00:17<02:25, 49211.37it/s]openwebtext:  11%|#         | 878610/8013779 [00:17<02:24, 49482.09it/s]openwebtext:  11%|#1        | 883559/8013779 [00:17<02:24, 49188.47it/s]openwebtext:  11%|#1        | 888479/8013779 [00:18<02:25, 49116.43it/s]openwebtext:  11%|#1        | 893591/8013779 [00:18<02:23, 49713.71it/s]openwebtext:  11%|#1        | 898582/8013779 [00:18<02:22, 49761.00it/s]openwebtext:  11%|#1        | 903559/8013779 [00:18<02:23, 49459.98it/s]openwebtext:  11%|#1        | 908553/8013779 [00:18<02:23, 49602.56it/s]openwebtext:  11%|#1        | 913514/8013779 [00:18<02:23, 49426.78it/s]openwebtext:  11%|#1        | 918458/8013779 [00:18<02:23, 49381.25it/s]openwebtext:  12%|#1        | 923485/8013779 [00:18<02:22, 49643.29it/s]openwebtext:  12%|#1        | 928450/8013779 [00:18<02:23, 49330.04it/s]openwebtext:  12%|#1        | 933384/8013779 [00:19<02:24, 49120.23it/s]openwebtext:  12%|#1        | 938331/8013779 [00:19<02:23, 49223.24it/s]openwebtext:  12%|#1        | 943261/8013779 [00:19<02:23, 49238.84it/s]openwebtext:  12%|#1        | 948186/8013779 [00:19<02:24, 49019.72it/s]openwebtext:  12%|#1        | 953336/8013779 [00:19<02:21, 49757.90it/s]openwebtext:  12%|#1        | 958313/8013779 [00:19<02:22, 49581.91it/s]openwebtext:  12%|#2        | 963272/8013779 [00:19<02:22, 49423.60it/s]openwebtext:  12%|#2        | 968215/8013779 [00:19<02:23, 49154.01it/s]openwebtext:  12%|#2        | 973139/8013779 [00:19<02:23, 49178.28it/s]openwebtext:  12%|#2        | 978149/8013779 [00:19<02:22, 49450.98it/s]openwebtext:  12%|#2        | 983164/8013779 [00:20<02:21, 49657.95it/s]openwebtext:  12%|#2        | 988131/8013779 [00:20<02:21, 49496.00it/s]openwebtext:  12%|#2        | 993116/8013779 [00:20<02:21, 49594.73it/s]openwebtext:  12%|#2        | 998076/8013779 [00:20<02:21, 49501.02it/s]openwebtext:  13%|#2        | 1003027/8013779 [00:20<02:22, 49207.16it/s]openwebtext:  13%|#2        | 1008015/8013779 [00:20<02:21, 49407.33it/s]openwebtext:  13%|#2        | 1012957/8013779 [00:20<02:22, 49232.73it/s]openwebtext:  13%|#2        | 1017901/8013779 [00:20<02:21, 49284.57it/s]openwebtext:  13%|#2        | 1022884/8013779 [00:20<02:21, 49434.18it/s]openwebtext:  13%|#2        | 1027828/8013779 [00:20<02:21, 49243.00it/s]openwebtext:  13%|#2        | 1032775/8013779 [00:21<02:21, 49310.57it/s]openwebtext:  13%|#2        | 1037753/8013779 [00:21<02:21, 49448.39it/s]openwebtext:  13%|#3        | 1042806/8013779 [00:21<02:20, 49771.20it/s]openwebtext:  13%|#3        | 1047784/8013779 [00:21<02:20, 49745.65it/s]openwebtext:  13%|#3        | 1052759/8013779 [00:21<02:20, 49632.52it/s]openwebtext:  13%|#3        | 1057749/8013779 [00:21<02:19, 49710.50it/s]openwebtext:  13%|#3        | 1062721/8013779 [00:21<02:20, 49375.65it/s]openwebtext:  13%|#3        | 1067729/8013779 [00:21<02:20, 49585.40it/s]openwebtext:  13%|#3        | 1072698/8013779 [00:21<02:19, 49613.12it/s]openwebtext:  13%|#3        | 1077660/8013779 [00:21<02:19, 49544.57it/s]openwebtext:  14%|#3        | 1082615/8013779 [00:22<02:20, 49409.10it/s]openwebtext:  14%|#3        | 1087609/8013779 [00:22<02:19, 49566.70it/s]openwebtext:  14%|#3        | 1092566/8013779 [00:22<02:19, 49481.60it/s]openwebtext:  14%|#3        | 1097544/8013779 [00:22<02:19, 49570.31it/s]openwebtext:  14%|#3        | 1102610/8013779 [00:22<02:18, 49889.93it/s]openwebtext:  14%|#3        | 1107600/8013779 [00:22<02:19, 49434.79it/s]openwebtext:  14%|#3        | 1112679/8013779 [00:22<02:18, 49835.86it/s]openwebtext:  14%|#3        | 1117712/8013779 [00:22<02:17, 49980.72it/s]openwebtext:  14%|#4        | 1122711/8013779 [00:22<02:18, 49915.33it/s]openwebtext:  14%|#4        | 1127704/8013779 [00:22<02:18, 49642.50it/s]openwebtext:  14%|#4        | 1132669/8013779 [00:23<02:19, 49373.45it/s]openwebtext:  14%|#4        | 1137607/8013779 [00:23<02:19, 49248.47it/s]openwebtext:  14%|#4        | 1142579/8013779 [00:23<02:19, 49387.15it/s]openwebtext:  14%|#4        | 1147519/8013779 [00:23<02:19, 49045.02it/s]openwebtext:  14%|#4        | 1152425/8013779 [00:23<02:19, 49044.83it/s]openwebtext:  14%|#4        | 1157330/8013779 [00:23<02:20, 48864.20it/s]openwebtext:  15%|#4        | 1162266/8013779 [00:23<02:19, 49011.51it/s]openwebtext:  15%|#4        | 1167168/8013779 [00:23<02:19, 48925.12it/s]openwebtext:  15%|#4        | 1172134/8013779 [00:23<02:19, 49144.28it/s]openwebtext:  15%|#4        | 1177109/8013779 [00:23<02:18, 49323.62it/s]openwebtext:  15%|#4        | 1182042/8013779 [00:24<02:18, 49312.00it/s]openwebtext:  15%|#4        | 1186974/8013779 [00:24<02:18, 49220.51it/s]openwebtext:  15%|#4        | 1191897/8013779 [00:24<02:18, 49104.99it/s]openwebtext:  15%|#4        | 1196808/8013779 [00:24<02:18, 49077.26it/s]openwebtext:  15%|#4        | 1201740/8013779 [00:24<02:18, 49148.42it/s]openwebtext:  15%|#5        | 1206741/8013779 [00:24<02:17, 49404.33it/s]openwebtext:  15%|#5        | 1211682/8013779 [00:24<02:18, 49109.66it/s]openwebtext:  15%|#5        | 1216719/8013779 [00:24<02:17, 49483.62it/s]openwebtext:  15%|#5        | 1221760/8013779 [00:24<02:16, 49757.47it/s]openwebtext:  15%|#5        | 1226767/8013779 [00:24<02:16, 49849.08it/s]openwebtext:  15%|#5        | 1231753/8013779 [00:25<02:17, 49353.83it/s]openwebtext:  15%|#5        | 1236789/8013779 [00:25<02:16, 49650.40it/s]openwebtext:  15%|#5        | 1241756/8013779 [00:25<02:16, 49515.25it/s]openwebtext:  16%|#5        | 1246726/8013779 [00:25<02:16, 49565.56it/s]openwebtext:  16%|#5        | 1251684/8013779 [00:25<02:16, 49370.08it/s]openwebtext:  16%|#5        | 1256698/8013779 [00:25<02:16, 49598.59it/s]openwebtext:  16%|#5        | 1261659/8013779 [00:25<02:16, 49340.63it/s]openwebtext:  16%|#5        | 1266674/8013779 [00:25<02:16, 49581.61it/s]openwebtext:  16%|#5        | 1271633/8013779 [00:25<02:16, 49479.58it/s]openwebtext:  16%|#5        | 1276582/8013779 [00:25<02:17, 49145.16it/s]openwebtext:  16%|#5        | 1281540/8013779 [00:26<02:16, 49273.56it/s]openwebtext:  16%|#6        | 1286479/8013779 [00:26<02:16, 49304.56it/s]openwebtext:  16%|#6        | 1291410/8013779 [00:26<02:16, 49189.79it/s]openwebtext:  16%|#6        | 1296381/8013779 [00:26<02:16, 49344.39it/s]openwebtext:  16%|#6        | 1301316/8013779 [00:26<02:16, 49074.91it/s]openwebtext:  16%|#6        | 1306224/8013779 [00:26<02:17, 48648.48it/s]openwebtext:  16%|#6        | 1311090/8013779 [00:26<02:17, 48596.67it/s]openwebtext:  16%|#6        | 1316051/8013779 [00:26<02:16, 48897.30it/s]openwebtext:  16%|#6        | 1320943/8013779 [00:26<02:16, 48902.86it/s]openwebtext:  17%|#6        | 1325883/8013779 [00:26<02:16, 49048.07it/s]openwebtext:  17%|#6        | 1330837/8013779 [00:27<02:15, 49194.44it/s]openwebtext:  17%|#6        | 1335861/8013779 [00:27<02:14, 49506.89it/s]openwebtext:  17%|#6        | 1340812/8013779 [00:27<02:14, 49495.82it/s]openwebtext:  17%|#6        | 1345762/8013779 [00:27<02:15, 49335.02it/s]openwebtext:  17%|#6        | 1350696/8013779 [00:27<02:15, 49312.61it/s]openwebtext:  17%|#6        | 1355628/8013779 [00:27<02:15, 49099.75it/s]openwebtext:  17%|#6        | 1360724/8013779 [00:27<02:14, 49648.79it/s]openwebtext:  17%|#7        | 1365690/8013779 [00:27<02:14, 49264.11it/s]openwebtext:  17%|#7        | 1370618/8013779 [00:27<02:15, 49133.75it/s]openwebtext:  17%|#7        | 1375534/8013779 [00:27<02:15, 49139.69it/s]openwebtext:  17%|#7        | 1380461/8013779 [00:28<02:14, 49177.83it/s]openwebtext:  17%|#7        | 1385464/8013779 [00:28<02:14, 49431.45it/s]openwebtext:  17%|#7        | 1390408/8013779 [00:28<02:14, 49287.58it/s]openwebtext:  17%|#7        | 1395338/8013779 [00:28<02:15, 48917.00it/s]openwebtext:  17%|#7        | 1400263/8013779 [00:28<02:14, 49015.59it/s]openwebtext:  18%|#7        | 1405166/8013779 [00:28<02:15, 48632.21it/s]openwebtext:  18%|#7        | 1410031/8013779 [00:28<02:16, 48374.17it/s]openwebtext:  18%|#7        | 1414920/8013779 [00:28<02:15, 48523.47it/s]openwebtext:  18%|#7        | 1419999/8013779 [00:28<02:14, 49196.14it/s]openwebtext:  18%|#7        | 1424958/8013779 [00:28<02:13, 49311.14it/s]openwebtext:  18%|#7        | 1429946/8013779 [00:29<02:13, 49479.45it/s]openwebtext:  18%|#7        | 1434895/8013779 [00:29<02:13, 49148.03it/s]openwebtext:  18%|#7        | 1439811/8013779 [00:29<02:14, 48887.43it/s]openwebtext:  18%|#8        | 1444701/8013779 [00:29<02:15, 48579.56it/s]openwebtext:  18%|#8        | 1449560/8013779 [00:29<02:15, 48562.64it/s]openwebtext:  18%|#8        | 1454536/8013779 [00:29<02:14, 48916.51it/s]openwebtext:  18%|#8        | 1459429/8013779 [00:29<02:14, 48677.99it/s]openwebtext:  18%|#8        | 1464298/8013779 [00:29<02:14, 48539.64it/s]openwebtext:  18%|#8        | 1469153/8013779 [00:29<02:16, 48108.90it/s]openwebtext:  18%|#8        | 1473976/8013779 [00:29<02:15, 48142.72it/s]openwebtext:  18%|#8        | 1478894/8013779 [00:30<02:14, 48450.01it/s]openwebtext:  19%|#8        | 1483781/8013779 [00:30<02:14, 48571.90it/s]openwebtext:  19%|#8        | 1488745/8013779 [00:30<02:13, 48875.55it/s]openwebtext:  19%|#8        | 1493720/8013779 [00:30<02:12, 49131.12it/s]openwebtext:  19%|#8        | 1498647/8013779 [00:30<02:12, 49170.53it/s]openwebtext:  19%|#8        | 1503565/8013779 [00:30<02:14, 48405.21it/s]openwebtext:  19%|#8        | 1508467/8013779 [00:30<02:13, 48586.82it/s]openwebtext:  19%|#8        | 1513390/8013779 [00:30<02:13, 48768.19it/s]openwebtext:  19%|#8        | 1518269/8013779 [00:30<02:13, 48695.67it/s]openwebtext:  19%|#9        | 1523142/8013779 [00:30<02:13, 48705.27it/s]openwebtext:  19%|#9        | 1528121/8013779 [00:31<02:12, 49027.72it/s]openwebtext:  19%|#9        | 1533025/8013779 [00:31<02:12, 48754.64it/s]openwebtext:  19%|#9        | 1538024/8013779 [00:31<02:11, 49121.42it/s]openwebtext:  19%|#9        | 1542937/8013779 [00:31<02:12, 48659.27it/s]openwebtext:  19%|#9        | 1547829/8013779 [00:31<02:12, 48735.83it/s]openwebtext:  19%|#9        | 1552704/8013779 [00:31<02:13, 48419.18it/s]openwebtext:  19%|#9        | 1557661/8013779 [00:31<02:12, 48758.39it/s]openwebtext:  19%|#9        | 1562586/8013779 [00:31<02:11, 48880.47it/s]openwebtext:  20%|#9        | 1567475/8013779 [00:31<02:11, 48872.13it/s]openwebtext:  20%|#9        | 1572390/8013779 [00:31<02:11, 48952.62it/s]openwebtext:  20%|#9        | 1577286/8013779 [00:32<02:11, 48921.27it/s]openwebtext:  20%|#9        | 1582207/8013779 [00:32<02:11, 48992.67it/s]openwebtext:  20%|#9        | 1587107/8013779 [00:32<02:11, 48974.07it/s]openwebtext:  20%|#9        | 1592028/8013779 [00:32<02:10, 49044.12it/s]openwebtext:  20%|#9        | 1596933/8013779 [00:32<02:11, 48796.07it/s]openwebtext:  20%|#9        | 1601861/8013779 [00:32<02:11, 48938.16it/s]openwebtext:  20%|##        | 1606756/8013779 [00:32<02:11, 48622.09it/s]openwebtext:  20%|##        | 1611619/8013779 [00:32<02:12, 48477.92it/s]openwebtext:  20%|##        | 1616468/8013779 [00:32<02:12, 48405.98it/s]openwebtext:  20%|##        | 1621337/8013779 [00:33<02:11, 48470.09it/s]openwebtext:  20%|##        | 1626185/8013779 [00:33<02:11, 48417.83it/s]openwebtext:  20%|##        | 1631038/8013779 [00:33<02:11, 48448.78it/s]openwebtext:  20%|##        | 1635922/8013779 [00:33<02:11, 48562.40it/s]openwebtext:  20%|##        | 1640795/8013779 [00:33<02:11, 48611.21it/s]openwebtext:  21%|##        | 1645678/8013779 [00:33<02:10, 48674.16it/s]openwebtext:  21%|##        | 1650546/8013779 [00:33<02:11, 48526.48it/s]openwebtext:  21%|##        | 1655510/8013779 [00:33<02:10, 48856.74it/s]openwebtext:  21%|##        | 1660499/8013779 [00:33<02:09, 49164.16it/s]openwebtext:  21%|##        | 1665416/8013779 [00:33<02:09, 49097.37it/s]openwebtext:  21%|##        | 1670326/8013779 [00:34<02:09, 48896.33it/s]openwebtext:  21%|##        | 1675216/8013779 [00:34<02:10, 48730.71it/s]openwebtext:  21%|##        | 1680090/8013779 [00:34<02:10, 48596.04it/s]openwebtext:  21%|##1       | 1684994/8013779 [00:34<02:09, 48721.34it/s]openwebtext:  21%|##1       | 1689989/8013779 [00:34<02:08, 49086.09it/s]openwebtext:  21%|##1       | 1694898/8013779 [00:34<02:08, 48985.61it/s]openwebtext:  21%|##1       | 1699797/8013779 [00:34<02:09, 48842.15it/s]openwebtext:  21%|##1       | 1704742/8013779 [00:34<02:08, 49020.35it/s]openwebtext:  21%|##1       | 1709696/8013779 [00:34<02:08, 49170.29it/s]openwebtext:  21%|##1       | 1714614/8013779 [00:34<02:08, 49045.22it/s]openwebtext:  21%|##1       | 1719519/8013779 [00:35<02:08, 48942.42it/s]openwebtext:  22%|##1       | 1724414/8013779 [00:35<02:08, 48824.48it/s]openwebtext:  22%|##1       | 1729343/8013779 [00:35<02:08, 48961.54it/s]openwebtext:  22%|##1       | 1734274/8013779 [00:35<02:07, 49064.92it/s]openwebtext:  22%|##1       | 1739181/8013779 [00:35<02:08, 48890.15it/s]openwebtext:  22%|##1       | 1744148/8013779 [00:35<02:07, 49121.70it/s]openwebtext:  22%|##1       | 1749070/8013779 [00:35<02:07, 49150.38it/s]openwebtext:  22%|##1       | 1753986/8013779 [00:35<02:07, 49049.57it/s]openwebtext:  22%|##1       | 1758927/8013779 [00:35<02:07, 49156.07it/s]openwebtext:  22%|##2       | 1763843/8013779 [00:35<02:07, 49134.43it/s]openwebtext:  22%|##2       | 1768827/8013779 [00:36<02:06, 49342.29it/s]openwebtext:  22%|##2       | 1773762/8013779 [00:36<02:06, 49190.18it/s]openwebtext:  22%|##2       | 1778682/8013779 [00:36<02:07, 48897.05it/s]openwebtext:  22%|##2       | 1783716/8013779 [00:36<02:06, 49326.10it/s]openwebtext:  22%|##2       | 1788650/8013779 [00:36<02:06, 49272.83it/s]openwebtext:  22%|##2       | 1793578/8013779 [00:36<02:06, 49213.14it/s]openwebtext:  22%|##2       | 1798500/8013779 [00:36<02:07, 48876.37it/s]openwebtext:  23%|##2       | 1803536/8013779 [00:36<02:05, 49316.71it/s]openwebtext:  23%|##2       | 1808469/8013779 [00:36<02:06, 49071.01it/s]openwebtext:  23%|##2       | 1813377/8013779 [00:36<02:07, 48820.76it/s]openwebtext:  23%|##2       | 1818260/8013779 [00:37<02:07, 48626.85it/s]openwebtext:  23%|##2       | 1823124/8013779 [00:37<02:07, 48430.92it/s]openwebtext:  23%|##2       | 1828013/8013779 [00:37<02:07, 48566.27it/s]openwebtext:  23%|##2       | 1832919/8013779 [00:37<02:06, 48713.00it/s]openwebtext:  23%|##2       | 1838000/8013779 [00:37<02:05, 49337.53it/s]openwebtext:  23%|##2       | 1842946/8013779 [00:37<02:04, 49373.53it/s]openwebtext:  23%|##3       | 1847884/8013779 [00:37<02:05, 49326.83it/s]openwebtext:  23%|##3       | 1852817/8013779 [00:37<02:04, 49320.93it/s]openwebtext:  23%|##3       | 1857777/8013779 [00:37<02:04, 49402.76it/s]openwebtext:  23%|##3       | 1862768/8013779 [00:37<02:04, 49553.77it/s]openwebtext:  23%|##3       | 1867767/8013779 [00:38<02:03, 49671.77it/s]openwebtext:  23%|##3       | 1872735/8013779 [00:38<02:04, 49466.86it/s]openwebtext:  23%|##3       | 1877682/8013779 [00:38<02:04, 49382.88it/s]openwebtext:  23%|##3       | 1882636/8013779 [00:38<02:04, 49424.40it/s]openwebtext:  24%|##3       | 1887579/8013779 [00:38<02:05, 48951.68it/s]openwebtext:  24%|##3       | 1892527/8013779 [00:38<02:04, 49103.96it/s]openwebtext:  24%|##3       | 1897439/8013779 [00:38<02:05, 48914.58it/s]openwebtext:  24%|##3       | 1902354/8013779 [00:38<02:04, 48984.41it/s]openwebtext:  24%|##3       | 1907328/8013779 [00:38<02:04, 49208.72it/s]openwebtext:  24%|##3       | 1912250/8013779 [00:38<02:04, 49147.48it/s]openwebtext:  24%|##3       | 1917166/8013779 [00:39<02:04, 48842.47it/s]openwebtext:  24%|##3       | 1922051/8013779 [00:39<02:05, 48656.20it/s]openwebtext:  24%|##4       | 1926992/8013779 [00:39<02:04, 48873.15it/s]openwebtext:  24%|##4       | 1931990/8013779 [00:39<02:03, 49202.40it/s]openwebtext:  24%|##4       | 1936911/8013779 [00:39<02:03, 49132.53it/s]openwebtext:  24%|##4       | 1941878/8013779 [00:39<02:03, 49291.86it/s]openwebtext:  24%|##4       | 1946808/8013779 [00:39<02:03, 49119.55it/s]openwebtext:  24%|##4       | 1951721/8013779 [00:39<02:03, 49063.74it/s]openwebtext:  24%|##4       | 1956645/8013779 [00:39<02:03, 49116.18it/s]openwebtext:  24%|##4       | 1961581/8013779 [00:39<02:03, 49186.02it/s]openwebtext:  25%|##4       | 1966500/8013779 [00:40<02:03, 48958.24it/s]openwebtext:  25%|##4       | 1971397/8013779 [00:40<02:04, 48509.47it/s]openwebtext:  25%|##4       | 1976422/8013779 [00:40<02:03, 49019.67it/s]openwebtext:  25%|##4       | 1981359/8013779 [00:40<02:02, 49123.53it/s]openwebtext:  25%|##4       | 1986341/8013779 [00:40<02:02, 49330.49it/s]openwebtext:  25%|##4       | 1991283/8013779 [00:40<02:02, 49355.19it/s]openwebtext:  25%|##4       | 1996220/8013779 [00:40<02:02, 49194.31it/s]openwebtext:  25%|##4       | 2001140/8013779 [00:40<02:02, 49147.01it/s]openwebtext:  25%|##5       | 2006056/8013779 [00:40<02:02, 49092.86it/s]openwebtext:  25%|##5       | 2010966/8013779 [00:40<02:03, 48649.69it/s]openwebtext:  25%|##5       | 2015832/8013779 [00:41<02:03, 48483.67it/s]openwebtext:  25%|##5       | 2020850/8013779 [00:41<02:02, 48983.91it/s]openwebtext:  25%|##5       | 2025823/8013779 [00:41<02:01, 49205.35it/s]openwebtext:  25%|##5       | 2030799/8013779 [00:41<02:01, 49370.49it/s]openwebtext:  25%|##5       | 2035737/8013779 [00:41<02:01, 49334.68it/s]openwebtext:  25%|##5       | 2040671/8013779 [00:41<02:01, 49287.70it/s]openwebtext:  26%|##5       | 2045601/8013779 [00:41<02:01, 49041.19it/s]openwebtext:  26%|##5       | 2050506/8013779 [00:41<02:02, 48838.66it/s]openwebtext:  26%|##5       | 2055391/8013779 [00:41<02:02, 48760.67it/s]openwebtext:  26%|##5       | 2060268/8013779 [00:41<02:02, 48598.11it/s]openwebtext:  26%|##5       | 2065129/8013779 [00:42<02:03, 48276.07it/s]openwebtext:  26%|##5       | 2069992/8013779 [00:42<02:02, 48380.77it/s]openwebtext:  26%|##5       | 2074831/8013779 [00:42<02:02, 48334.69it/s]openwebtext:  26%|##5       | 2079665/8013779 [00:42<02:02, 48318.93it/s]openwebtext:  26%|##6       | 2084498/8013779 [00:42<02:02, 48223.30it/s]openwebtext:  26%|##6       | 2089361/8013779 [00:42<02:02, 48343.64it/s]openwebtext:  26%|##6       | 2094330/8013779 [00:42<02:01, 48738.41it/s]openwebtext:  26%|##6       | 2099212/8013779 [00:42<02:01, 48759.65it/s]openwebtext:  26%|##6       | 2104152/8013779 [00:42<02:00, 48942.94it/s]openwebtext:  26%|##6       | 2109047/8013779 [00:42<02:02, 48327.36it/s]openwebtext:  26%|##6       | 2113953/8013779 [00:43<02:01, 48543.00it/s]openwebtext:  26%|##6       | 2118830/8013779 [00:43<02:01, 48605.75it/s]openwebtext:  27%|##6       | 2123779/8013779 [00:43<02:00, 48869.50it/s]openwebtext:  27%|##6       | 2128738/8013779 [00:43<01:59, 49082.89it/s]openwebtext:  27%|##6       | 2133647/8013779 [00:43<02:00, 48892.15it/s]openwebtext:  27%|##6       | 2138554/8013779 [00:43<02:00, 48944.80it/s]openwebtext:  27%|##6       | 2143449/8013779 [00:43<02:00, 48531.47it/s]openwebtext:  27%|##6       | 2148304/8013779 [00:43<02:00, 48500.01it/s]openwebtext:  27%|##6       | 2153175/8013779 [00:43<02:00, 48561.42it/s]openwebtext:  27%|##6       | 2158061/8013779 [00:43<02:00, 48650.16it/s]openwebtext:  27%|##6       | 2162973/8013779 [00:44<01:59, 48787.74it/s]openwebtext:  27%|##7       | 2167877/8013779 [00:44<01:59, 48862.39it/s]openwebtext:  27%|##7       | 2172764/8013779 [00:44<01:59, 48808.46it/s]openwebtext:  27%|##7       | 2177677/8013779 [00:44<01:59, 48903.36it/s]openwebtext:  27%|##7       | 2182568/8013779 [00:44<01:59, 48668.83it/s]openwebtext:  27%|##7       | 2187436/8013779 [00:44<01:59, 48613.67it/s]openwebtext:  27%|##7       | 2192317/8013779 [00:44<01:59, 48670.93it/s]openwebtext:  27%|##7       | 2197245/8013779 [00:44<01:59, 48850.52it/s]openwebtext:  27%|##7       | 2202238/8013779 [00:44<01:58, 49172.76it/s]openwebtext:  28%|##7       | 2207157/8013779 [00:44<01:58, 49175.90it/s]openwebtext:  28%|##7       | 2212075/8013779 [00:45<01:58, 49070.66it/s]openwebtext:  28%|##7       | 2217050/8013779 [00:45<01:57, 49273.46it/s]openwebtext:  28%|##7       | 2221978/8013779 [00:45<01:57, 49187.51it/s]openwebtext:  28%|##7       | 2226897/8013779 [00:45<01:58, 48925.62it/s]openwebtext:  28%|##7       | 2231791/8013779 [00:45<01:58, 48929.20it/s]openwebtext:  28%|##7       | 2236685/8013779 [00:45<01:58, 48634.62it/s]openwebtext:  28%|##7       | 2241595/8013779 [00:45<01:58, 48771.69it/s]openwebtext:  28%|##8       | 2246473/8013779 [00:45<01:58, 48565.15it/s]openwebtext:  28%|##8       | 2251330/8013779 [00:45<01:58, 48488.87it/s]openwebtext:  28%|##8       | 2256180/8013779 [00:45<01:59, 48282.45it/s]openwebtext:  28%|##8       | 2261150/8013779 [00:46<01:58, 48703.77it/s]openwebtext:  28%|##8       | 2266021/8013779 [00:46<01:58, 48565.89it/s]openwebtext:  28%|##8       | 2270878/8013779 [00:46<01:58, 48401.93it/s]openwebtext:  28%|##8       | 2275758/8013779 [00:46<01:58, 48517.66it/s]openwebtext:  28%|##8       | 2280735/8013779 [00:46<01:57, 48876.45it/s]openwebtext:  29%|##8       | 2285633/8013779 [00:46<01:57, 48905.05it/s]openwebtext:  29%|##8       | 2290524/8013779 [00:46<01:57, 48742.69it/s]openwebtext:  29%|##8       | 2295422/8013779 [00:46<01:57, 48811.18it/s]openwebtext:  29%|##8       | 2300460/8013779 [00:46<01:55, 49279.60it/s]openwebtext:  29%|##8       | 2305389/8013779 [00:46<01:55, 49269.40it/s]openwebtext:  29%|##8       | 2310353/8013779 [00:47<01:55, 49371.78it/s]openwebtext:  29%|##8       | 2315291/8013779 [00:47<01:57, 48475.65it/s]openwebtext:  29%|##8       | 2320162/8013779 [00:47<01:57, 48544.25it/s]openwebtext:  29%|##9       | 2325020/8013779 [00:47<01:57, 48210.57it/s]openwebtext:  29%|##9       | 2329909/8013779 [00:47<01:57, 48402.83it/s]openwebtext:  29%|##9       | 2334751/8013779 [00:47<01:57, 48379.84it/s]openwebtext:  29%|##9       | 2339591/8013779 [00:47<01:57, 48251.19it/s]openwebtext:  29%|##9       | 2344490/8013779 [00:47<01:56, 48469.96it/s]openwebtext:  29%|##9       | 2349338/8013779 [00:47<01:57, 48269.91it/s]openwebtext:  29%|##9       | 2354193/8013779 [00:47<01:57, 48349.21it/s]openwebtext:  29%|##9       | 2359076/8013779 [00:48<01:56, 48491.32it/s]openwebtext:  29%|##9       | 2364007/8013779 [00:48<01:55, 48734.73it/s]openwebtext:  30%|##9       | 2369002/8013779 [00:48<01:54, 49097.38it/s]openwebtext:  30%|##9       | 2373953/8013779 [00:48<01:54, 49214.98it/s]openwebtext:  30%|##9       | 2378875/8013779 [00:48<01:54, 49094.69it/s]openwebtext:  30%|##9       | 2383991/8013779 [00:48<01:53, 49711.59it/s]openwebtext:  30%|##9       | 2388963/8013779 [00:48<01:54, 49212.48it/s]openwebtext:  30%|##9       | 2393886/8013779 [00:48<01:54, 49081.90it/s]openwebtext:  30%|##9       | 2398880/8013779 [00:48<01:53, 49336.40it/s]openwebtext:  30%|##9       | 2403815/8013779 [00:49<01:53, 49247.11it/s]openwebtext:  30%|###       | 2408741/8013779 [00:49<01:54, 48986.75it/s]openwebtext:  30%|###       | 2413661/8013779 [00:49<01:54, 49046.40it/s]openwebtext:  30%|###       | 2418567/8013779 [00:49<01:54, 48939.19it/s]
-=== STAGE1 REPORT ===
-dataset: openwebtext
-timestamp: 2026-03-24 19:41:12
-processed: 1404248
-non_text: 0
-norm_fail: 0
-quality: 167569
-lang_low: 19297
-toxic: 823623
-====================
-
-[RESOURCE] STAGE1-openwebtext | CPU=2.2% MEM=5.9%
-[openwebtext] progress=30.20% saved=2420000 speed=28457.18 docs/sec
-[openwebtext] 0.78% | 13,957,025/1,800,000,000 tokens | 282,840 tok/sec | ETA 1.75h | Finish 2026-03-24 21:26:26 (KST)
-openwebtext:  30%|###       | 2418567/8013779 [01:00<01:54, 48939.19it/s]openwebtext:  30%|###       | 2421448/8013779 [01:00<1:10:57, 1313.39it/s]openwebtext:  30%|###       | 2421475/8013779 [01:00<1:15:43, 1230.79it/s]openwebtext:  30%|###       | 2421475/8013779 [01:20<1:15:43, 1230.79it/s]openwebtext:  30%|###       | 2422151/8013779 [01:20<5:03:46, 306.78it/s] openwebtext:  30%|###       | 2422157/8013779 [01:20<5:05:40, 304.88it/s]openwebtext:  30%|###       | 2422157/8013779 [01:40<5:05:40, 304.88it/s]openwebtext:  30%|###       | 2422890/8013779 [01:40<11:03:36, 140.42it/s]openwebtext:  30%|###       | 2422894/8013779 [01:40<11:07:53, 139.52it/s]openwebtext:  30%|###       | 2422894/8013779 [02:00<11:07:53, 139.52it/s]openwebtext:  30%|###       | 2423621/8013779 [02:00<18:49:29, 82.49it/s] openwebtext:  30%|###       | 2423626/8013779 [02:00<18:51:45, 82.32it/s]openwebtext:  30%|###       | 2423626/8013779 [02:20<18:51:45, 82.32it/s]openwebtext:  30%|###       | 2424261/8013779 [02:20<27:55:45, 55.59it/s]openwebtext:  30%|###       | 2424266/8013779 [02:20<28:03:23, 55.34it/s]openwebtext:  30%|###       | 2424266/8013779 [02:40<28:03:23, 55.34it/s]openwebtext:  30%|###       | 2424980/8013779 [02:40<34:14:22, 45.34it/s]openwebtext:  30%|###       | 2424984/8013779 [02:40<34:20:39, 45.20it/s]openwebtext:  30%|###       | 2425563/8013779 [02:55<36:48:29, 42.17it/s]openwebtext:  30%|###       | 2425567/8013779 [02:55<36:49:42, 42.15it/s]openwebtext:  30%|###       | 2425974/8013779 [03:06<38:17:06, 40.54it/s]openwebtext:  30%|###       | 2425978/8013779 [03:06<38:21:17, 40.47it/s]openwebtext:  30%|###       | 2426264/8013779 [03:14<40:46:53, 38.06it/s]openwebtext:  30%|###       | 2426465/8013779 [03:20<41:22:16, 37.51it/s]openwebtext:  30%|###       | 2426607/8013779 [03:24<43:11:23, 35.93it/s]openwebtext:  30%|###       | 2426707/8013779 [03:28<45:17:48, 34.26it/s]openwebtext:  30%|###       | 2426778/8013779 [03:30<45:49:36, 33.87it/s]openwebtext:  30%|###       | 2426829/8013779 [03:31<44:29:10, 34.89it/s]openwebtext:  30%|###       | 2426866/8013779 [03:32<44:19:44, 35.01it/s]openwebtext:  30%|###       | 2426893/8013779 [03:33<45:34:23, 34.05it/s]openwebtext:  30%|###       | 2426913/8013779 [03:34<44:14:04, 35.08it/s]openwebtext:  30%|###       | 2426929/8013779 [03:34<45:55:42, 33.79it/s]openwebtext:  30%|###       | 2426941/8013779 [03:35<46:33:29, 33.33it/s]openwebtext:  30%|###       | 2426950/8013779 [03:35<47:13:41, 32.86it/s]openwebtext:  30%|###       | 2426958/8013779 [03:35<46:25:15, 33.43it/s]openwebtext:  30%|###       | 2426965/8013779 [03:35<45:49:01, 33.87it/s]openwebtext:  30%|###       | 2426971/8013779 [03:36<47:19:53, 32.79it/s]openwebtext:  30%|###       | 2426976/8013779 [03:36<52:35:11, 29.51it/s]openwebtext:  30%|###       | 2426982/8013779 [03:36<49:58:14, 31.06it/s]openwebtext:  30%|###       | 2426986/8013779 [03:36<49:50:06, 31.14it/s]openwebtext:  30%|###       | 2426990/8013779 [03:36<48:17:01, 32.14it/s]openwebtext:  30%|###       | 2426999/8013779 [03:37<43:58:27, 35.29it/s]openwebtext:  30%|###       | 2427003/8013779 [03:37<46:49:37, 33.14it/s]openwebtext:  30%|###       | 2427009/8013779 [03:37<43:47:35, 35.44it/s]openwebtext:  30%|###       | 2427013/8013779 [03:37<47:42:34, 32.53it/s]openwebtext:  30%|###       | 2427018/8013779 [03:37<49:12:05, 31.54it/s]openwebtext:  30%|###       | 2427022/8013779 [03:37<57:39:09, 26.92it/s]openwebtext:  30%|###       | 2427025/8013779 [03:37<56:35:25, 27.42it/s]openwebtext:  30%|###       | 2427030/8013779 [03:38<49:14:05, 31.52it/s]openwebtext:  30%|###       | 2427034/8013779 [03:38<56:49:52, 27.31it/s]openwebtext:  30%|###       | 2427041/8013779 [03:38<43:44:58, 35.47it/s]openwebtext:  30%|###       | 2427046/8013779 [03:38<40:24:21, 38.41it/s]openwebtext:  30%|###       | 2427052/8013779 [03:38<39:18:06, 39.49it/s]openwebtext:  30%|###       | 2427057/8013779 [03:38<41:11:05, 37.68it/s]openwebtext:  30%|###       | 2427065/8013779 [03:38<32:55:13, 47.14it/s]openwebtext:  30%|###       | 2427071/8013779 [03:39<43:35:49, 35.60it/s]openwebtext:  30%|###       | 2427076/8013779 [03:39<49:17:14, 31.49it/s]openwebtext:  30%|###       | 2427082/8013779 [03:39<48:21:03, 32.10it/s]openwebtext:  30%|###       | 2427086/8013779 [03:39<49:15:31, 31.50it/s]openwebtext:  30%|###       | 2427091/8013779 [03:39<46:09:24, 33.62it/s]openwebtext:  30%|###       | 2427095/8013779 [03:39<51:44:20, 29.99it/s]openwebtext:  30%|###       | 2427099/8013779 [03:40<51:42:22, 30.01it/s]openwebtext:  30%|###       | 2427104/8013779 [03:40<45:19:04, 34.24it/s]openwebtext:  30%|###       | 2427108/8013779 [03:40<51:26:37, 30.17it/s]openwebtext:  30%|###       | 2427112/8013779 [03:40<53:35:50, 28.95it/s]openwebtext:  30%|###       | 2427116/8013779 [03:40<55:03:26, 28.19it/s]openwebtext:  30%|###       | 2427121/8013779 [03:40<47:46:56, 32.48it/s]openwebtext:  30%|###       | 2427127/8013779 [03:40<41:27:34, 37.43it/s]openwebtext:  30%|###       | 2427131/8013779 [03:41<50:08:04, 30.95it/s]openwebtext:  30%|###       | 2427135/8013779 [03:41<51:48:10, 29.96it/s]openwebtext:  30%|###       | 2427139/8013779 [03:41<49:01:58, 31.65it/s]openwebtext:  30%|###       | 2427148/8013779 [03:41<35:54:03, 43.23it/s]openwebtext:  30%|###       | 2427153/8013779 [03:41<38:39:32, 40.14it/s]openwebtext:  30%|###       | 2427158/8013779 [03:41<41:12:53, 37.65it/s]openwebtext:  30%|###       | 2427164/8013779 [03:41<38:48:57, 39.98it/s]openwebtext:  30%|###       | 2427170/8013779 [03:42<35:50:25, 43.30it/s]openwebtext:  30%|###       | 2427177/8013779 [03:42<32:31:18, 47.72it/s]openwebtext:  30%|###       | 2427182/8013779 [03:42<35:15:02, 44.02it/s]openwebtext:  30%|###       | 2427190/8013779 [03:42<32:19:45, 48.00it/s]openwebtext:  30%|###       | 2427196/8013779 [03:42<30:53:28, 50.24it/s]openwebtext:  30%|###       | 2427202/8013779 [03:42<42:20:18, 36.65it/s]openwebtext:  30%|###       | 2427207/8013779 [03:42<43:07:43, 35.98it/s]openwebtext:  30%|###       | 2427213/8013779 [03:43<46:23:17, 33.45it/s]openwebtext:  30%|###       | 2427223/8013779 [03:43<36:14:38, 42.82it/s]openwebtext:  30%|###       | 2427228/8013779 [03:43<41:05:15, 37.77it/s]openwebtext:  30%|###       | 2427233/8013779 [03:43<43:41:47, 35.51it/s]openwebtext:  30%|###       | 2427240/8013779 [03:43<37:25:26, 41.47it/s]openwebtext:  30%|###       | 2427246/8013779 [03:43<35:43:22, 43.44it/s]openwebtext:  30%|###       | 2427251/8013779 [03:43<35:17:25, 43.97it/s]openwebtext:  30%|###       | 2427256/8013779 [03:44<36:20:39, 42.70it/s]openwebtext:  30%|###       | 2427261/8013779 [03:44<37:22:15, 41.52it/s]openwebtext:  30%|###       | 2427266/8013779 [03:44<40:55:53, 37.91it/s]openwebtext:  30%|###       | 2427275/8013779 [03:44<33:24:38, 46.45it/s]openwebtext:  30%|###       | 2427280/8013779 [03:44<37:14:36, 41.67it/s]openwebtext:  30%|###       | 2427285/8013779 [03:44<40:54:21, 37.94it/s]openwebtext:  30%|###       | 2427289/8013779 [03:44<40:38:16, 38.19it/s]openwebtext:  30%|###       | 2427293/8013779 [03:45<45:11:39, 34.34it/s]openwebtext:  30%|###       | 2427297/8013779 [03:45<51:10:22, 30.32it/s]openwebtext:  30%|###       | 2427301/8013779 [03:45<51:35:13, 30.08it/s]openwebtext:  30%|###       | 2427305/8013779 [03:45<49:06:27, 31.60it/s]openwebtext:  30%|###       | 2427314/8013779 [03:45<35:34:07, 43.63it/s]openwebtext:  30%|###       | 2427319/8013779 [03:45<34:58:16, 44.37it/s]openwebtext:  30%|###       | 2427324/8013779 [03:46<45:43:18, 33.94it/s]openwebtext:  30%|###       | 2427328/8013779 [03:46<48:56:37, 31.71it/s]openwebtext:  30%|###       | 2427333/8013779 [03:46<43:56:27, 35.32it/s]openwebtext:  30%|###       | 2427337/8013779 [03:46<45:22:07, 34.20it/s]openwebtext:  30%|###       | 2427346/8013779 [03:46<32:39:21, 47.52it/s]openwebtext:  30%|###       | 2427352/8013779 [03:46<38:57:46, 39.83it/s]openwebtext:  30%|###       | 2427357/8013779 [03:46<40:08:21, 38.66it/s]openwebtext:  30%|###       | 2427362/8013779 [03:46<38:58:07, 39.82it/s]openwebtext:  30%|###       | 2427367/8013779 [03:47<48:20:50, 32.10it/s]openwebtext:  30%|###       | 2427372/8013779 [03:47<45:25:08, 34.17it/s]openwebtext:  30%|###       | 2427376/8013779 [03:47<46:36:07, 33.30it/s]openwebtext:  30%|###       | 2427380/8013779 [03:47<56:30:14, 27.46it/s]openwebtext:  30%|###       | 2427384/8013779 [03:47<58:16:17, 26.63it/s]openwebtext:  30%|###       | 2427389/8013779 [03:47<53:36:43, 28.94it/s]openwebtext:  30%|###       | 2427393/8013779 [03:48<51:16:54, 30.26it/s]openwebtext:  30%|###       | 2427400/8013779 [03:48<40:53:02, 37.96it/s]openwebtext:  30%|###       | 2427405/8013779 [03:48<39:38:31, 39.14it/s]openwebtext:  30%|###       | 2427410/8013779 [03:48<47:26:47, 32.71it/s]openwebtext:  30%|###       | 2427416/8013779 [03:48<41:08:48, 37.71it/s]openwebtext:  30%|###       | 2427421/8013779 [03:48<43:14:13, 35.89it/s]openwebtext:  30%|###       | 2427430/8013779 [03:48<33:31:33, 46.29it/s]openwebtext:  30%|###       | 2427435/8013779 [03:49<43:04:30, 36.02it/s]openwebtext:  30%|###       | 2427447/8013779 [03:49<29:39:09, 52.33it/s]openwebtext:  30%|###       | 2427454/8013779 [03:49<34:39:10, 44.78it/s]openwebtext:  30%|###       | 2427460/8013779 [03:49<34:59:47, 44.34it/s]openwebtext:  30%|###       | 2427466/8013779 [03:49<36:28:56, 42.53it/s]openwebtext:  30%|###       | 2427472/8013779 [03:49<36:41:35, 42.29it/s]openwebtext:  30%|###       | 2427477/8013779 [03:50<36:14:57, 42.81it/s]openwebtext:  30%|###       | 2427482/8013779 [03:50<39:32:31, 39.24it/s]openwebtext:  30%|###       | 2427488/8013779 [03:50<40:23:13, 38.42it/s]openwebtext:  30%|###       | 2427492/8013779 [03:50<52:30:44, 29.55it/s]openwebtext:  30%|###       | 2427496/8013779 [03:50<59:08:26, 26.24it/s]openwebtext:  30%|###       | 2427501/8013779 [03:50<51:59:16, 29.85it/s]openwebtext:  30%|###       | 2427505/8013779 [03:51<50:41:14, 30.61it/s]openwebtext:  30%|###       | 2427510/8013779 [03:51<46:52:43, 33.10it/s]openwebtext:  30%|###       | 2427517/8013779 [03:51<38:12:20, 40.62it/s]openwebtext:  30%|###       | 2427522/8013779 [03:51<40:04:07, 38.73it/s]openwebtext:  30%|###       | 2427528/8013779 [03:51<36:48:12, 42.16it/s]openwebtext:  30%|###       | 2427533/8013779 [03:51<47:13:45, 32.86it/s]openwebtext:  30%|###       | 2427541/8013779 [03:51<40:22:10, 38.44it/s]openwebtext:  30%|###       | 2427546/8013779 [03:52<51:07:10, 30.35it/s]openwebtext:  30%|###       | 2427553/8013779 [03:52<43:10:52, 35.94it/s]openwebtext:  30%|###       | 2427558/8013779 [03:52<45:43:11, 33.94it/s]openwebtext:  30%|###       | 2427562/8013779 [03:52<45:13:42, 34.31it/s]openwebtext:  30%|###       | 2427567/8013779 [03:52<44:29:37, 34.88it/s]openwebtext:  30%|###       | 2427571/8013779 [03:52<46:25:03, 33.43it/s]openwebtext:  30%|###       | 2427575/8013779 [03:53<49:43:44, 31.20it/s]openwebtext:  30%|###       | 2427580/8013779 [03:53<45:08:39, 34.37it/s]openwebtext:  30%|###       | 2427586/8013779 [03:53<39:42:11, 39.08it/s]openwebtext:  30%|###       | 2427591/8013779 [03:53<45:52:56, 33.82it/s]openwebtext:  30%|###       | 2427597/8013779 [03:53<42:57:17, 36.12it/s]openwebtext:  30%|###       | 2427601/8013779 [03:53<46:51:25, 33.12it/s]openwebtext:  30%|###       | 2427605/8013779 [03:53<45:44:26, 33.92it/s]openwebtext:  30%|###       | 2427609/8013779 [03:53<48:46:01, 31.82it/s]openwebtext:  30%|###       | 2427613/8013779 [03:54<55:51:12, 27.78it/s]openwebtext:  30%|###       | 2427616/8013779 [03:54<55:36:23, 27.91it/s]openwebtext:  30%|###       | 2427621/8013779 [03:54<48:54:23, 31.73it/s]openwebtext:  30%|###       | 2427628/8013779 [03:54<38:56:19, 39.85it/s]openwebtext:  30%|###       | 2427633/8013779 [03:54<45:26:05, 34.15it/s]openwebtext:  30%|###       | 2427637/8013779 [03:54<44:15:10, 35.06it/s]openwebtext:  30%|###       | 2427641/8013779 [03:54<45:03:06, 34.44it/s]openwebtext:  30%|###       | 2427645/8013779 [03:55<43:29:01, 35.68it/s]openwebtext:  30%|###       | 2427649/8013779 [03:55<48:09:47, 32.22it/s]openwebtext:  30%|###       | 2427660/8013779 [03:55<32:31:14, 47.71it/s]openwebtext:  30%|###       | 2427666/8013779 [03:55<35:15:54, 44.00it/s]openwebtext:  30%|###       | 2427671/8013779 [03:55<38:14:32, 40.58it/s]openwebtext:  30%|###       | 2427677/8013779 [03:55<34:43:03, 44.69it/s]openwebtext:  30%|###       | 2427682/8013779 [03:55<37:28:46, 41.40it/s]openwebtext:  30%|###       | 2427687/8013779 [03:56<41:57:23, 36.98it/s]openwebtext:  30%|###       | 2427691/8013779 [03:56<41:31:12, 37.37it/s]openwebtext:  30%|###       | 2427696/8013779 [03:56<39:08:39, 39.64it/s]openwebtext:  30%|###       | 2427701/8013779 [03:56<47:46:27, 32.48it/s]openwebtext:  30%|###       | 2427706/8013779 [03:56<44:25:50, 34.92it/s]openwebtext:  30%|###       | 2427710/8013779 [03:56<45:31:00, 34.09it/s]openwebtext:  30%|###       | 2427714/8013779 [03:56<49:09:27, 31.57it/s]openwebtext:  30%|###       | 2427719/8013779 [03:57<48:20:54, 32.09it/s]openwebtext:  30%|###       | 2427731/8013779 [03:57<30:43:59, 50.49it/s]openwebtext:  30%|###       | 2427737/8013779 [03:57<40:41:41, 38.13it/s]openwebtext:  30%|###       | 2427742/8013779 [03:57<40:51:07, 37.98it/s]openwebtext:  30%|###       | 2427747/8013779 [03:57<40:37:52, 38.19it/s]openwebtext:  30%|###       | 2427752/8013779 [03:57<39:32:59, 39.23it/s]openwebtext:  30%|###       | 2427757/8013779 [03:58<56:21:00, 27.54it/s]openwebtext:  30%|###       | 2427763/8013779 [03:58<51:21:02, 30.22it/s]openwebtext:  30%|###       | 2427767/8013779 [03:58<53:08:47, 29.20it/s]openwebtext:  30%|###       | 2427771/8013779 [03:58<52:53:41, 29.34it/s]openwebtext:  30%|###       | 2427775/8013779 [03:58<51:37:15, 30.06it/s]openwebtext:  30%|###       | 2427779/8013779 [03:58<62:49:55, 24.70it/s]openwebtext:  30%|###       | 2427783/8013779 [03:59<62:04:53, 24.99it/s]openwebtext:  30%|###       | 2427793/8013779 [03:59<39:02:31, 39.74it/s]openwebtext:  30%|###       | 2427798/8013779 [03:59<44:14:49, 35.07it/s]openwebtext:  30%|###       | 2427803/8013779 [03:59<49:21:09, 31.44it/s]openwebtext:  30%|###       | 2427807/8013779 [03:59<51:32:35, 30.10it/s]openwebtext:  30%|###       | 2427811/8013779 [03:59<58:11:41, 26.66it/s]openwebtext:  30%|###       | 2427814/8013779 [04:00<60:32:50, 25.63it/s]openwebtext:  30%|###       | 2427820/8013779 [04:00<51:18:11, 30.24it/s]openwebtext:  30%|###       | 2427826/8013779 [04:00<43:21:25, 35.79it/s]openwebtext:  30%|###       | 2427830/8013779 [04:00<48:07:43, 32.24it/s]openwebtext:  30%|###       | 2427834/8013779 [04:00<54:08:17, 28.66it/s]openwebtext:  30%|###       | 2427841/8013779 [04:00<44:20:22, 34.99it/s]openwebtext:  30%|###       | 2427845/8013779 [04:00<47:48:48, 32.45it/s]openwebtext:  30%|###       | 2427849/8013779 [04:01<46:21:42, 33.47it/s]openwebtext:  30%|###       | 2427855/8013779 [04:01<42:07:13, 36.84it/s]openwebtext:  30%|###       | 2427859/8013779 [04:01<45:27:57, 34.13it/s]openwebtext:  30%|###       | 2427863/8013779 [04:01<45:53:11, 33.81it/s]openwebtext:  30%|###       | 2427868/8013779 [04:01<41:40:20, 37.23it/s]openwebtext:  30%|###       | 2427873/8013779 [04:01<41:59:21, 36.95it/s]openwebtext:  30%|###       | 2427877/8013779 [04:01<47:53:12, 32.40it/s]openwebtext:  30%|###       | 2427881/8013779 [04:02<51:57:21, 29.86it/s]openwebtext:  30%|###       | 2427885/8013779 [04:02<51:44:00, 29.99it/s]openwebtext:  30%|###       | 2427892/8013779 [04:02<48:07:17, 32.24it/s]openwebtext:  30%|###       | 2427896/8013779 [04:02<48:43:15, 31.85it/s]openwebtext:  30%|###       | 2427900/8013779 [04:02<62:06:36, 24.98it/s]openwebtext:  30%|###       | 2427905/8013779 [04:02<55:43:12, 27.85it/s]openwebtext:  30%|###       | 2427909/8013779 [04:02<53:18:26, 29.11it/s]openwebtext:  30%|###       | 2427913/8013779 [04:03<51:12:45, 30.30it/s]openwebtext:  30%|###       | 2427922/8013779 [04:03<35:58:55, 43.12it/s]openwebtext:  30%|###       | 2427927/8013779 [04:03<34:58:19, 44.37it/s]openwebtext:  30%|###       | 2427932/8013779 [04:03<46:22:45, 33.46it/s]openwebtext:  30%|###       | 2427937/8013779 [04:03<43:32:16, 35.64it/s]openwebtext:  30%|###       | 2427942/8013779 [04:03<54:32:08, 28.45it/s]openwebtext:  30%|###       | 2427947/8013779 [04:04<48:19:26, 32.11it/s]openwebtext:  30%|###       | 2427951/8013779 [04:04<46:14:19, 33.56it/s]openwebtext:  30%|###       | 2427958/8013779 [04:04<39:22:34, 39.40it/s]openwebtext:  30%|###       | 2427963/8013779 [04:04<41:46:59, 37.13it/s]openwebtext:  30%|###       | 2427971/8013779 [04:04<40:13:05, 38.58it/s]openwebtext:  30%|###       | 2427976/8013779 [04:04<41:42:04, 37.21it/s]openwebtext:  30%|###       | 2427982/8013779 [04:04<37:14:17, 41.67it/s]openwebtext:  30%|###       | 2427989/8013779 [04:04<33:39:16, 46.10it/s]openwebtext:  30%|###       | 2427996/8013779 [04:05<34:37:12, 44.82it/s]openwebtext:  30%|###       | 2428001/8013779 [04:05<38:43:45, 40.06it/s]openwebtext:  30%|###       | 2428005/8013779 [04:05<09:24, 9895.72it/s] 
-Process Process-41:
-Process Process-47:
-Process Process-44:
-Process Process-27:
-Process Process-45:
-Process Process-38:
-Process Process-50:
-Process Process-10:
-Process Process-28:
-Process Process-23:
-Process Process-20:
-Process Process-12:
-Process Process-21:
-Process Process-13:
-Process Process-5:
-Process Process-3:
-Process Process-39:
-Process Process-1:
-Process Process-33:
-Process Process-19:
-Process Process-30:
-Process Process-43:
-Process Process-11:
-Process Process-48:
-Process Process-40:
-Process Process-7:
-Process Process-9:
-Process Process-17:
-Process Process-42:
-Process Process-36:
-Process Process-18:
-Process Process-49:
-Process Process-8:
-Process Process-2:
-Process Process-4:
-Process Process-34:
-Process Process-31:
-Process Process-24:
-Process Process-6:
-Process Process-22:
-Process Process-29:
-Process Process-15:
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-Traceback (most recent call last):
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-Traceback (most recent call last):
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-Traceback (most recent call last):
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Traceback (most recent call last):
-Traceback (most recent call last):
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-Traceback (most recent call last):
-KeyboardInterrupt
-Process Process-37:
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-Traceback (most recent call last):
-KeyboardInterrupt
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-Traceback (most recent call last):
-Traceback (most recent call last):
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Traceback (most recent call last):
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Traceback (most recent call last):
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-KeyboardInterrupt
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 194, in _hide_swear_words
-    if cur_word.lower() in self.CENSOR_WORDSET:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-KeyboardInterrupt
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 153, in worker
-    elif toxic_filter.toxicity_filter(text):
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 80, in toxicity_filter
-    if self.badword_filter(text):
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-Traceback (most recent call last):
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-KeyboardInterrupt
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Traceback (most recent call last):
-KeyboardInterrupt
-KeyboardInterrupt
-KeyboardInterrupt
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-KeyboardInterrupt
-KeyboardInterrupt
-KeyboardInterrupt
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-KeyboardInterrupt
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-KeyboardInterrupt
-KeyboardInterrupt
-KeyboardInterrupt
-KeyboardInterrupt
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-Process Process-16:
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-Traceback (most recent call last):
-KeyboardInterrupt
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-KeyboardInterrupt
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-Process Process-25:
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-Process Process-14:
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-Traceback (most recent call last):
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Traceback (most recent call last):
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-Process Process-32:
-Process Process-26:
-Traceback (most recent call last):
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 194, in _hide_swear_words
-    if cur_word.lower() in self.CENSOR_WORDSET:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 57, in __eq__
-    if sl[:len_char] == char:
-       ^^^^^^^^^^^^^^^^^^^^^
-KeyboardInterrupt
-Traceback (most recent call last):
-Process Process-35:
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 57, in __eq__
-    if sl[:len_char] == char:
-       ^^^^^^^^^^^^^^^^^^^^^
-KeyboardInterrupt
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 194, in _hide_swear_words
-    if cur_word.lower() in self.CENSOR_WORDSET:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-KeyboardInterrupt
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-KeyboardInterrupt
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-KeyboardInterrupt
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt
-Process Process-46:
-Traceback (most recent call last):
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
-    self.run()
-  File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
-    self._target(*self._args, **self._kwargs)
-  File "/home/work/trainee/pipeline/paralized_pipeline1.py", line 151, in worker
-    if not toxic_filter.badword_filter(text):
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/pipeline/core/toxicity_filter.py", line 62, in badword_filter
-    return profanity.contains_profanity(text)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 88, in contains_profanity
-    return text != self.censor(text)
-                   ^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 66, in censor
-    return self._hide_swear_words(text, censor_char)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/better_profanity.py", line 184, in _hide_swear_words
-    contains_swear_word, end_index = any_next_words_form_swear_word(
-                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/utils.py", line 45, in any_next_words_form_swear_word
-    if full_word in censor_words or full_word_with_separators in censor_words:
-       ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/work/trainee/venv/lib/python3.12/site-packages/better_profanity/varying_string.py", line 37, in __eq__
-    def __eq__(self, other):
-    
-KeyboardInterrupt

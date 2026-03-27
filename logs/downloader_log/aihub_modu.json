@@ -1,9 +1,0 @@
-{
-  "dataset": "aihub_modu",
-  "file_path": "data/normalized/aihub_modu.jsonl",
-  "total_lines": 58997,
-  "corrupted_lines": 0,
-  "encoding_errors": 1,
-  "valid": false,
-  "timestamp": "2026-03-26T10:33:32.458067"
-}

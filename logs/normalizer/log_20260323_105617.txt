@@ -1,704 +1,0 @@
-
-[Stage0.5] Normalizer START
-
-
-===== NORMALIZATION (RAW → JSONL) START =====
-
-[RESUME] openwebtext from index 179995
-Normalizing openwebtext:   0%|          | 0/8013769 [00:00<?, ?it/s]Normalizing openwebtext:   2%|2         | 179996/8013769 [00:01<01:06, 117250.49it/s][VALIDATION] openwebtext | lines=180999 corrupted=0 encoding_errors=207
-[VALIDATION] openwebtext | lines=181999 corrupted=0 encoding_errors=208
-[VALIDATION] openwebtext | lines=182999 corrupted=0 encoding_errors=211
-[VALIDATION] openwebtext | lines=183998 corrupted=0 encoding_errors=211
-[VALIDATION] openwebtext | lines=184998 corrupted=0 encoding_errors=211
-Normalizing openwebtext:   2%|2         | 185995/8013769 [00:19<01:06, 117250.49it/s][VALIDATION] openwebtext | lines=185997 corrupted=0 encoding_errors=213
-Normalizing openwebtext:   2%|2         | 185996/8013769 [00:23<22:28, 5803.58it/s]  [VALIDATION] openwebtext | lines=186997 corrupted=0 encoding_errors=214
-Normalizing openwebtext:   2%|2         | 186996/8013769 [00:26<27:14, 4787.91it/s][VALIDATION] openwebtext | lines=187998 corrupted=0 encoding_errors=216
-[VALIDATION] openwebtext | lines=188998 corrupted=0 encoding_errors=217
-[VALIDATION] openwebtext | lines=189999 corrupted=0 encoding_errors=220
-Normalizing openwebtext:   2%|2         | 190995/8013769 [00:39<27:13, 4787.91it/s][VALIDATION] openwebtext | lines=190997 corrupted=0 encoding_errors=221
-Normalizing openwebtext:   2%|2         | 190996/8013769 [00:41<53:04, 2456.85it/s][VALIDATION] openwebtext | lines=191997 corrupted=0 encoding_errors=221
-Normalizing openwebtext:   2%|2         | 191996/8013769 [00:45<1:01:41, 2113.18it/s][VALIDATION] openwebtext | lines=193000 corrupted=0 encoding_errors=221
-[VALIDATION] openwebtext | lines=193999 corrupted=0 encoding_errors=221
-Normalizing openwebtext:   2%|2         | 194641/8013769 [00:52<1:23:25, 1562.19it/s][VALIDATION] openwebtext | lines=194998 corrupted=0 encoding_errors=224
-[VALIDATION] openwebtext | lines=195998 corrupted=0 encoding_errors=225
-Normalizing openwebtext:   2%|2         | 196256/8013769 [01:00<1:53:36, 1146.90it/s][VALIDATION] openwebtext | lines=196999 corrupted=0 encoding_errors=225
-Normalizing openwebtext:   2%|2         | 197297/8013769 [01:03<2:11:47, 988.48it/s] [VALIDATION] openwebtext | lines=197999 corrupted=0 encoding_errors=226
-Normalizing openwebtext:   2%|2         | 197996/8013769 [01:07<2:38:20, 822.70it/s][VALIDATION] openwebtext | lines=198999 corrupted=0 encoding_errors=226
-Normalizing openwebtext:   2%|2         | 198996/8013769 [01:11<3:07:45, 693.67it/s][VALIDATION] openwebtext | lines=199998 corrupted=0 encoding_errors=227
-Normalizing openwebtext:   2%|2         | 199996/8013769 [01:15<3:42:03, 586.48it/s]Normalizing openwebtext:   3%|2         | 200347/8013769 [01:15<3:44:25, 580.24it/s][VALIDATION] openwebtext | lines=200999 corrupted=0 encoding_errors=228
-Normalizing openwebtext:   3%|2         | 200996/8013769 [01:19<4:51:13, 447.13it/s][VALIDATION] openwebtext | lines=201999 corrupted=0 encoding_errors=229
-Normalizing openwebtext:   3%|2         | 201996/8013769 [01:23<5:36:17, 387.15it/s][VALIDATION] openwebtext | lines=202997 corrupted=0 encoding_errors=230
-Normalizing openwebtext:   3%|2         | 202996/8013769 [01:27<6:15:50, 346.37it/s][VALIDATION] openwebtext | lines=203999 corrupted=0 encoding_errors=231
-Normalizing openwebtext:   3%|2         | 203996/8013769 [01:31<6:48:28, 318.65it/s][VALIDATION] openwebtext | lines=205000 corrupted=0 encoding_errors=235
-Normalizing openwebtext:   3%|2         | 204996/8013769 [01:35<7:14:50, 299.29it/s][VALIDATION] openwebtext | lines=205999 corrupted=0 encoding_errors=238
-Normalizing openwebtext:   3%|2         | 205996/8013769 [01:39<7:35:44, 285.53it/s][VALIDATION] openwebtext | lines=206999 corrupted=0 encoding_errors=239
-Normalizing openwebtext:   3%|2         | 206996/8013769 [01:43<7:52:23, 275.44it/s][VALIDATION] openwebtext | lines=207998 corrupted=0 encoding_errors=240
-Normalizing openwebtext:   3%|2         | 207996/8013769 [01:47<8:04:58, 268.26it/s][VALIDATION] openwebtext | lines=208999 corrupted=0 encoding_errors=241
-Normalizing openwebtext:   3%|2         | 208996/8013769 [01:51<8:15:18, 262.62it/s][VALIDATION] openwebtext | lines=209999 corrupted=0 encoding_errors=242
-Normalizing openwebtext:   3%|2         | 209996/8013769 [01:55<8:23:34, 258.28it/s][VALIDATION] openwebtext | lines=210999 corrupted=0 encoding_errors=244
-Normalizing openwebtext:   3%|2         | 210996/8013769 [01:59<8:30:27, 254.76it/s][VALIDATION] openwebtext | lines=211997 corrupted=0 encoding_errors=245
-Normalizing openwebtext:   3%|2         | 211996/8013769 [02:03<8:35:43, 252.13it/s][VALIDATION] openwebtext | lines=212998 corrupted=0 encoding_errors=247
-Normalizing openwebtext:   3%|2         | 212996/8013769 [02:07<8:40:01, 250.01it/s][VALIDATION] openwebtext | lines=213997 corrupted=0 encoding_errors=249
-Normalizing openwebtext:   3%|2         | 213996/8013769 [02:11<8:44:00, 248.08it/s][VALIDATION] openwebtext | lines=214999 corrupted=0 encoding_errors=253
-Normalizing openwebtext:   3%|2         | 214996/8013769 [02:15<8:47:03, 246.62it/s][VALIDATION] openwebtext | lines=215997 corrupted=0 encoding_errors=253
-Normalizing openwebtext:   3%|2         | 215996/8013769 [02:19<8:49:03, 245.65it/s][VALIDATION] openwebtext | lines=216998 corrupted=0 encoding_errors=254
-Normalizing openwebtext:   3%|2         | 216996/8013769 [02:23<8:51:33, 244.46it/s][VALIDATION] openwebtext | lines=217999 corrupted=0 encoding_errors=257
-Normalizing openwebtext:   3%|2         | 217996/8013769 [02:28<8:53:46, 243.41it/s][VALIDATION] openwebtext | lines=218999 corrupted=0 encoding_errors=258
-Normalizing openwebtext:   3%|2         | 218996/8013769 [02:32<8:56:38, 242.08it/s][VALIDATION] openwebtext | lines=219998 corrupted=0 encoding_errors=258
-Normalizing openwebtext:   3%|2         | 219996/8013769 [02:36<8:59:12, 240.90it/s][VALIDATION] openwebtext | lines=220999 corrupted=0 encoding_errors=260
-Normalizing openwebtext:   3%|2         | 220996/8013769 [02:40<9:01:34, 239.82it/s][VALIDATION] openwebtext | lines=221998 corrupted=0 encoding_errors=261
-Normalizing openwebtext:   3%|2         | 221996/8013769 [02:44<9:04:32, 238.48it/s][VALIDATION] openwebtext | lines=222997 corrupted=0 encoding_errors=262
-Normalizing openwebtext:   3%|2         | 222996/8013769 [02:49<9:06:47, 237.47it/s][VALIDATION] openwebtext | lines=223998 corrupted=0 encoding_errors=264
-Normalizing openwebtext:   3%|2         | 223996/8013769 [02:53<9:11:02, 235.61it/s][VALIDATION] openwebtext | lines=224999 corrupted=0 encoding_errors=264
-Normalizing openwebtext:   3%|2         | 224996/8013769 [02:57<9:13:37, 234.48it/s][VALIDATION] openwebtext | lines=225998 corrupted=0 encoding_errors=265
-Normalizing openwebtext:   3%|2         | 225996/8013769 [03:02<9:15:13, 233.77it/s][VALIDATION] openwebtext | lines=226998 corrupted=0 encoding_errors=266
-Normalizing openwebtext:   3%|2         | 226996/8013769 [03:06<9:16:46, 233.09it/s][VALIDATION] openwebtext | lines=227999 corrupted=0 encoding_errors=266
-Normalizing openwebtext:   3%|2         | 227996/8013769 [03:10<9:18:53, 232.18it/s][VALIDATION] openwebtext | lines=228998 corrupted=0 encoding_errors=268
-Normalizing openwebtext:   3%|2         | 228996/8013769 [03:15<9:20:05, 231.65it/s][VALIDATION] openwebtext | lines=229998 corrupted=0 encoding_errors=268
-[STOP] openwebtext chunk limit
-[VALIDATION] openwebtext | lines=229998 corrupted=0 encoding_errors=268
-[DONE] openwebtext → 50000 docs
-[STATS] {'total_seen': 50000, 'written': 50000, 'no_text': 0, 'empty_text': 0, 'error': 0}
-[RESUME] namuwiki from index 149997
-
-Normalizing namuwiki:   0%|          | 0/565293 [00:00<?, ?it/s][ANormalizing openwebtext:   3%|2         | 229995/8013769 [03:23<1:54:59, 1128.13it/s]
-
-Normalizing namuwiki:  27%|##6       | 149998/565293 [00:18<00:52, 7971.56it/s][A[VALIDATION] namuwiki | lines=150997 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  27%|##6       | 150998/565293 [00:27<01:26, 4808.23it/s][A[VALIDATION] namuwiki | lines=151999 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  27%|##6       | 151998/565293 [00:36<02:11, 3147.76it/s][A
-Normalizing namuwiki:  27%|##7       | 152933/565293 [00:36<02:09, 3184.43it/s][A[VALIDATION] namuwiki | lines=152998 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  27%|##7       | 153362/565293 [00:44<03:39, 1874.89it/s][A[VALIDATION] namuwiki | lines=154000 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  27%|##7       | 153998/565293 [00:53<05:43, 1198.70it/s][A[VALIDATION] namuwiki | lines=155000 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  27%|##7       | 154998/565293 [01:01<08:21, 817.94it/s] [A[VALIDATION] namuwiki | lines=156000 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  28%|##7       | 155998/565293 [01:10<11:42, 582.22it/s][A
-Normalizing namuwiki:  28%|##7       | 156992/565293 [01:10<10:44, 633.75it/s][A[VALIDATION] namuwiki | lines=157000 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  28%|##7       | 157365/565293 [01:19<17:14, 394.25it/s][A[VALIDATION] namuwiki | lines=158000 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  28%|##7       | 157998/565293 [01:28<24:39, 275.32it/s][A
-Normalizing namuwiki:  28%|##8       | 158878/565293 [01:28<20:45, 326.33it/s][A[VALIDATION] namuwiki | lines=158999 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  28%|##8       | 159273/565293 [01:36<32:57, 205.37it/s][A[VALIDATION] namuwiki | lines=159997 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  28%|##8       | 159998/565293 [01:45<42:44, 158.07it/s][A[VALIDATION] namuwiki | lines=160999 corrupted=0 encoding_errors=8
-
-Normalizing namuwiki:  28%|##8       | 160998/565293 [01:54<47:38, 141.46it/s][A
-Normalizing namuwiki:  29%|##8       | 161950/565293 [01:54<34:36, 194.22it/s][A[VALIDATION] namuwiki | lines=161999 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  29%|##8       | 162333/565293 [02:03<51:22, 130.72it/s][A[VALIDATION] namuwiki | lines=163000 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  29%|##8       | 162998/565293 [02:12<1:01:30, 109.02it/s][A[VALIDATION] namuwiki | lines=163998 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  29%|##9       | 163998/565293 [02:22<1:01:19, 109.07it/s][A[VALIDATION] namuwiki | lines=164998 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  29%|##9       | 164998/565293 [02:31<1:01:14, 108.95it/s][A
-Normalizing namuwiki:  29%|##9       | 165935/565293 [02:31<42:24, 156.96it/s]  [A[VALIDATION] namuwiki | lines=165998 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  29%|##9       | 166285/565293 [02:40<1:01:10, 108.70it/s][A[VALIDATION] namuwiki | lines=166999 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  30%|##9       | 166998/565293 [02:49<1:08:30, 96.91it/s] [A[VALIDATION] namuwiki | lines=167999 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  30%|##9       | 167998/565293 [02:59<1:06:01, 100.29it/s][A[VALIDATION] namuwiki | lines=169000 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  30%|##9       | 168998/565293 [03:08<1:04:32, 102.33it/s][A[VALIDATION] namuwiki | lines=169999 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  30%|###       | 169998/565293 [03:18<1:03:43, 103.38it/s][A[VALIDATION] namuwiki | lines=170999 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  30%|###       | 170998/565293 [03:27<1:03:14, 103.91it/s][A[VALIDATION] namuwiki | lines=171997 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  30%|###       | 171998/565293 [03:37<1:02:54, 104.20it/s][A[VALIDATION] namuwiki | lines=173000 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  31%|###       | 172998/565293 [03:46<1:02:44, 104.20it/s][A[VALIDATION] namuwiki | lines=174000 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  31%|###       | 173998/565293 [03:56<1:02:40, 104.07it/s][A[VALIDATION] namuwiki | lines=175000 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  31%|###       | 174998/565293 [04:06<1:02:42, 103.73it/s][A[VALIDATION] namuwiki | lines=175999 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  31%|###1      | 175998/565293 [04:15<1:02:46, 103.36it/s][A
-Normalizing namuwiki:  31%|###1      | 176866/565293 [04:16<45:43, 141.59it/s]  [A[VALIDATION] namuwiki | lines=176995 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  31%|###1      | 177139/565293 [04:25<1:06:00, 98.01it/s][A[VALIDATION] namuwiki | lines=177999 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  31%|###1      | 177998/565293 [04:35<1:08:34, 94.12it/s][A[VALIDATION] namuwiki | lines=178998 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  32%|###1      | 178998/565293 [04:45<1:06:46, 96.43it/s][A[VALIDATION] namuwiki | lines=180000 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  32%|###1      | 179998/565293 [04:55<1:05:43, 97.69it/s][A[VALIDATION] namuwiki | lines=180998 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  32%|###2      | 180998/565293 [05:05<1:05:03, 98.44it/s][A
-Normalizing namuwiki:  32%|###2      | 181938/565293 [05:05<45:25, 140.66it/s] [A[VALIDATION] namuwiki | lines=181998 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  32%|###2      | 182258/565293 [05:15<1:05:14, 97.86it/s][A[VALIDATION] namuwiki | lines=183000 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  32%|###2      | 182998/565293 [05:25<1:11:40, 88.90it/s][A[VALIDATION] namuwiki | lines=183999 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  33%|###2      | 183998/565293 [05:35<1:08:54, 92.21it/s][A[VALIDATION] namuwiki | lines=184998 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  33%|###2      | 184998/565293 [05:46<1:07:18, 94.16it/s][A[VALIDATION] namuwiki | lines=185997 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  33%|###2      | 185998/565293 [05:56<1:06:20, 95.29it/s][A[VALIDATION] namuwiki | lines=187000 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  33%|###3      | 186998/565293 [06:06<1:05:48, 95.81it/s][A
-Normalizing namuwiki:  33%|###3      | 187883/565293 [06:06<46:57, 133.94it/s] [A[VALIDATION] namuwiki | lines=188000 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  33%|###3      | 188372/565293 [06:17<1:02:47, 100.04it/s][A[VALIDATION] namuwiki | lines=188997 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  33%|###3      | 188998/565293 [06:27<1:13:09, 85.72it/s] [A[VALIDATION] namuwiki | lines=189999 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  34%|###3      | 189998/565293 [06:37<1:10:14, 89.06it/s][A[VALIDATION] namuwiki | lines=191000 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  34%|###3      | 190998/565293 [06:48<1:08:31, 91.04it/s][A
-Normalizing namuwiki:  34%|###3      | 191997/565293 [06:58<1:08:20, 91.04it/s][A[VALIDATION] namuwiki | lines=192000 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  34%|###3      | 191998/565293 [06:59<1:07:30, 92.16it/s][A[VALIDATION] namuwiki | lines=193000 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  34%|###4      | 192998/565293 [07:09<1:06:54, 92.73it/s][A
-Normalizing namuwiki:  34%|###4      | 193973/565293 [07:09<46:22, 133.47it/s] [A[VALIDATION] namuwiki | lines=193999 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  34%|###4      | 194608/565293 [07:20<59:05, 104.54it/s][A[VALIDATION] namuwiki | lines=194999 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  34%|###4      | 194998/565293 [07:31<1:17:04, 80.08it/s][A
-Normalizing namuwiki:  35%|###4      | 195996/565293 [07:31<48:20, 127.34it/s] [A[VALIDATION] namuwiki | lines=195998 corrupted=0 encoding_errors=9
-
-Normalizing namuwiki:  35%|###4      | 196740/565293 [07:42<59:49, 102.66it/s][A[VALIDATION] namuwiki | lines=197000 corrupted=0 encoding_errors=10
-
-Normalizing namuwiki:  35%|###4      | 196998/565293 [07:52<1:24:09, 72.94it/s][A
-Normalizing namuwiki:  35%|###5      | 197933/565293 [07:52<51:25, 119.06it/s] [A[VALIDATION] namuwiki | lines=198000 corrupted=0 encoding_errors=10
-
-Normalizing namuwiki:  35%|###5      | 198734/565293 [08:03<1:01:41, 99.03it/s][A[VALIDATION] namuwiki | lines=198999 corrupted=0 encoding_errors=10
-
-Normalizing namuwiki:  35%|###5      | 198998/565293 [08:14<1:26:59, 70.18it/s][A[VALIDATION] namuwiki | lines=200000 corrupted=0 encoding_errors=10
-[STOP] namuwiki chunk limit
-
-Normalizing namuwiki:  35%|###5      | 199997/565293 [08:28<1:26:45, 70.18it/s][A[VALIDATION] namuwiki | lines=200000 corrupted=0 encoding_errors=10
-[DONE] namuwiki → 50000 docs
-[STATS] {'total_seen': 50000, 'written': 50000, 'no_text': 0, 'empty_text': 0, 'error': 0}
-[INFO] counting total samples: cc100-ko-only
-[START] cc100-ko-only
-Normalizing cc100-ko-only:   0%|          | 0/390127564 [00:00<?, ?it/s]Normalizing namuwiki:  35%|###5      | 199997/565293 [08:37<15:45, 386.38it/s] 
-Normalizing cc100-ko-only:   0%|          | 2/390127564 [00:06<357825:57:43,  3.30s/it][VALIDATION] cc100-ko-only | lines=981 corrupted=0 encoding_errors=0
-[VALIDATION] cc100-ko-only | lines=1990 corrupted=0 encoding_errors=0
-[VALIDATION] cc100-ko-only | lines=2993 corrupted=0 encoding_errors=1
-[VALIDATION] cc100-ko-only | lines=3988 corrupted=0 encoding_errors=1
-[VALIDATION] cc100-ko-only | lines=4990 corrupted=0 encoding_errors=1
-Normalizing cc100-ko-only:   0%|          | 5128/390127564 [00:06<100:15:26, 1080.89it/s][VALIDATION] cc100-ko-only | lines=5991 corrupted=0 encoding_errors=1
-[VALIDATION] cc100-ko-only | lines=6997 corrupted=0 encoding_errors=1
-[VALIDATION] cc100-ko-only | lines=7991 corrupted=0 encoding_errors=1
-Normalizing cc100-ko-only:   0%|          | 8191/390127564 [00:06<56:07:51, 1930.61it/s] [VALIDATION] cc100-ko-only | lines=8996 corrupted=0 encoding_errors=1
-[VALIDATION] cc100-ko-only | lines=9984 corrupted=0 encoding_errors=1
-Normalizing cc100-ko-only:   0%|          | 10664/390127564 [00:06<38:19:21, 2827.73it/s][VALIDATION] cc100-ko-only | lines=10997 corrupted=0 encoding_errors=1
-[VALIDATION] cc100-ko-only | lines=11988 corrupted=0 encoding_errors=1
-Normalizing cc100-ko-only:   0%|          | 13054/390127564 [00:07<27:46:50, 3900.72it/s][VALIDATION] cc100-ko-only | lines=12994 corrupted=0 encoding_errors=1
-[VALIDATION] cc100-ko-only | lines=13989 corrupted=0 encoding_errors=1
-Normalizing cc100-ko-only:   0%|          | 15260/390127564 [00:07<21:34:44, 5021.78it/s][VALIDATION] cc100-ko-only | lines=14986 corrupted=0 encoding_errors=1
-[VALIDATION] cc100-ko-only | lines=15999 corrupted=0 encoding_errors=1
-Normalizing cc100-ko-only:   0%|          | 17238/390127564 [00:07<18:00:40, 6016.49it/s][VALIDATION] cc100-ko-only | lines=16987 corrupted=0 encoding_errors=1
-[VALIDATION] cc100-ko-only | lines=17988 corrupted=0 encoding_errors=1
-Normalizing cc100-ko-only:   0%|          | 18977/390127564 [00:07<16:10:01, 6702.73it/s][VALIDATION] cc100-ko-only | lines=18988 corrupted=0 encoding_errors=1
-Normalizing cc100-ko-only:   0%|          | 20500/390127564 [00:07<13:57:25, 7763.96it/s][VALIDATION] cc100-ko-only | lines=19996 corrupted=0 encoding_errors=1
-[VALIDATION] cc100-ko-only | lines=20991 corrupted=0 encoding_errors=1
-Normalizing cc100-ko-only:   0%|          | 22009/390127564 [00:07<14:01:49, 7723.39it/s][VALIDATION] cc100-ko-only | lines=21997 corrupted=0 encoding_errors=1
-Normalizing cc100-ko-only:   0%|          | 23287/390127564 [00:07<12:54:16, 8397.23it/s][VALIDATION] cc100-ko-only | lines=22998 corrupted=0 encoding_errors=1
-Normalizing cc100-ko-only:   0%|          | 24532/390127564 [00:08<12:11:55, 8883.13it/s][VALIDATION] cc100-ko-only | lines=23993 corrupted=0 encoding_errors=1
-Normalizing cc100-ko-only:   0%|          | 25726/390127564 [00:08<11:54:14, 9102.91it/s][VALIDATION] cc100-ko-only | lines=24999 corrupted=0 encoding_errors=1
-Normalizing cc100-ko-only:   0%|          | 26856/390127564 [00:08<11:54:08, 9104.11it/s][VALIDATION] cc100-ko-only | lines=25998 corrupted=0 encoding_errors=1
-[VALIDATION] cc100-ko-only | lines=26987 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 27920/390127564 [00:08<15:27:20, 7011.09it/s][VALIDATION] cc100-ko-only | lines=27990 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 29012/390127564 [00:08<14:51:35, 7292.20it/s][VALIDATION] cc100-ko-only | lines=28986 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 30063/390127564 [00:08<14:42:21, 7368.46it/s][VALIDATION] cc100-ko-only | lines=29996 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 31081/390127564 [00:09<14:51:48, 7290.36it/s][VALIDATION] cc100-ko-only | lines=30986 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 32121/390127564 [00:09<15:02:52, 7200.98it/s][VALIDATION] cc100-ko-only | lines=31998 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 33155/390127564 [00:09<15:19:16, 7072.49it/s][VALIDATION] cc100-ko-only | lines=32995 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 34183/390127564 [00:09<15:41:29, 6905.61it/s][VALIDATION] cc100-ko-only | lines=33993 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 35198/390127564 [00:09<16:14:18, 6672.99it/s][VALIDATION] cc100-ko-only | lines=34989 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 36256/390127564 [00:09<16:30:00, 6567.18it/s][VALIDATION] cc100-ko-only | lines=35996 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 37326/390127564 [00:09<16:51:24, 6428.12it/s][VALIDATION] cc100-ko-only | lines=36998 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 38329/390127564 [00:10<17:38:30, 6142.10it/s][VALIDATION] cc100-ko-only | lines=37988 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 39353/390127564 [00:10<18:12:28, 5951.17it/s][VALIDATION] cc100-ko-only | lines=38989 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 40426/390127564 [00:10<18:22:05, 5899.20it/s][VALIDATION] cc100-ko-only | lines=39993 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 41457/390127564 [00:10<18:51:00, 5748.38it/s][VALIDATION] cc100-ko-only | lines=40994 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 42490/390127564 [00:10<19:21:07, 5599.25it/s][VALIDATION] cc100-ko-only | lines=41992 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 43515/390127564 [00:11<19:50:59, 5458.78it/s][VALIDATION] cc100-ko-only | lines=42998 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 44543/390127564 [00:11<20:23:19, 5314.53it/s][VALIDATION] cc100-ko-only | lines=43998 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 45583/390127564 [00:11<20:44:23, 5224.53it/s][VALIDATION] cc100-ko-only | lines=44996 corrupted=0 encoding_errors=6
-Normalizing cc100-ko-only:   0%|          | 46619/390127564 [00:11<21:10:08, 5118.63it/s][VALIDATION] cc100-ko-only | lines=45989 corrupted=0 encoding_errors=7
-Normalizing cc100-ko-only:   0%|          | 47665/390127564 [00:11<21:32:11, 5031.22it/s][VALIDATION] cc100-ko-only | lines=46982 corrupted=0 encoding_errors=7
-Normalizing cc100-ko-only:   0%|          | 48744/390127564 [00:12<21:43:09, 4988.88it/s][VALIDATION] cc100-ko-only | lines=47988 corrupted=0 encoding_errors=7
-Normalizing cc100-ko-only:   0%|          | 49909/390127564 [00:12<21:38:22, 5007.23it/s][VALIDATION] cc100-ko-only | lines=48998 corrupted=0 encoding_errors=7
-Normalizing cc100-ko-only:   0%|          | 50951/390127564 [00:12<22:27:56, 4823.12it/s][VALIDATION] cc100-ko-only | lines=49983 corrupted=0 encoding_errors=7
-[STOP] cc100-ko-only chunk limit
-[VALIDATION] cc100-ko-only | lines=49983 corrupted=0 encoding_errors=7
-[DONE] cc100-ko-only → 50000 docs
-[STATS] {'total_seen': 51987, 'written': 50000, 'no_text': 1, 'empty_text': 1986, 'error': 0}
-[INFO] counting total samples: arxiv-tex-corpus-full
-Normalizing cc100-ko-only:   0%|          | 51987/390127564 [00:26<22:27:56, 4823.12it/s][START] arxiv-tex-corpus-full
-
-Normalizing arxiv-tex-corpus-full:   0%|          | 0/1089469 [00:00<?, ?it/s][ANormalizing cc100-ko-only:   0%|          | 51987/390127564 [00:48<101:23:29, 1068.67it/s]
-
-Normalizing arxiv-tex-corpus-full:   0%|          | 149/1089469 [00:00<12:16, 1479.22it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 316/1089469 [00:00<11:25, 1588.71it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 484/1089469 [00:00<11:10, 1623.47it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 647/1089469 [00:00<11:52, 1528.12it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 818/1089469 [00:00<11:24, 1590.22it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 978/1089469 [00:00<11:35, 1565.99it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=1000 corrupted=0 encoding_errors=134
-
-Normalizing arxiv-tex-corpus-full:   0%|          | 1136/1089469 [00:00<18:21, 987.86it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 1286/1089469 [00:01<16:28, 1101.02it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 1440/1089469 [00:01<15:04, 1203.25it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 1601/1089469 [00:01<13:52, 1306.59it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 1755/1089469 [00:01<13:18, 1362.27it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 1908/1089469 [00:01<12:55, 1402.71it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=2000 corrupted=0 encoding_errors=261
-
-Normalizing arxiv-tex-corpus-full:   0%|          | 2057/1089469 [00:01<25:37, 707.11it/s] [A
-Normalizing arxiv-tex-corpus-full:   0%|          | 2205/1089469 [00:01<21:43, 834.32it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 2369/1089469 [00:02<18:20, 987.98it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 2506/1089469 [00:02<16:56, 1069.46it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 2664/1089469 [00:02<15:15, 1187.62it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 2807/1089469 [00:02<14:32, 1245.84it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 2985/1089469 [00:02<13:03, 1386.43it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=3000 corrupted=0 encoding_errors=368
-
-Normalizing arxiv-tex-corpus-full:   0%|          | 3138/1089469 [00:03<32:26, 558.18it/s] [A
-Normalizing arxiv-tex-corpus-full:   0%|          | 3308/1089469 [00:03<25:31, 709.34it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 3482/1089469 [00:03<20:43, 873.01it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 3626/1089469 [00:03<18:31, 976.74it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 3786/1089469 [00:03<16:25, 1101.55it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 3963/1089469 [00:03<14:25, 1253.78it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=4000 corrupted=0 encoding_errors=492
-
-Normalizing arxiv-tex-corpus-full:   0%|          | 4119/1089469 [00:04<38:52, 465.35it/s] [A
-Normalizing arxiv-tex-corpus-full:   0%|          | 4265/1089469 [00:04<31:30, 573.94it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 4422/1089469 [00:04<25:31, 708.48it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 4586/1089469 [00:04<21:03, 858.84it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 4745/1089469 [00:04<18:10, 994.73it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 4901/1089469 [00:05<16:14, 1112.58it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=5000 corrupted=0 encoding_errors=598
-
-Normalizing arxiv-tex-corpus-full:   0%|          | 5051/1089469 [00:06<47:40, 379.13it/s] [A
-Normalizing arxiv-tex-corpus-full:   0%|          | 5197/1089469 [00:06<37:33, 481.22it/s][A
-Normalizing arxiv-tex-corpus-full:   0%|          | 5365/1089469 [00:06<28:58, 623.55it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 5528/1089469 [00:06<23:29, 768.91it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 5671/1089469 [00:06<21:43, 831.72it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 5803/1089469 [00:06<20:06, 898.02it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 5975/1089469 [00:06<16:55, 1067.21it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=6000 corrupted=0 encoding_errors=706
-
-Normalizing arxiv-tex-corpus-full:   1%|          | 6115/1089469 [00:07<56:37, 318.87it/s] [A
-Normalizing arxiv-tex-corpus-full:   1%|          | 6256/1089469 [00:08<44:04, 409.67it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 6401/1089469 [00:08<34:42, 520.10it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 6564/1089469 [00:08<27:08, 664.79it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 6698/1089469 [00:08<23:24, 770.78it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 6852/1089469 [00:08<19:49, 910.32it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=7000 corrupted=0 encoding_errors=806
-
-Normalizing arxiv-tex-corpus-full:   1%|          | 7001/1089469 [00:09<1:05:55, 273.65it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 7146/1089469 [00:09<50:10, 359.56it/s]  [A
-Normalizing arxiv-tex-corpus-full:   1%|          | 7291/1089469 [00:10<38:59, 462.51it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 7450/1089469 [00:10<30:13, 596.55it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 7618/1089469 [00:10<23:55, 753.83it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 7770/1089469 [00:10<20:21, 885.32it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 7929/1089469 [00:10<17:37, 1022.73it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=8000 corrupted=0 encoding_errors=917
-
-Normalizing arxiv-tex-corpus-full:   1%|          | 8079/1089469 [00:12<1:08:50, 261.79it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 8238/1089469 [00:12<51:14, 351.73it/s]  [A
-Normalizing arxiv-tex-corpus-full:   1%|          | 8393/1089469 [00:12<39:22, 457.54it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 8538/1089469 [00:12<31:44, 567.58it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 8690/1089469 [00:12<25:46, 698.69it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 8900/1089469 [00:12<19:24, 927.89it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=9000 corrupted=0 encoding_errors=1026
-
-Normalizing arxiv-tex-corpus-full:   1%|          | 9061/1089469 [00:14<1:11:48, 250.75it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 9235/1089469 [00:14<52:50, 340.73it/s]  [A
-Normalizing arxiv-tex-corpus-full:   1%|          | 9386/1089469 [00:14<41:32, 433.34it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 9538/1089469 [00:14<33:06, 543.58it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 9695/1089469 [00:14<26:44, 673.03it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 9855/1089469 [00:14<22:05, 814.31it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=10000 corrupted=0 encoding_errors=1179
-
-Normalizing arxiv-tex-corpus-full:   1%|          | 10005/1089469 [00:16<1:24:10, 213.73it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 10163/1089469 [00:16<1:02:13, 289.08it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 10294/1089469 [00:17<49:31, 363.21it/s]  [A
-Normalizing arxiv-tex-corpus-full:   1%|          | 10463/1089469 [00:17<36:48, 488.48it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 10635/1089469 [00:17<28:19, 634.74it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|          | 10807/1089469 [00:17<22:44, 790.79it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 10977/1089469 [00:17<19:00, 945.39it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=11000 corrupted=0 encoding_errors=1279
-
-Normalizing arxiv-tex-corpus-full:   1%|1         | 11136/1089469 [00:19<1:25:20, 210.60it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 11269/1089469 [00:19<1:06:46, 269.11it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 11420/1089469 [00:19<50:34, 355.32it/s]  [A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 11583/1089469 [00:19<38:13, 469.92it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 11735/1089469 [00:20<30:28, 589.55it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 11882/1089469 [00:20<25:12, 712.33it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=12000 corrupted=0 encoding_errors=1430
-
-Normalizing arxiv-tex-corpus-full:   1%|1         | 12026/1089469 [00:22<1:42:40, 174.90it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 12174/1089469 [00:22<1:15:47, 236.87it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 12326/1089469 [00:22<56:23, 318.35it/s]  [A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 12478/1089469 [00:22<42:55, 418.22it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 12631/1089469 [00:22<33:32, 534.94it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 12799/1089469 [00:23<26:11, 684.91it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 12947/1089469 [00:23<22:10, 809.11it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=13000 corrupted=0 encoding_errors=1598
-
-Normalizing arxiv-tex-corpus-full:   1%|1         | 13094/1089469 [00:25<1:47:05, 167.52it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 13232/1089469 [00:25<1:20:44, 222.17it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 13367/1089469 [00:25<1:01:44, 290.49it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 13526/1089469 [00:25<45:31, 393.84it/s]  [A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 13686/1089469 [00:26<34:41, 516.75it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 13836/1089469 [00:26<27:58, 640.72it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 13979/1089469 [00:26<23:45, 754.50it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=14000 corrupted=0 encoding_errors=1730
-
-Normalizing arxiv-tex-corpus-full:   1%|1         | 14119/1089469 [00:29<1:59:09, 150.41it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 14276/1089469 [00:29<1:25:12, 210.31it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 14443/1089469 [00:29<1:01:06, 293.22it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 14586/1089469 [00:29<47:19, 378.59it/s]  [A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 14746/1089469 [00:29<36:03, 496.84it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 14910/1089469 [00:29<28:11, 635.44it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=15000 corrupted=0 encoding_errors=1864
-
-Normalizing arxiv-tex-corpus-full:   1%|1         | 15059/1089469 [00:32<2:05:41, 142.46it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 15202/1089469 [00:32<1:33:32, 191.39it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 15341/1089469 [00:32<1:10:44, 253.08it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 15494/1089469 [00:32<52:34, 340.50it/s]  [A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 15635/1089469 [00:33<41:04, 435.66it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 15777/1089469 [00:33<32:44, 546.47it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 15953/1089469 [00:33<25:08, 711.57it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=16000 corrupted=0 encoding_errors=1985
-
-Normalizing arxiv-tex-corpus-full:   1%|1         | 16100/1089469 [00:36<2:10:27, 137.13it/s][A
-Normalizing arxiv-tex-corpus-full:   1%|1         | 16241/1089469 [00:36<1:36:59, 184.41it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 16356/1089469 [00:36<1:18:08, 228.87it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 16498/1089469 [00:36<58:09, 307.49it/s]  [A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 16647/1089469 [00:36<43:41, 409.26it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 16793/1089469 [00:36<34:05, 524.28it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 16925/1089469 [00:37<28:21, 630.37it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=17000 corrupted=0 encoding_errors=2117
-
-Normalizing arxiv-tex-corpus-full:   2%|1         | 17057/1089469 [00:40<2:32:22, 117.30it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 17212/1089469 [00:40<1:46:31, 167.75it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 17369/1089469 [00:40<1:16:03, 234.93it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 17495/1089469 [00:40<59:37, 299.65it/s]  [A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 17649/1089469 [00:40<44:17, 403.26it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 17784/1089469 [00:40<35:26, 504.02it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 17923/1089469 [00:41<28:46, 620.69it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=18000 corrupted=0 encoding_errors=2247
-
-Normalizing arxiv-tex-corpus-full:   2%|1         | 18058/1089469 [00:44<2:38:54, 112.38it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 18203/1089469 [00:44<1:53:38, 157.10it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 18320/1089469 [00:44<1:27:49, 203.28it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 18439/1089469 [00:44<1:07:44, 263.51it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 18600/1089469 [00:45<48:01, 371.60it/s]  [A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 18739/1089469 [00:45<37:28, 476.27it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 18883/1089469 [00:45<29:48, 598.66it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=19000 corrupted=0 encoding_errors=2373
-
-Normalizing arxiv-tex-corpus-full:   2%|1         | 19018/1089469 [00:49<2:48:43, 105.74it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 19158/1089469 [00:49<2:01:38, 146.65it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 19302/1089469 [00:49<1:28:04, 202.51it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 19429/1089469 [00:49<1:07:24, 264.54it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 19582/1089469 [00:49<49:19, 361.45it/s]  [A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 19740/1089469 [00:49<37:01, 481.53it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 19879/1089469 [00:49<30:01, 593.67it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=20000 corrupted=0 encoding_errors=2502
-
-Normalizing arxiv-tex-corpus-full:   2%|1         | 20018/1089469 [00:53<2:51:32, 103.91it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 20133/1089469 [00:53<2:11:28, 135.55it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 20301/1089469 [00:53<1:29:19, 199.50it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 20425/1089469 [00:54<1:09:09, 257.63it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 20583/1089469 [00:54<50:08, 355.27it/s]  [A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 20717/1089469 [00:54<40:15, 442.39it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 20852/1089469 [00:54<32:23, 549.86it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=21000 corrupted=0 encoding_errors=2629
-
-Normalizing arxiv-tex-corpus-full:   2%|1         | 21001/1089469 [00:58<3:01:44, 97.98it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 21093/1089469 [00:58<2:29:46, 118.89it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 21278/1089469 [00:58<1:35:56, 185.56it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 21435/1089469 [00:58<1:09:03, 257.73it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 21584/1089469 [00:59<51:57, 342.56it/s]  [A
-Normalizing arxiv-tex-corpus-full:   2%|1         | 21725/1089469 [00:59<40:34, 438.54it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 21872/1089469 [00:59<32:00, 555.84it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=22000 corrupted=0 encoding_errors=2772
-
-Normalizing arxiv-tex-corpus-full:   2%|2         | 22010/1089469 [01:03<3:08:50, 94.21it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 22146/1089469 [01:03<2:18:09, 128.75it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 22292/1089469 [01:03<1:39:34, 178.61it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 22449/1089469 [01:04<1:11:19, 249.34it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 22580/1089469 [01:04<56:04, 317.09it/s]  [A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 22725/1089469 [01:04<42:45, 415.77it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 22856/1089469 [01:04<34:44, 511.66it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 22985/1089469 [01:04<29:29, 602.75it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=23000 corrupted=0 encoding_errors=2918
-
-Normalizing arxiv-tex-corpus-full:   2%|2         | 23108/1089469 [01:09<3:31:29, 84.03it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 23239/1089469 [01:09<2:32:31, 116.51it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 23386/1089469 [01:09<1:47:07, 165.86it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 23524/1089469 [01:09<1:18:38, 225.92it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 23654/1089469 [01:09<59:50, 296.80it/s]  [A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 23815/1089469 [01:09<43:19, 409.94it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 23961/1089469 [01:09<33:49, 524.93it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=24000 corrupted=0 encoding_errors=3061
-
-Normalizing arxiv-tex-corpus-full:   2%|2         | 24100/1089469 [01:14<3:29:15, 84.86it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 24270/1089469 [01:14<2:21:54, 125.10it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 24434/1089469 [01:14<1:40:12, 177.15it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 24580/1089469 [01:15<1:14:50, 237.15it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 24735/1089469 [01:15<55:34, 319.34it/s]  [A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 24877/1089469 [01:15<43:37, 406.69it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=25000 corrupted=0 encoding_errors=3194
-
-Normalizing arxiv-tex-corpus-full:   2%|2         | 25016/1089469 [01:20<3:37:00, 81.75it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 25152/1089469 [01:20<2:38:56, 111.60it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 25300/1089469 [01:20<1:53:51, 155.78it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 25472/1089469 [01:20<1:18:54, 224.73it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 25645/1089469 [01:20<56:29, 313.86it/s]  [A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 25822/1089469 [01:20<41:29, 427.30it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 25982/1089469 [01:20<32:32, 544.69it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=26000 corrupted=0 encoding_errors=3331
-
-Normalizing arxiv-tex-corpus-full:   2%|2         | 26139/1089469 [01:26<3:17:42, 89.64it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 26290/1089469 [01:26<2:24:25, 122.69it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 26438/1089469 [01:26<1:46:30, 166.35it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 26578/1089469 [01:26<1:20:23, 220.35it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 26711/1089469 [01:26<1:02:06, 285.18it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 26843/1089469 [01:26<48:28, 365.31it/s]  [A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 26975/1089469 [01:26<38:42, 457.40it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=27000 corrupted=0 encoding_errors=3450
-
-Normalizing arxiv-tex-corpus-full:   2%|2         | 27104/1089469 [01:32<4:04:01, 72.56it/s][A
-Normalizing arxiv-tex-corpus-full:   2%|2         | 27232/1089469 [01:32<2:57:44, 99.61it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 27363/1089469 [01:32<2:09:04, 137.14it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 27517/1089469 [01:32<1:30:00, 196.65it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 27641/1089469 [01:32<1:09:14, 255.56it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 27765/1089469 [01:32<53:41, 329.60it/s]  [A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 27889/1089469 [01:33<42:26, 416.81it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=28000 corrupted=0 encoding_errors=3620
-
-Normalizing arxiv-tex-corpus-full:   3%|2         | 28011/1089469 [01:38<4:32:40, 64.88it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 28148/1089469 [01:38<3:10:33, 92.83it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 28298/1089469 [01:39<2:11:23, 134.60it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 28442/1089469 [01:39<1:34:12, 187.71it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 28586/1089469 [01:39<1:08:57, 256.42it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 28725/1089469 [01:39<52:10, 338.82it/s]  [A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 28891/1089469 [01:39<38:19, 461.19it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=29000 corrupted=0 encoding_errors=3766
-
-Normalizing arxiv-tex-corpus-full:   3%|2         | 29032/1089469 [01:45<4:03:44, 72.51it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 29189/1089469 [01:45<2:50:15, 103.79it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 29343/1089469 [01:45<2:01:30, 145.40it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 29475/1089469 [01:45<1:31:59, 192.05it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 29636/1089469 [01:45<1:05:52, 268.11it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 29774/1089469 [01:45<51:00, 346.23it/s]  [A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 29933/1089469 [01:45<38:19, 460.72it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=30000 corrupted=0 encoding_errors=3901
-
-Normalizing arxiv-tex-corpus-full:   3%|2         | 30076/1089469 [01:52<4:08:14, 71.13it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 30212/1089469 [01:52<3:01:45, 97.13it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 30363/1089469 [01:52<2:09:06, 136.71it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 30492/1089469 [01:52<1:37:29, 181.04it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 30628/1089469 [01:52<1:12:47, 242.45it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 30777/1089469 [01:52<53:40, 328.76it/s]  [A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 30929/1089469 [01:52<40:28, 435.85it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=31000 corrupted=0 encoding_errors=4022
-
-Normalizing arxiv-tex-corpus-full:   3%|2         | 31069/1089469 [01:59<4:23:42, 66.89it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 31219/1089469 [01:59<3:05:51, 94.90it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 31365/1089469 [01:59<2:13:36, 131.99it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 31523/1089469 [01:59<1:34:45, 186.09it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 31657/1089469 [01:59<1:12:07, 244.45it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 31807/1089469 [01:59<53:34, 329.02it/s]  [A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 31948/1089469 [01:59<41:36, 423.64it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=32000 corrupted=0 encoding_errors=4156
-
-Normalizing arxiv-tex-corpus-full:   3%|2         | 32087/1089469 [02:06<4:32:32, 64.66it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 32227/1089469 [02:06<3:15:44, 90.02it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 32360/1089469 [02:06<2:23:38, 122.66it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 32517/1089469 [02:06<1:40:30, 175.26it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|2         | 32647/1089469 [02:06<1:16:20, 230.71it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 32778/1089469 [02:06<58:21, 301.78it/s]  [A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 32907/1089469 [02:06<45:42, 385.29it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=33000 corrupted=0 encoding_errors=4301
-
-Normalizing arxiv-tex-corpus-full:   3%|3         | 33035/1089469 [02:13<5:01:30, 58.40it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 33171/1089469 [02:13<3:33:29, 82.46it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 33323/1089469 [02:13<2:27:23, 119.43it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 33481/1089469 [02:13<1:42:48, 171.19it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 33625/1089469 [02:14<1:15:44, 232.31it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 33759/1089469 [02:14<57:57, 303.61it/s]  [A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 33893/1089469 [02:14<46:23, 379.27it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=34000 corrupted=0 encoding_errors=4429
-
-Normalizing arxiv-tex-corpus-full:   3%|3         | 34017/1089469 [02:21<5:07:50, 57.14it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 34156/1089469 [02:21<3:37:16, 80.95it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 34295/1089469 [02:21<2:34:55, 113.52it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 34437/1089469 [02:21<1:51:02, 158.36it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 34577/1089469 [02:21<1:21:15, 216.36it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 34718/1089469 [02:21<1:00:26, 290.85it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 34849/1089469 [02:21<47:43, 368.34it/s]  [A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 34988/1089469 [02:22<37:05, 473.87it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=35000 corrupted=0 encoding_errors=4601
-
-Normalizing arxiv-tex-corpus-full:   3%|3         | 35117/1089469 [02:29<5:09:46, 56.73it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 35259/1089469 [02:29<3:37:20, 80.84it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 35397/1089469 [02:29<2:35:39, 112.86it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 35542/1089469 [02:29<1:50:56, 158.34it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 35667/1089469 [02:29<1:24:16, 208.42it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 35801/1089469 [02:29<1:03:04, 278.39it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 35927/1089469 [02:29<49:23, 355.51it/s]  [A[VALIDATION] arxiv-tex-corpus-full | lines=36000 corrupted=0 encoding_errors=4739
-
-Normalizing arxiv-tex-corpus-full:   3%|3         | 36050/1089469 [02:37<5:39:19, 51.74it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 36208/1089469 [02:37<3:46:34, 77.48it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 36336/1089469 [02:37<2:46:01, 105.73it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 36470/1089469 [02:37<2:00:24, 145.75it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 36599/1089469 [02:37<1:29:20, 196.42it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 36737/1089469 [02:37<1:05:45, 266.82it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 36900/1089469 [02:38<46:57, 373.57it/s]  [A[VALIDATION] arxiv-tex-corpus-full | lines=37000 corrupted=0 encoding_errors=4855
-
-Normalizing arxiv-tex-corpus-full:   3%|3         | 37038/1089469 [02:45<5:19:54, 54.83it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 37192/1089469 [02:45<3:41:46, 79.08it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 37317/1089469 [02:45<2:45:48, 105.76it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 37474/1089469 [02:46<1:55:24, 151.92it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 37625/1089469 [02:46<1:23:18, 210.42it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 37762/1089469 [02:46<1:03:09, 277.54it/s][A
-Normalizing arxiv-tex-corpus-full:   3%|3         | 37915/1089469 [02:46<46:57, 373.22it/s]  [A[VALIDATION] arxiv-tex-corpus-full | lines=38000 corrupted=0 encoding_errors=4986
-
-Normalizing arxiv-tex-corpus-full:   3%|3         | 38056/1089469 [02:54<5:20:26, 54.69it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 38188/1089469 [02:54<3:54:07, 74.84it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 38334/1089469 [02:54<2:45:50, 105.64it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 38465/1089469 [02:54<2:02:44, 142.71it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 38621/1089469 [02:54<1:26:32, 202.39it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 38759/1089469 [02:54<1:05:03, 269.14it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 38894/1089469 [02:54<50:00, 350.09it/s]  [A[VALIDATION] arxiv-tex-corpus-full | lines=39000 corrupted=0 encoding_errors=5148
-
-Normalizing arxiv-tex-corpus-full:   4%|3         | 39029/1089469 [03:02<5:43:27, 50.97it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 39169/1089469 [03:03<4:03:26, 71.91it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 39300/1089469 [03:03<2:57:14, 98.75it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 39437/1089469 [03:03<2:07:47, 136.94it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 39568/1089469 [03:03<1:34:29, 185.19it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 39724/1089469 [03:03<1:06:55, 261.45it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 39858/1089469 [03:03<52:11, 335.15it/s]  [A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 39998/1089469 [03:03<40:14, 434.57it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=40000 corrupted=0 encoding_errors=5279
-
-Normalizing arxiv-tex-corpus-full:   4%|3         | 40129/1089469 [03:12<5:48:14, 50.22it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 40262/1089469 [03:12<4:09:42, 70.03it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 40410/1089469 [03:12<2:53:57, 100.51it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 40550/1089469 [03:12<2:05:22, 139.44it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 40703/1089469 [03:12<1:28:56, 196.53it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 40836/1089469 [03:12<1:07:43, 258.04it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 40976/1089469 [03:12<51:12, 341.27it/s]  [A[VALIDATION] arxiv-tex-corpus-full | lines=41000 corrupted=0 encoding_errors=5410
-
-Normalizing arxiv-tex-corpus-full:   4%|3         | 41109/1089469 [03:21<6:01:34, 48.32it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 41234/1089469 [03:21<4:24:24, 66.08it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 41376/1089469 [03:21<3:05:43, 94.05it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 41505/1089469 [03:21<2:16:28, 127.98it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 41621/1089469 [03:21<1:44:38, 166.89it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 41755/1089469 [03:21<1:16:23, 228.56it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 41907/1089469 [03:21<54:46, 318.79it/s]  [A[VALIDATION] arxiv-tex-corpus-full | lines=42000 corrupted=0 encoding_errors=5541
-
-Normalizing arxiv-tex-corpus-full:   4%|3         | 42034/1089469 [03:30<6:21:53, 45.71it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 42157/1089469 [03:30<4:37:59, 62.79it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 42296/1089469 [03:30<3:14:51, 89.57it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 42444/1089469 [03:30<2:15:46, 128.53it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 42586/1089469 [03:30<1:38:01, 178.00it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 42713/1089469 [03:31<1:14:31, 234.08it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 42864/1089469 [03:31<54:09, 322.08it/s]  [A[VALIDATION] arxiv-tex-corpus-full | lines=43000 corrupted=0 encoding_errors=5682
-
-Normalizing arxiv-tex-corpus-full:   4%|3         | 43001/1089469 [03:40<6:16:26, 46.33it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 43148/1089469 [03:40<4:22:47, 66.36it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 43295/1089469 [03:40<3:05:27, 94.01it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|3         | 43448/1089469 [03:40<2:10:45, 133.32it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 43589/1089469 [03:40<1:36:06, 181.37it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 43729/1089469 [03:40<1:11:38, 243.28it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 43867/1089469 [03:40<54:24, 320.25it/s]  [A[VALIDATION] arxiv-tex-corpus-full | lines=44000 corrupted=0 encoding_errors=5814
-
-Normalizing arxiv-tex-corpus-full:   4%|4         | 44003/1089469 [03:50<6:22:15, 45.58it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 44133/1089469 [03:50<4:37:12, 62.85it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 44270/1089469 [03:50<3:17:49, 88.06it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 44410/1089469 [03:50<2:21:21, 123.21it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 44533/1089469 [03:50<1:46:37, 163.34it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 44669/1089469 [03:50<1:18:06, 222.93it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 44815/1089469 [03:50<57:04, 305.05it/s]  [A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 44971/1089469 [03:50<42:25, 410.37it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=45000 corrupted=0 encoding_errors=5941
-
-Normalizing arxiv-tex-corpus-full:   4%|4         | 45105/1089469 [04:00<6:20:56, 45.69it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 45258/1089469 [04:00<4:23:16, 66.10it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 45415/1089469 [04:00<3:03:01, 95.07it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 45558/1089469 [04:00<2:12:59, 130.82it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 45705/1089469 [04:00<1:36:33, 180.16it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 45871/1089469 [04:00<1:08:26, 254.11it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=46000 corrupted=0 encoding_errors=6073
-
-Normalizing arxiv-tex-corpus-full:   4%|4         | 46016/1089469 [04:10<6:22:39, 45.45it/s] [A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 46144/1089469 [04:10<4:43:55, 61.25it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 46295/1089469 [04:10<3:19:15, 87.26it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 46432/1089469 [04:10<2:25:40, 119.33it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 46573/1089469 [04:10<1:46:06, 163.81it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 46706/1089469 [04:10<1:19:33, 218.47it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 46837/1089469 [04:10<1:00:34, 286.85it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 46995/1089469 [04:10<44:12, 393.09it/s]  [A[VALIDATION] arxiv-tex-corpus-full | lines=47000 corrupted=0 encoding_errors=6222
-
-Normalizing arxiv-tex-corpus-full:   4%|4         | 47134/1089469 [04:20<6:31:54, 44.33it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 47284/1089469 [04:20<4:33:29, 63.51it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 47426/1089469 [04:21<3:16:00, 88.60it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 47574/1089469 [04:21<2:19:34, 124.42it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 47715/1089469 [04:21<1:42:07, 170.01it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 47874/1089469 [04:21<1:12:48, 238.45it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=48000 corrupted=0 encoding_errors=6353
-
-Normalizing arxiv-tex-corpus-full:   4%|4         | 48015/1089469 [04:31<6:50:00, 42.33it/s] [A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 48148/1089469 [04:31<4:58:36, 58.12it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 48292/1089469 [04:31<3:31:51, 81.91it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 48435/1089469 [04:31<2:31:52, 114.25it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 48576/1089469 [04:31<1:50:35, 156.86it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 48717/1089469 [04:31<1:21:17, 213.37it/s][A
-Normalizing arxiv-tex-corpus-full:   4%|4         | 48870/1089469 [04:31<59:10, 293.05it/s]  [A[VALIDATION] arxiv-tex-corpus-full | lines=49000 corrupted=0 encoding_errors=6490
-
-Normalizing arxiv-tex-corpus-full:   4%|4         | 49013/1089469 [04:42<6:50:59, 42.19it/s][A
-Normalizing arxiv-tex-corpus-full:   5%|4         | 49151/1089469 [04:42<4:55:26, 58.69it/s][A
-Normalizing arxiv-tex-corpus-full:   5%|4         | 49291/1089469 [04:42<3:31:59, 81.78it/s][A
-Normalizing arxiv-tex-corpus-full:   5%|4         | 49444/1089469 [04:42<2:28:31, 116.70it/s][A
-Normalizing arxiv-tex-corpus-full:   5%|4         | 49592/1089469 [04:42<1:46:55, 162.08it/s][A
-Normalizing arxiv-tex-corpus-full:   5%|4         | 49739/1089469 [04:42<1:18:15, 221.41it/s][A
-Normalizing arxiv-tex-corpus-full:   5%|4         | 49883/1089469 [04:42<58:45, 294.88it/s]  [A[VALIDATION] arxiv-tex-corpus-full | lines=50000 corrupted=0 encoding_errors=6620
-[STOP] arxiv-tex-corpus-full chunk limit
-
-Normalizing arxiv-tex-corpus-full:   5%|4         | 50000/1089469 [04:57<58:45, 294.88it/s][A[VALIDATION] arxiv-tex-corpus-full | lines=50000 corrupted=0 encoding_errors=6620
-[DONE] arxiv-tex-corpus-full → 50000 docs
-[STATS] {'total_seen': 50000, 'written': 50000, 'no_text': 0, 'empty_text': 0, 'error': 0}
-[INFO] counting total samples: github-top-code
-[START] github-top-code
-Normalizing github-top-code:   0%|          | 0/1122139 [00:00<?, ?it/s]Normalizing arxiv-tex-corpus-full:   5%|4         | 50000/1089469 [05:03<1:45:14, 164.62it/s]
-Normalizing github-top-code:   0%|          | 1/1122139 [00:01<355:39:20,  1.14s/it][VALIDATION] github-top-code | lines=1000 corrupted=0 encoding_errors=2
-Normalizing github-top-code:   0%|          | 1001/1122139 [00:01<17:03, 1095.25it/s][VALIDATION] github-top-code | lines=1999 corrupted=0 encoding_errors=2
-Normalizing github-top-code:   0%|          | 2001/1122139 [00:01<08:22, 2228.21it/s][VALIDATION] github-top-code | lines=2999 corrupted=0 encoding_errors=2
-Normalizing github-top-code:   0%|          | 3001/1122139 [00:01<05:51, 3183.92it/s][VALIDATION] github-top-code | lines=3991 corrupted=0 encoding_errors=2
-Normalizing github-top-code:   0%|          | 4001/1122139 [00:01<04:20, 4296.98it/s][VALIDATION] github-top-code | lines=4996 corrupted=0 encoding_errors=2
-Normalizing github-top-code:   0%|          | 5001/1122139 [00:01<03:38, 5112.56it/s][VALIDATION] github-top-code | lines=5999 corrupted=0 encoding_errors=2
-Normalizing github-top-code:   1%|          | 6001/1122139 [00:01<03:31, 5269.95it/s][VALIDATION] github-top-code | lines=7000 corrupted=0 encoding_errors=3
-Normalizing github-top-code:   1%|          | 7001/1122139 [00:02<03:49, 4868.92it/s][VALIDATION] github-top-code | lines=7998 corrupted=0 encoding_errors=3
-Normalizing github-top-code:   1%|          | 8001/1122139 [00:02<04:22, 4237.30it/s][VALIDATION] github-top-code | lines=8999 corrupted=0 encoding_errors=3
-Normalizing github-top-code:   1%|          | 9001/1122139 [00:02<04:49, 3849.97it/s][VALIDATION] github-top-code | lines=9997 corrupted=0 encoding_errors=3
-Normalizing github-top-code:   1%|          | 10001/1122139 [00:03<05:15, 3527.25it/s][VALIDATION] github-top-code | lines=10999 corrupted=0 encoding_errors=3
-Normalizing github-top-code:   1%|          | 11001/1122139 [00:03<05:33, 3331.45it/s][VALIDATION] github-top-code | lines=12000 corrupted=0 encoding_errors=3
-Normalizing github-top-code:   1%|1         | 12001/1122139 [00:03<05:53, 3143.95it/s][VALIDATION] github-top-code | lines=12999 corrupted=0 encoding_errors=3
-Normalizing github-top-code:   1%|1         | 13001/1122139 [00:04<06:10, 2992.50it/s][VALIDATION] github-top-code | lines=13999 corrupted=0 encoding_errors=3
-Normalizing github-top-code:   1%|1         | 14001/1122139 [00:04<06:36, 2793.61it/s][VALIDATION] github-top-code | lines=14998 corrupted=0 encoding_errors=3
-Normalizing github-top-code:   1%|1         | 15001/1122139 [00:05<07:00, 2634.44it/s][VALIDATION] github-top-code | lines=15998 corrupted=0 encoding_errors=3
-Normalizing github-top-code:   1%|1         | 16001/1122139 [00:05<07:28, 2468.58it/s][VALIDATION] github-top-code | lines=17000 corrupted=0 encoding_errors=3
-Normalizing github-top-code:   2%|1         | 17001/1122139 [00:06<07:56, 2321.67it/s][VALIDATION] github-top-code | lines=17999 corrupted=0 encoding_errors=3
-Normalizing github-top-code:   2%|1         | 18001/1122139 [00:06<08:28, 2171.40it/s][VALIDATION] github-top-code | lines=19000 corrupted=0 encoding_errors=3
-Normalizing github-top-code:   2%|1         | 19001/1122139 [00:07<09:00, 2041.89it/s][VALIDATION] github-top-code | lines=19999 corrupted=0 encoding_errors=4
-Normalizing github-top-code:   2%|1         | 20001/1122139 [00:07<09:32, 1924.62it/s]Normalizing github-top-code:   2%|1         | 20928/1122139 [00:07<07:23, 2484.71it/s][VALIDATION] github-top-code | lines=20999 corrupted=0 encoding_errors=4
-Normalizing github-top-code:   2%|1         | 21346/1122139 [00:08<10:21, 1770.16it/s][VALIDATION] github-top-code | lines=21998 corrupted=0 encoding_errors=4
-Normalizing github-top-code:   2%|1         | 22001/1122139 [00:09<12:34, 1457.80it/s][VALIDATION] github-top-code | lines=23000 corrupted=0 encoding_errors=4
-Normalizing github-top-code:   2%|2         | 23001/1122139 [00:09<12:47, 1431.79it/s][VALIDATION] github-top-code | lines=24000 corrupted=0 encoding_errors=4
-Normalizing github-top-code:   2%|2         | 24001/1122139 [00:10<13:01, 1404.93it/s][VALIDATION] github-top-code | lines=24996 corrupted=0 encoding_errors=6
-Normalizing github-top-code:   2%|2         | 25001/1122139 [00:11<13:08, 1391.41it/s][VALIDATION] github-top-code | lines=25999 corrupted=0 encoding_errors=7
-Normalizing github-top-code:   2%|2         | 26003/1122139 [00:12<13:25, 1360.43it/s][VALIDATION] github-top-code | lines=26999 corrupted=0 encoding_errors=8
-Normalizing github-top-code:   2%|2         | 27003/1122139 [00:12<13:55, 1310.45it/s][VALIDATION] github-top-code | lines=27999 corrupted=0 encoding_errors=8
-Normalizing github-top-code:   2%|2         | 28003/1122139 [00:13<14:34, 1251.75it/s][VALIDATION] github-top-code | lines=29000 corrupted=0 encoding_errors=8
-Normalizing github-top-code:   3%|2         | 29004/1122139 [00:14<15:01, 1212.12it/s][VALIDATION] github-top-code | lines=30000 corrupted=0 encoding_errors=10
-Normalizing github-top-code:   3%|2         | 30004/1122139 [00:15<15:38, 1164.13it/s][VALIDATION] github-top-code | lines=30997 corrupted=0 encoding_errors=10
-Normalizing github-top-code:   3%|2         | 31004/1122139 [00:16<16:04, 1131.28it/s][VALIDATION] github-top-code | lines=32000 corrupted=0 encoding_errors=10
-Normalizing github-top-code:   3%|2         | 32004/1122139 [00:17<16:18, 1113.92it/s][VALIDATION] github-top-code | lines=32998 corrupted=0 encoding_errors=11
-Normalizing github-top-code:   3%|2         | 33004/1122139 [00:18<16:38, 1091.08it/s]Normalizing github-top-code:   3%|3         | 33953/1122139 [00:18<12:21, 1467.78it/s][VALIDATION] github-top-code | lines=33999 corrupted=0 encoding_errors=11
-Normalizing github-top-code:   3%|3         | 34316/1122139 [00:19<17:21, 1044.21it/s][VALIDATION] github-top-code | lines=34998 corrupted=0 encoding_errors=11
-Normalizing github-top-code:   3%|3         | 35004/1122139 [00:20<20:07, 900.63it/s] [VALIDATION] github-top-code | lines=35999 corrupted=0 encoding_errors=11
-Normalizing github-top-code:   3%|3         | 36004/1122139 [00:21<19:59, 905.37it/s][VALIDATION] github-top-code | lines=36999 corrupted=0 encoding_errors=11
-Normalizing github-top-code:   3%|3         | 37004/1122139 [00:22<19:43, 916.71it/s][VALIDATION] github-top-code | lines=37999 corrupted=0 encoding_errors=11
-Normalizing github-top-code:   3%|3         | 38004/1122139 [00:23<19:45, 914.81it/s][VALIDATION] github-top-code | lines=38995 corrupted=0 encoding_errors=11
-Normalizing github-top-code:   3%|3         | 39006/1122139 [00:24<19:58, 903.43it/s][VALIDATION] github-top-code | lines=39998 corrupted=0 encoding_errors=11
-Normalizing github-top-code:   4%|3         | 40006/1122139 [00:26<19:54, 905.90it/s][VALIDATION] github-top-code | lines=40999 corrupted=0 encoding_errors=11
-Normalizing github-top-code:   4%|3         | 41006/1122139 [00:27<19:52, 906.56it/s][VALIDATION] github-top-code | lines=41998 corrupted=0 encoding_errors=11
-Normalizing github-top-code:   4%|3         | 42006/1122139 [00:28<19:55, 903.66it/s][VALIDATION] github-top-code | lines=42997 corrupted=0 encoding_errors=15
-Normalizing github-top-code:   4%|3         | 43006/1122139 [00:29<19:58, 900.07it/s][VALIDATION] github-top-code | lines=43994 corrupted=0 encoding_errors=20
-Normalizing github-top-code:   4%|3         | 44006/1122139 [00:30<20:01, 896.96it/s][VALIDATION] github-top-code | lines=44997 corrupted=0 encoding_errors=20
-Normalizing github-top-code:   4%|4         | 45006/1122139 [00:31<20:06, 892.91it/s][VALIDATION] github-top-code | lines=45997 corrupted=0 encoding_errors=20
-Normalizing github-top-code:   4%|4         | 46006/1122139 [00:32<20:11, 888.60it/s][VALIDATION] github-top-code | lines=46995 corrupted=0 encoding_errors=20
-Normalizing github-top-code:   4%|4         | 47006/1122139 [00:33<20:15, 884.17it/s][VALIDATION] github-top-code | lines=47996 corrupted=0 encoding_errors=26
-Normalizing github-top-code:   4%|4         | 48006/1122139 [00:35<20:23, 878.13it/s][VALIDATION] github-top-code | lines=48999 corrupted=0 encoding_errors=30
-Normalizing github-top-code:   4%|4         | 49006/1122139 [00:36<20:31, 871.74it/s]Normalizing github-top-code:   4%|4         | 50001/1122139 [00:37<21:15, 840.81it/s][VALIDATION] github-top-code | lines=49999 corrupted=0 encoding_errors=30
-[STOP] github-top-code chunk limit
-[VALIDATION] github-top-code | lines=49999 corrupted=0 encoding_errors=30
-[DONE] github-top-code → 50000 docs
-[STATS] {'total_seen': 50005, 'written': 50000, 'no_text': 0, 'empty_text': 5, 'error': 0}
-
-===== NORMALIZATION COMPLETE =====
-
-Normalizing github-top-code:   4%|4         | 50005/1122139 [00:39<14:13, 1255.57it/s]
-
-[Stage0.5] Normalizer DONE
-

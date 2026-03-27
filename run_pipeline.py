@@ -5,8 +5,8 @@ import sys
 from contextlib import contextmanager
 from datetime import datetime, timezone, timedelta
 
-from main_module.globalcheckpoint import GlobalCheckpoint
-from stage2.quota_controller import QuotaController
+from module.main_module.globalcheckpoint import GlobalCheckpoint
+from module.stage2.quota_controller import QuotaController
 
 @contextmanager
 def stage_logger(stage_name):
@@ -61,11 +61,11 @@ def load_datasets():
 def run_rawdownloader():
     print("\n[Stage0] RAW Downloader START\n")
 
-    from run_rawdownloader import run_raw_downloader as hf_run
+    from main_pipeline.run_rawdownloader import run_raw_downloader as hf_run
     hf_run()
 
     # 🔥 AI HUB 추가
-    from run_rawdownloader_aihub import run_aihub_downloader as aihub_run
+    from main_pipeline.run_rawdownloader_aihub import run_aihub_downloader as aihub_run
     aihub_run()
 
     print("\n[Stage0] RAW Downloader DONE\n")
@@ -77,11 +77,11 @@ def run_rawdownloader():
 def run_normalizer2(quota):
     print("\n[Stage0.5] Normalizer START\n")
 
-    from run_normalizer2 import run_normalizer as hf_run
+    from main_pipeline.run_normalizer2 import run_normalizer as hf_run
     hf_run(quota)
 
     # 🔥 AI HUB 추가
-    from run_normalizer2_aihub import run_normalizer_aihub as aihub_run
+    from main_pipeline.run_normalizer2_aihub import run_normalizer_aihub as aihub_run
     aihub_run(quota)
 
     print("\n[Stage0.5] Normalizer DONE\n")
@@ -92,7 +92,7 @@ def run_normalizer2(quota):
 # =========================
 def run_stage1(quota):
     print("\n[Stage1] Processing START\n")
-    import paralized_pipeline1 as stage1
+    import main_pipeline.paralized_pipeline1 as stage1
     stage1.main(quota)
     print("\n[Stage1] Processing DONE\n")
 
@@ -102,7 +102,7 @@ def run_stage1(quota):
 # =========================
 def run_stage2():
     print("\n[Stage2] Dedup + Shard START\n")
-    import paralized_pipeline2 as stage2
+    import main_pipeline.paralized_pipeline2 as stage2
     quota = stage2.main()
     print("\n[Stage2] Dedup + Shard DONE\n")
     return quota
