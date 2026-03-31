@@ -13,7 +13,7 @@ REPO_ID             = "mkd-chanwoo/keural-normalized"
 SAVEPOINT_PATH      = "checkpoint/savepoint/stage1_savepoint.json"
 NORMALIZED_DIR      = "data/normalized"
 NORMALIZED_META_DIR = "data/normalized_meta"
-SKIP_FILES          = {"codeparrot_clean.jsonl"}
+SKIP_FILES          = set()
 SIZE_LIMIT_BYTES    = 490 * 1024 ** 3  # 490GB
 
 

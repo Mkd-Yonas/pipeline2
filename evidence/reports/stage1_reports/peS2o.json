@@ -1,10 +1,10 @@
 {
   "dataset": "peS2o",
-  "timestamp": "2026-03-31 17:13:11",
-  "processed": 59130238,
+  "timestamp": "2026-03-31 17:13:44",
+  "processed": 62297079,
   "non_text": 0,
   "norm_fail": 0,
-  "quality": 586719,
-  "lang_low": 1840288,
-  "toxic": 157047
+  "quality": 1303099,
+  "lang_low": 1943314,
+  "toxic": 172661
 }
