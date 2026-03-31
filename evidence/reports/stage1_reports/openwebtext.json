@@ -1,10 +1,10 @@
 {
   "dataset": "openwebtext",
-  "timestamp": "2026-03-30 22:26:23",
-  "processed": 1461471,
+  "timestamp": "2026-03-31 13:55:57",
+  "processed": 5898904,
   "non_text": 0,
   "norm_fail": 0,
-  "quality": 10481,
-  "lang_low": 33299,
-  "toxic": 43921
+  "quality": 42448,
+  "lang_low": 134640,
+  "toxic": 176949
 }

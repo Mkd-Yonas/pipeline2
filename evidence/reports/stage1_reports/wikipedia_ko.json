@@ -1,0 +1,10 @@
+{
+  "dataset": "wikipedia_ko",
+  "timestamp": "2026-03-31 15:29:22",
+  "processed": 473867,
+  "non_text": 0,
+  "norm_fail": 0,
+  "quality": 16148,
+  "lang_low": 11895,
+  "toxic": 13515
+}

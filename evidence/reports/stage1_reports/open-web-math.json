@@ -1,0 +1,10 @@
+{
+  "dataset": "open-web-math",
+  "timestamp": "2026-03-31 15:28:42",
+  "processed": 3851110,
+  "non_text": 0,
+  "norm_fail": 0,
+  "quality": 747428,
+  "lang_low": 1458155,
+  "toxic": 258540
+}

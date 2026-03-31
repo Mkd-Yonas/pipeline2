@@ -10,7 +10,8 @@
       "toxic": 1197,
       "tokens_est": 4203250549
     },
-    "updated_at": "2026-03-30T19:28:59.682146+09:00"
+    "updated_at": "2026-03-30T19:28:59.682146+09:00",
+    "status": "done"
   },
   "falcon-refinedweb": {
     "index": 153925904,
@@ -23,7 +24,8 @@
       "toxic": 3981392,
       "tokens_est": 116853031954
     },
-    "updated_at": "2026-03-30T22:06:26.457728+09:00"
+    "updated_at": "2026-03-30T22:06:26.457728+09:00",
+    "status": "done"
   },
   "namuwiki": {
     "index": 565292,
@@ -36,7 +38,8 @@
       "toxic": 32616,
       "tokens_est": 759390820
     },
-    "updated_at": "2026-03-30T22:07:49.461996+09:00"
+    "updated_at": "2026-03-30T22:07:49.461996+09:00",
+    "status": "done"
   },
   "arxiv": {
     "index": 1089468,
@@ -49,7 +52,8 @@
       "toxic": 669,
       "tokens_est": 7157309629
     },
-    "updated_at": "2026-03-30T22:15:58.611221+09:00"
+    "updated_at": "2026-03-30T22:15:58.611221+09:00",
+    "status": "done"
   },
   "github-top-code": {
     "index": 1121473,
@@ -62,20 +66,22 @@
       "toxic": 0,
       "tokens_est": 1169651122
     },
-    "updated_at": "2026-03-30T22:17:28.260778+09:00"
+    "updated_at": "2026-03-30T22:17:28.260778+09:00",
+    "status": "done"
   },
   "aihub_modu": {
     "index": 58996,
     "stats": {
-      "processed": 54288,
+      "processed": 54289,
       "non_text": 0,
       "norm_fail": 0,
       "quality": 2350,
       "lang_low": 11,
       "toxic": 2348,
-      "tokens_est": 1472727360
+      "tokens_est": 1472754294
     },
-    "updated_at": "2026-03-30T22:19:09.335162+09:00"
+    "updated_at": "2026-03-31T13:45:54.819452+09:00",
+    "status": "done"
   },
   "aihub_books": {
     "index": 5822,
@@ -88,7 +94,8 @@
       "toxic": 506,
       "tokens_est": 630207406
     },
-    "updated_at": "2026-03-30T22:21:07.968512+09:00"
+    "updated_at": "2026-03-30T22:21:07.968512+09:00",
+    "status": "done"
   },
   "aihub_online_colloquial": {
     "index": 22858,
@@ -98,22 +105,89 @@
       "norm_fail": 0,
       "quality": 63,
       "lang_low": 44,
-      "toxic": 2980,
+      "toxic": 2981,
       "tokens_est": 46620380
     },
-    "updated_at": "2026-03-30T22:21:13.646720+09:00"
+    "updated_at": "2026-03-31T13:45:58.357839+09:00",
+    "status": "done"
   },
   "openwebtext": {
-    "index": 3310000,
+    "index": 8013768,
     "stats": {
-      "processed": 1461471,
+      "processed": 5898904,
       "non_text": 0,
       "norm_fail": 0,
-      "quality": 10481,
-      "lang_low": 33299,
-      "toxic": 43921,
-      "tokens_est": 2341934507
+      "quality": 42448,
+      "lang_low": 134640,
+      "toxic": 176949,
+      "tokens_est": 9439281398
     },
-    "updated_at": "2026-03-30T22:26:23.158790+09:00"
+    "updated_at": "2026-03-31T13:55:57.139748+09:00",
+    "status": "done"
+  },
+  "ccnews": {
+    "index": 56928844,
+    "stats": {
+      "processed": 53708438,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 1585436,
+      "lang_low": 952288,
+      "toxic": 682684,
+      "tokens_est": 40000000368
+    },
+    "updated_at": "2026-03-31T15:17:24.949060+09:00"
+  },
+  "open-web-math": {
+    "index": 6315232,
+    "stats": {
+      "processed": 3851110,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 747428,
+      "lang_low": 1458155,
+      "toxic": 258540,
+      "tokens_est": 9170406162
+    },
+    "updated_at": "2026-03-31T15:28:42.008198+09:00"
+  },
+  "wikipedia_ko": {
+    "index": 515424,
+    "stats": {
+      "processed": 473867,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 16148,
+      "lang_low": 11895,
+      "toxic": 13515,
+      "tokens_est": 220133954
+    },
+    "updated_at": "2026-03-31T15:29:22.967942+09:00"
+  },
+  "codeparrot_clean": {
+    "index": 5361372,
+    "stats": {
+      "processed": 4531509,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 829864,
+      "lang_low": 0,
+      "toxic": 0,
+      "tokens_est": 9841628572
+    },
+    "updated_at": "2026-03-31T15:37:58.652255+09:00"
+  },
+  "peS2o": {
+    "index": 65690000,
+    "stats": {
+      "processed": 59130238,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 586719,
+      "lang_low": 1840288,
+      "toxic": 157047,
+      "tokens_est": 39929641465
+    },
+    "updated_at": "2026-03-31T17:13:11.054619+09:00"
   }
 }

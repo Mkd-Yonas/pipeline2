@@ -316,6 +316,7 @@ def run_stage1(data_path, dataset_name, domain, start_index, stats, savepoint, t
 
     savepoint.save(dataset_name, {
         "index": end_idx,
+        "status": "done",
         "stats": stats
     })
 
@@ -351,6 +352,10 @@ def main(quota):
         total = count_lines(data_path)
 
         state = savepoint.load(name)
+
+        if state and state.get("status") == "done":
+            print(f"[SKIP] {name} (already done)")
+            continue
 
         if state:
             print(f"[RESUME] {name} from index {state['index']}")
