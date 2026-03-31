@@ -1,0 +1,16 @@
+{
+  "dataset": "open-web-math",
+  "hf_name": "open-web-math/open-web-math",
+  "config": "None",
+  "split": "train",
+  "domain": "science",
+  "download_path": "data/raw/open-web-math",
+  "status": "uploaded",
+  "ready_for_pipeline": true,
+  "timestamp_start": "2026-03-27T19:16:21.667000+09:00",
+  "timestamp_end": "2026-03-27T19:16:55.161725+09:00",
+  "total_size_bytes": 27432217239,
+  "file_count": 364,
+  "readme_path": "data/raw/open-web-math/README.md",
+  "total_samples": 6315233
+}

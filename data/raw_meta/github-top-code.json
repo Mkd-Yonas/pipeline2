@@ -1,0 +1,16 @@
+{
+  "dataset": "github-top-code",
+  "hf_name": "ronantakizawa/github-top-code",
+  "config": "None",
+  "split": "train",
+  "domain": "code",
+  "download_path": "data/raw/github-top-code",
+  "status": "uploaded",
+  "ready_for_pipeline": true,
+  "timestamp_start": "2026-03-27T19:13:31.923276+09:00",
+  "timestamp_end": "2026-03-27T19:13:39.381090+09:00",
+  "total_size_bytes": 2382981988,
+  "file_count": 79,
+  "readme_path": "data/raw/github-top-code/README.md",
+  "total_samples": 1122139
+}

@@ -1,0 +1,16 @@
+{
+  "dataset": "wikipedia_ko",
+  "hf_name": "lcw99/wikipedia-korean-20240501",
+  "config": "None",
+  "split": "train",
+  "domain": "korean",
+  "download_path": "data/raw/wikipedia_ko",
+  "status": "uploaded",
+  "ready_for_pipeline": true,
+  "timestamp_start": "2026-03-27T19:16:55.161925+09:00",
+  "timestamp_end": "2026-03-27T19:16:58.657422+09:00",
+  "total_size_bytes": 1750762845,
+  "file_count": 28,
+  "readme_path": "data/raw/wikipedia_ko/README.md",
+  "total_samples": 515425
+}

@@ -1,4 +1,6 @@
-data/
+data/*
+!data/raw_meta/
+!data/normalized_meta/
 lid.176.bin
 .env
 __pycache__/

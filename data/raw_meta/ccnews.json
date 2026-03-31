@@ -1,0 +1,16 @@
+{
+  "dataset": "ccnews",
+  "hf_name": "stanford-oval/ccnews",
+  "config": "None",
+  "split": "train",
+  "domain": "english",
+  "download_path": "data/raw/ccnews",
+  "status": "uploaded",
+  "ready_for_pipeline": true,
+  "timestamp_start": "2026-03-27T19:14:07.360313+09:00",
+  "timestamp_end": "2026-03-27T19:16:21.666752+09:00",
+  "total_size_bytes": 266533338513,
+  "file_count": 415,
+  "readme_path": "data/raw/ccnews/README.md",
+  "total_samples": 136114581
+}

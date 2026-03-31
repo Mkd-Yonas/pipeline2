@@ -1,0 +1,15 @@
+{
+  "dataset": "falcon-refinedweb",
+  "hf_name": "tiiuae/falcon-refinedweb",
+  "config": "None",
+  "split": "train",
+  "domain": "english",
+  "download_path": "data/raw/falcon-refinedweb",
+  "status": "uploaded",
+  "ready_for_pipeline": false,
+  "timestamp_start": "2026-03-28T11:08:52.184100+09:00",
+  "timestamp_end": null,
+  "total_size_bytes": 0,
+  "file_count": 0,
+  "readme_path": null
+}

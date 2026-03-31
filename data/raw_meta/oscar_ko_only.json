@@ -1,0 +1,16 @@
+{
+  "dataset": "oscar_ko_only",
+  "hf_name": "lcw99/oscar-ko-only",
+  "config": "None",
+  "split": "train",
+  "domain": "korean",
+  "download_path": "data/raw/oscar_ko_only",
+  "status": "uploaded",
+  "ready_for_pipeline": true,
+  "timestamp_start": "2026-03-27T19:28:15.765617+09:00",
+  "timestamp_end": "2026-03-27T19:28:24.111708+09:00",
+  "total_size_bytes": 6967407879,
+  "file_count": 82,
+  "readme_path": "data/raw/oscar_ko_only/README.md",
+  "total_samples": 3675421
+}

@@ -1,0 +1,13 @@
+{
+  "dataset": "aihub_modu",
+  "type": "aihub",
+  "dataset_key": 624,
+  "download_path": "data/raw/aihub_modu",
+  "status": "completed",
+  "ready_for_pipeline": true,
+  "timestamp_start": "2026-03-27T19:28:24.118317+09:00",
+  "timestamp_end": "2026-03-27T19:49:45.852191+09:00",
+  "total_size_bytes": 40976995331,
+  "file_count": 117994,
+  "total_samples": 117994
+}

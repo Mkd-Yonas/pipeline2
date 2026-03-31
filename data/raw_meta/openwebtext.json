@@ -1,0 +1,16 @@
+{
+  "dataset": "openwebtext",
+  "hf_name": "Skylion007/openwebtext",
+  "config": "plain_text",
+  "split": "train",
+  "domain": "english",
+  "download_path": "data/raw/openwebtext",
+  "status": "uploaded",
+  "ready_for_pipeline": true,
+  "timestamp_start": "2026-03-28T11:23:25.956599+09:00",
+  "timestamp_end": "2026-03-28T11:24:06.826863+09:00",
+  "total_size_bytes": 24193112387,
+  "file_count": 247,
+  "readme_path": "data/raw/openwebtext/README.md",
+  "total_samples": 8013769
+}

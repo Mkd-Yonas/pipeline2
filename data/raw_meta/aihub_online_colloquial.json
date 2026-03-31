@@ -1,0 +1,13 @@
+{
+  "dataset": "aihub_online_colloquial",
+  "type": "aihub",
+  "dataset_key": 625,
+  "download_path": "data/raw/aihub_online_colloquial",
+  "status": "completed",
+  "ready_for_pipeline": true,
+  "timestamp_start": "2026-03-27T20:48:43.767237+09:00",
+  "timestamp_end": "2026-03-27T20:52:25.971164+09:00",
+  "total_size_bytes": 18964024093,
+  "file_count": 45895,
+  "total_samples": 45894
+}
