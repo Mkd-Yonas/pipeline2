@@ -342,6 +342,10 @@ def run_aihub_downloader():
             with open(meta_path, "r") as f:
                 meta = json.load(f)
 
+            if meta.get("status") == "uploaded":
+                print(f"[SKIP] already uploaded to HF")
+                continue
+
             if (
                 meta.get("status") == "completed"
                 and os.path.exists(meta.get("download_path", ""))

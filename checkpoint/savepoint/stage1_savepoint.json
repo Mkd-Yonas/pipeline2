@@ -1,0 +1,119 @@
+{
+  "gutenberg": {
+    "index": 48283,
+    "stats": {
+      "processed": 42871,
+      "non_text": 0,
+      "norm_fail": 9,
+      "quality": 2428,
+      "lang_low": 1779,
+      "toxic": 1197,
+      "tokens_est": 4203250549
+    },
+    "updated_at": "2026-03-30T19:28:59.682146+09:00"
+  },
+  "falcon-refinedweb": {
+    "index": 153925904,
+    "stats": {
+      "processed": 130376220,
+      "non_text": 0,
+      "norm_fail": 44586,
+      "quality": 7189683,
+      "lang_low": 12334024,
+      "toxic": 3981392,
+      "tokens_est": 116853031954
+    },
+    "updated_at": "2026-03-30T22:06:26.457728+09:00"
+  },
+  "namuwiki": {
+    "index": 565292,
+    "stats": {
+      "processed": 474343,
+      "non_text": 0,
+      "norm_fail": 600,
+      "quality": 52389,
+      "lang_low": 5345,
+      "toxic": 32616,
+      "tokens_est": 759390820
+    },
+    "updated_at": "2026-03-30T22:07:49.461996+09:00"
+  },
+  "arxiv": {
+    "index": 1089468,
+    "stats": {
+      "processed": 429379,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 426975,
+      "lang_low": 232446,
+      "toxic": 669,
+      "tokens_est": 7157309629
+    },
+    "updated_at": "2026-03-30T22:15:58.611221+09:00"
+  },
+  "github-top-code": {
+    "index": 1121473,
+    "stats": {
+      "processed": 735300,
+      "non_text": 0,
+      "norm_fail": 1557,
+      "quality": 384617,
+      "lang_low": 0,
+      "toxic": 0,
+      "tokens_est": 1169651122
+    },
+    "updated_at": "2026-03-30T22:17:28.260778+09:00"
+  },
+  "aihub_modu": {
+    "index": 58996,
+    "stats": {
+      "processed": 54288,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 2350,
+      "lang_low": 11,
+      "toxic": 2348,
+      "tokens_est": 1472727360
+    },
+    "updated_at": "2026-03-30T22:19:09.335162+09:00"
+  },
+  "aihub_books": {
+    "index": 5822,
+    "stats": {
+      "processed": 2784,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 2532,
+      "lang_low": 1,
+      "toxic": 506,
+      "tokens_est": 630207406
+    },
+    "updated_at": "2026-03-30T22:21:07.968512+09:00"
+  },
+  "aihub_online_colloquial": {
+    "index": 22858,
+    "stats": {
+      "processed": 19772,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 63,
+      "lang_low": 44,
+      "toxic": 2980,
+      "tokens_est": 46620380
+    },
+    "updated_at": "2026-03-30T22:21:13.646720+09:00"
+  },
+  "openwebtext": {
+    "index": 3310000,
+    "stats": {
+      "processed": 1461471,
+      "non_text": 0,
+      "norm_fail": 0,
+      "quality": 10481,
+      "lang_low": 33299,
+      "toxic": 43921,
+      "tokens_est": 2341934507
+    },
+    "updated_at": "2026-03-30T22:26:23.158790+09:00"
+  }
+}

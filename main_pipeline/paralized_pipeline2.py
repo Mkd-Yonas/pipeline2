@@ -220,7 +220,7 @@ def process_bucket(args):
     # shard index
     shard_counts = {}
 
-    MAX_DOCS_PER_SHARD = 50000  # 조절 가능
+    MAX_DOCS_PER_SHARD = 500000
 
     def get_writer(domain):
         if domain not in writers:

@@ -17,7 +17,7 @@ from module.core.toxicity_filter import ToxicFilter
 from module.core.Savepoint1 import Savepoint
 from module.core.resourcemonitor import ResourceMonitor
 
-NUM_WORKERS = 40
+NUM_WORKERS = 50
 QUEUE_SIZE = 1000
 
 OUTPUT_DIR = "data/middle/"

@@ -1,0 +1,10 @@
+{
+  "dataset": "arxiv",
+  "timestamp": "2026-03-30 22:15:58",
+  "processed": 429379,
+  "non_text": 0,
+  "norm_fail": 0,
+  "quality": 426975,
+  "lang_low": 232446,
+  "toxic": 669
+}

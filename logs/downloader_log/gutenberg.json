@@ -1,0 +1,9 @@
+{
+  "dataset": "gutenberg",
+  "file_path": "data/normalized/gutenberg.jsonl",
+  "total_lines": 48284,
+  "corrupted_lines": 0,
+  "encoding_errors": 18,
+  "valid": false,
+  "timestamp": "2026-03-27T20:58:01.800986"
+}

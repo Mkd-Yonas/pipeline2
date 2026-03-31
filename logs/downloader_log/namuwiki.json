@@ -1,0 +1,9 @@
+{
+  "dataset": "namuwiki",
+  "file_path": "data/normalized/namuwiki.jsonl",
+  "total_lines": 565291,
+  "corrupted_lines": 0,
+  "encoding_errors": 32,
+  "valid": false,
+  "timestamp": "2026-03-27T23:44:11.385066"
+}

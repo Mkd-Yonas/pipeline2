@@ -1,0 +1,9 @@
+{
+  "dataset": "peS2o",
+  "file_path": "data/normalized/peS2o.jsonl",
+  "total_lines": 151960046,
+  "corrupted_lines": 0,
+  "encoding_errors": 453100,
+  "valid": false,
+  "timestamp": "2026-03-30T18:48:07.576909"
+}

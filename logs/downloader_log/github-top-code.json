@@ -1,0 +1,9 @@
+{
+  "dataset": "github-top-code",
+  "file_path": "data/normalized/github-top-code.jsonl",
+  "total_lines": 1121473,
+  "corrupted_lines": 0,
+  "encoding_errors": 228,
+  "valid": false,
+  "timestamp": "2026-03-28T00:08:16.146094"
+}

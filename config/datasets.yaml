@@ -1,15 +1,4 @@
 datasets:
-  # falcon-refinedweb:
-  #   hf_name: tiiuae/falcon-refinedweb
-  #   config: None
-  #   split: train
-  #   field: content
-  #   domain: english
-  #   language: en
-  #   streaming: false
-  #   url: https://huggingface.co/datasets/tiiuae/falcon-refinedweb
-  #   target_tokens: 160000000000  ## 80B 나누기 2해야됨 왜냐면 dedup 전 추정 토큰 
-
   gutenberg:
     hf_name: sedthh/gutenberg_english
     config: None
@@ -20,6 +9,18 @@ datasets:
     streaming: false
     url: https://huggingface.co/datasets/sedthh/gutenberg_english
     target_tokens: 40000000000 ## 20B
+    type: hugg
+
+  falcon-refinedweb:
+    hf_name: tiiuae/falcon-refinedweb
+    config: None
+    split: train
+    field: content
+    domain: english
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/tiiuae/falcon-refinedweb
+    target_tokens: 160000000000  ## 80B 나누기 2해야됨 왜냐면 dedup 전 추정 토큰 
     type: hugg
 
   namuwiki:
@@ -79,7 +80,7 @@ datasets:
     language: ko
     streaming: false
     url: None
-    target_tokens: 20000000000 ## 1B - nonlimit because it is small data
+    target_tokens: 200000000000 ## 10B - nonlimit because it is small data
     type: aihub
 
   aihub_online_colloquial:
@@ -94,15 +95,15 @@ datasets:
     target_tokens: 20000000000 # 10B
     type: aihub
 
-  openwebtext2:
-    hf_name: segyges/OpenWebText2
-    config: None
+  openwebtext:
+    hf_name: Skylion007/openwebtext
+    config: plain_text
     split: train
     field: text
     domain: english
     language: en
     streaming: false
-    url: https://huggingface.co/datasets/segyges/OpenWebText2
+    url: https://huggingface.co/datasets/Skylion007/openwebtext
     target_tokens: 40000000000 # 20B
     type: hugg
 
@@ -154,15 +155,27 @@ datasets:
   #   target_tokens: 20000000000 ## 1B - nonlimit because it is small data
   #   type: aihub
 
-  starcoderdata:
-    hf_name: bigcode/starcoderdata
+  # starcoderdata:
+  #   hf_name: bigcode/starcoderdata
+  #   config: None
+  #   split: train
+  #   field: content
+  #   domain: code
+  #   language: en
+  #   streaming: false
+  #   url: https://huggingface.co/datasets/bigcode/starcoderdata
+  #   target_tokens: 40000000000 # 20B
+  #   type: hugg
+
+  codeparrot_clean:
+    hf_name: codeparrot/codeparrot-clean
     config: None
     split: train
     field: content
     domain: code
     language: en
     streaming: false
-    url: https://huggingface.co/datasets/bigcode/starcoderdata
+    url: https://huggingface.co/datasets/codeparrot/codeparrot-clean
     target_tokens: 40000000000 # 20B
     type: hugg
   

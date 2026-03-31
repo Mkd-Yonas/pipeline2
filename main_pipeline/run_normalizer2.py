@@ -1,9 +1,13 @@
 import os
+import io
+import gzip
 import json
+import tarfile
 from tqdm import tqdm
 from datetime import datetime, timezone, timedelta
 import pyarrow.parquet as pq
-import time 
+import time
+import zstandard
 
 from module.core.source_manager import SourceManager
 from module.core.downloader_raw import DownloadCheckpoint, IntegrityValidator
@@ -12,6 +16,48 @@ from module.core.downloader_raw import DownloadCheckpoint, IntegrityValidator
 # -------------------------
 # RAW LOADER
 # -------------------------
+def _iter_jsonl_lines(f, path):
+    for line in f:
+        try:
+            yield json.loads(line), path
+        except Exception:
+            continue
+
+
+def _iter_parquet_bytes(data, path):
+    try:
+        import pyarrow as pa
+        buf = pa.BufferReader(data)
+        table = pq.read_table(buf)
+        for row in table.to_pylist():
+            yield row, path
+    except Exception:
+        return
+
+
+def _iter_tar_members(path):
+    try:
+        with tarfile.open(path, "r:*") as tar:
+            for member in sorted(tar.getmembers(), key=lambda m: m.name):
+                if not member.isfile():
+                    continue
+                name = member.name
+                f = tar.extractfile(member)
+                if f is None:
+                    continue
+                inner_path = f"{path}::{name}"
+                if name.endswith(".json") or name.endswith(".jsonl"):
+                    text = io.TextIOWrapper(f, encoding="utf-8")
+                    yield from _iter_jsonl_lines(text, inner_path)
+                elif name.endswith(".json.gz") or name.endswith(".jsonl.gz"):
+                    with gzip.open(f, "rt", encoding="utf-8") as gz:
+                        yield from _iter_jsonl_lines(gz, inner_path)
+                elif name.endswith(".parquet"):
+                    yield from _iter_parquet_bytes(f.read(), inner_path)
+    except Exception:
+        return
+
+
 def load_raw_samples(raw_dir):
 
     for root, _, files in os.walk(raw_dir):
@@ -20,15 +66,35 @@ def load_raw_samples(raw_dir):
         for fname in files:
             path = os.path.join(root, fname)
 
-            # JSON / JSONL
+            # JSON / JSONL (plain)
             if fname.endswith(".json") or fname.endswith(".jsonl"):
                 with open(path, "r", encoding="utf-8") as f:
-                    for line in f:
-                        try:
-                            sample = json.loads(line)
-                            yield sample, path
-                        except Exception as e:
-                            continue
+                    yield from _iter_jsonl_lines(f, path)
+
+            # JSON.GZ / JSONL.GZ
+            elif fname.endswith(".json.gz") or fname.endswith(".jsonl.gz"):
+                try:
+                    with gzip.open(path, "rt", encoding="utf-8") as f:
+                        yield from _iter_jsonl_lines(f, path)
+                except Exception:
+                    continue
+
+            # ZST
+            elif fname.endswith(".zst"):
+                try:
+                    dctx = zstandard.ZstdDecompressor()
+                    with open(path, "rb") as fh:
+                        with dctx.stream_reader(fh) as reader:
+                            text = io.TextIOWrapper(reader, encoding="utf-8")
+                            yield from _iter_jsonl_lines(text, path)
+                except Exception:
+                    continue
+
+            # TAR (plain / .gz / .bz2 / .zst)
+            elif fname.endswith(".tar") or fname.endswith(".tar.gz") or \
+                    fname.endswith(".tgz") or fname.endswith(".tar.bz2") or \
+                    fname.endswith(".tar.zst"):
+                yield from _iter_tar_members(path)
 
             # PARQUET
             elif fname.endswith(".parquet"):
@@ -36,7 +102,7 @@ def load_raw_samples(raw_dir):
                     table = pq.read_table(path)
                     for row in table.to_pylist():
                         yield row, path
-                except Exception as e:
+                except Exception:
                     continue
 
 
@@ -50,18 +116,66 @@ def count_total_samples(raw_dir):
         for fname in files:
             path = os.path.join(root, fname)
 
-            # JSON
+            # JSON / JSONL (plain)
             if fname.endswith(".json") or fname.endswith(".jsonl"):
                 with open(path, "r", encoding="utf-8") as f:
-                    for _ in f:
-                        total += 1
+                    total += sum(1 for _ in f)
+
+            # JSON.GZ / JSONL.GZ
+            elif fname.endswith(".json.gz") or fname.endswith(".jsonl.gz"):
+                try:
+                    with gzip.open(path, "rt", encoding="utf-8") as f:
+                        total += sum(1 for _ in f)
+                except Exception:
+                    continue
+
+            # ZST
+            elif fname.endswith(".zst"):
+                try:
+                    dctx = zstandard.ZstdDecompressor()
+                    with open(path, "rb") as fh:
+                        with dctx.stream_reader(fh) as reader:
+                            text = io.TextIOWrapper(reader, encoding="utf-8")
+                            total += sum(1 for _ in text)
+                except Exception:
+                    continue
+
+            # TAR (plain / .gz / .bz2 / .zst)
+            elif fname.endswith(".tar") or fname.endswith(".tar.gz") or \
+                    fname.endswith(".tgz") or fname.endswith(".tar.bz2") or \
+                    fname.endswith(".tar.zst"):
+                try:
+                    with tarfile.open(path, "r:*") as tar:
+                        for member in tar.getmembers():
+                            if not member.isfile():
+                                continue
+                            name = member.name
+                            f = tar.extractfile(member)
+                            if f is None:
+                                continue
+                            if name.endswith(".json") or name.endswith(".jsonl"):
+                                text = io.TextIOWrapper(f, encoding="utf-8")
+                                total += sum(1 for _ in text)
+                            elif name.endswith(".json.gz") or name.endswith(".jsonl.gz"):
+                                with gzip.open(f, "rt", encoding="utf-8") as gz:
+                                    total += sum(1 for _ in gz)
+                            elif name.endswith(".parquet"):
+                                try:
+                                    import pyarrow as pa
+                                    buf = pa.BufferReader(f.read())
+                                    pf = pq.ParquetFile(buf)
+                                    total += pf.metadata.num_rows
+                                except Exception:
+                                    continue
+                except Exception:
+                    continue
 
             # PARQUET
             elif fname.endswith(".parquet"):
                 try:
                     pf = pq.ParquetFile(path)
-                    total += pf.metadata.num_rows   # 🔥 핵심 (빠름)
-                except:
+                    total += pf.metadata.num_rows
+                except Exception:
                     continue
 
     return total
@@ -140,7 +254,7 @@ def run_normalizer(quota):
             print(f"[SKIP] no raw data: {name}")
             continue
 
-        if "total_samples" not in raw_meta:
+        if "total_samples" not in raw_meta or raw_meta["total_samples"] == 0:
             print(f"[INFO] counting total samples: {name}")
             total_len = count_total_samples(raw_path)
             raw_meta["total_samples"] = total_len
@@ -167,8 +281,13 @@ def run_normalizer(quota):
         else:
             print(f"[START] {name}")
 
-        doc_id = start_idx
-        mode = "a" if os.path.exists(output_path) else "w"
+        if os.path.exists(output_path):
+            with open(output_path, "r", encoding="utf-8") as f:
+                doc_id = sum(1 for _ in f)
+            mode = "a"
+        else:
+            doc_id = 0
+            mode = "w"
 
         # -------------------------
         # 🔥 stats (핵심 추가)

@@ -2,7 +2,7 @@ tokenizer_path: tokenizer/keural_tokenizer.model
 
 global_target_tokens: 500000000000
 
-shard_size_tokens: 50000
+shard_size_tokens: 500000
 
 deduplication:  
   minhash_num_perm: 128
@@ -22,3 +22,6 @@ domains:
   korean: 175000000000
   code: 75000000000
   science: 75000000000
+
+download:
+  max_size_bytes: 268435456000  # 250GB per dataset

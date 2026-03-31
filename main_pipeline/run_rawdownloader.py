@@ -2,6 +2,13 @@ import os
 os.environ["HF_HUB_DISABLE_PROGRESS_BARS"] = "1"
 os.environ["HF_HOME"] = "data/hf_cache"
 
+# .env에서 HF_TOKEN 로드
+from dotenv import load_dotenv
+load_dotenv(dotenv_path=".env")
+hf_token = os.getenv("HF_TOKEN")
+if hf_token:
+    os.environ["HUGGING_FACE_HUB_TOKEN"] = hf_token
+
 import json
 import time
 from datetime import datetime, timezone, timedelta
@@ -18,7 +25,7 @@ META_DIR = "data/raw_meta"
 os.makedirs(RAW_DIR, exist_ok=True)
 os.makedirs(META_DIR, exist_ok=True)
 
-from huggingface_hub import list_repo_files
+from huggingface_hub import list_repo_files, list_repo_tree
 
 def get_total_files(repo_id):
     files = list_repo_files(repo_id=repo_id, repo_type="dataset")
@@ -85,6 +92,58 @@ def load_config():
         return yaml.safe_load(f)["datasets"]
 
 
+def load_pipeline_config():
+    with open("config/pipeline_config.yaml") as f:
+        return yaml.safe_load(f)
+
+
+# =========================
+# File Selection by Size Limit
+# =========================
+def select_files_within_limit(repo_id, max_size_bytes):
+    """
+    HF 레포 파일 목록 + 사이즈 조회 후 max_size_bytes 안에서 받을 파일 선택.
+    제한 없으면 None 반환 (전체 다운).
+    """
+    if max_size_bytes is None:
+        return None
+
+    try:
+        print(f"[INFO] Fetching file list from {repo_id} ...")
+        items = list(list_repo_tree(repo_id=repo_id, repo_type="dataset", recursive=True))
+    except Exception as e:
+        print(f"[WARN] Could not fetch file tree: {e} — downloading all files")
+        return None
+
+    # 데이터 파일만 (parquet, json, jsonl, csv, txt)
+    data_exts = (".parquet", ".json", ".jsonl", ".csv", ".txt")
+    data_files = [
+        item for item in items
+        if hasattr(item, "size") and item.path.endswith(data_exts)
+    ]
+
+    total_repo_size = sum(item.size for item in data_files if item.size)
+
+    if total_repo_size <= max_size_bytes:
+        print(f"[INFO] Total size {total_repo_size/1e9:.1f}GB ≤ limit {max_size_bytes/1e9:.0f}GB — downloading all")
+        return None
+
+    print(f"[INFO] Total size {total_repo_size/1e9:.1f}GB > limit {max_size_bytes/1e9:.0f}GB — selecting files within limit")
+
+    # 파일 순서대로 누적 사이즈 체크
+    selected = []
+    cumulative = 0
+    for item in data_files:
+        size = item.size or 0
+        if cumulative + size > max_size_bytes:
+            break
+        selected.append(item.path)
+        cumulative += size
+
+    print(f"[INFO] Selected {len(selected)}/{len(data_files)} files ({cumulative/1e9:.1f}GB)")
+    return selected
+
+
 # =========================
 # Directory Stats
 # =========================
@@ -145,6 +204,8 @@ def run_raw_downloader():
     print("\n===== HUGGING FACE RAW DOWNLOAD START =====\n")
 
     datasets = load_config()
+    pipeline_cfg = load_pipeline_config()
+    max_size_bytes = pipeline_cfg.get("download", {}).get("max_size_bytes", None)
 
     for name, source in datasets.items():
         if source.get("type") != "hugg":
@@ -168,6 +229,10 @@ def run_raw_downloader():
         if os.path.exists(meta_path):
             with open(meta_path, "r") as f:
                 meta = json.load(f)
+
+            if meta.get("status") == "uploaded":
+                print(f"[SKIP] already uploaded to HF: {name}")
+                continue
 
             if meta.get("status") == "completed" and os.path.exists(meta.get("download_path", "")):
                 print(f"[SKIP] already completed: {name}")
@@ -202,6 +267,10 @@ def run_raw_downloader():
         # -------------------------
         # 다운로드 (resume 가능)
         # -------------------------
+
+        # 사이즈 제한 체크
+        allow_patterns = select_files_within_limit(hf_name, max_size_bytes)
+
         print("[INFO] snapshot_download")
         # -------------------------
         # partial 상태 기록
@@ -213,7 +282,7 @@ def run_raw_downloader():
         monitor_thread = threading.Thread(
             target=monitor_progress,
             args=(hf_name, save_path, stop_event),
-            daemon=True 
+            daemon=True
         )
 
         monitor_thread.start()
@@ -223,7 +292,8 @@ def run_raw_downloader():
                 repo_id=hf_name,
                 repo_type="dataset",
                 local_dir=save_path,
-                tqdm_class=None
+                tqdm_class=None,
+                allow_patterns=allow_patterns
             )
 
             success = True

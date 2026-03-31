@@ -1,0 +1,10 @@
+{
+  "dataset": "aihub_online_colloquial",
+  "timestamp": "2026-03-30 22:21:13",
+  "processed": 19772,
+  "non_text": 0,
+  "norm_fail": 0,
+  "quality": 63,
+  "lang_low": 44,
+  "toxic": 2980
+}
