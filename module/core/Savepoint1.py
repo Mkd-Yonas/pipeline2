@@ -37,6 +37,7 @@ class Savepoint:
         data[dataset] = {
             "index": state["index"],
             "stats": state["stats"],
+            "status": state.get("status", "in_progress"),
             "updated_at": datetime.now(KST).isoformat()
         }
 
