@@ -2,6 +2,7 @@ import os
 import yaml
 import time
 import sys
+import subprocess
 from contextlib import contextmanager
 from datetime import datetime, timezone, timedelta
 
@@ -108,6 +109,18 @@ def run_stage2():
     return quota
 
 
+def run_daily_report():
+    subprocess.run([sys.executable, "scripts/daily_report.py", "--save"], check=False)
+
+
+def run_charts():
+    subprocess.run([sys.executable, "scripts/run_generate_charts.py"], check=False)
+
+
+def run_final_report():
+    subprocess.run([sys.executable, "scripts/final_report.py"], check=False)
+
+
 
 
 # =========================
@@ -155,6 +168,7 @@ def main():
                 run_normalizer2(quota)
             ckpt.save(round_i, "normalizer")
             last_stage = "normalizer"
+            run_daily_report()
 
         # =========================
         # Stage1
@@ -164,6 +178,7 @@ def main():
                 run_stage1(quota)
             ckpt.save(round_i, "stage1")
             last_stage = "stage1"
+            run_daily_report()
 
         # =========================
         # Stage2
@@ -171,6 +186,7 @@ def main():
         with stage_logger("stage2"):
             quota = run_stage2()
         ckpt.save(round_i, "stage2", quota)
+        run_daily_report()
 
         # =========================
         # 다음 라운드 준비
@@ -184,6 +200,8 @@ def main():
 
         print("\n[PROGRESS CHECK]\n")
 
+    run_charts()
+    run_final_report()
     print("\n===== PIPELINE COMPLETE =====\n")
 
 
