@@ -288,6 +288,12 @@ def run_normalizer(quota):
         # checkpoint
         # -------------------------
         start_idx = checkpoint.get_index(name)
+        total_len = count_lines(raw_path)
+
+        if start_idx >= total_len - 1:
+            print(f"[SKIP] {name} (already at end, marking done)")
+            checkpoint.save(name, start_idx, status="done")
+            continue
 
         if checkpoint.exists(name):
             print(f"[RESUME] {name} from index {start_idx}")
@@ -406,7 +412,7 @@ def run_normalizer(quota):
 
             finally:
                 # 🔥 반드시 실행됨 (Ctrl+C 포함)
-                reached_end = (i >= total_len - 1)
+                reached_end = (i >= total_len - 2)
                 hit_chunk_limit = (processed >= 50000)
 
                 if reached_end and not hit_chunk_limit:

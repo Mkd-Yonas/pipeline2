@@ -402,6 +402,11 @@ def run_normalizer_aihub(quota=None):
 
         start_idx = checkpoint.get_index(name)
 
+        if start_idx >= total_len - 1:
+            print(f"[SKIP] {name} (already at end, marking done)")
+            checkpoint.save(name, start_idx, status="done")
+            continue
+
         if checkpoint.exists(name):
             print(f"[RESUME] {name} from index {start_idx}")
         else:
@@ -494,7 +499,7 @@ def run_normalizer_aihub(quota=None):
                         )
 
             finally:
-                reached_end = (i >= total_len - 1)
+                reached_end = (i >= total_len - 2)
                 hit_chunk_limit = (processed >= 50000)
 
                 if reached_end and not hit_chunk_limit:
