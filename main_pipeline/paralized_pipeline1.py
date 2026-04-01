@@ -16,6 +16,7 @@ from module.core.quality_filter import QualityFilter
 from module.core.toxicity_filter import ToxicFilter
 from module.core.Savepoint1 import Savepoint
 from module.core.resourcemonitor import ResourceMonitor
+from module.stage2.tokenizer_counter import TokenCounter
 
 NUM_WORKERS = 50
 QUEUE_SIZE = 1000
@@ -24,9 +25,51 @@ OUTPUT_DIR = "data/middle/"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
 
+FALLBACK_RATIO = 3.0  # 토크나이저 실패 시 기본값
+
+
 def count_lines(path):
     with open(path, "r", encoding="utf-8") as f:
         return sum(1 for _ in f)
+
+
+def calibrate_ratio(data_path, sample_size=500):
+    """샘플링 후 실제 토크나이즈로 chars/tokens 비율 계산"""
+    try:
+        tc = TokenCounter("tokenizer/keural_tokenizer.model")
+    except Exception as e:
+        print(f"[WARN] Tokenizer load failed: {e} → fallback ratio {FALLBACK_RATIO}")
+        return FALLBACK_RATIO
+
+    total_chars = 0
+    total_tokens = 0
+    sampled = 0
+
+    with open(data_path, "r", encoding="utf-8") as f:
+        for line in f:
+            if sampled >= sample_size:
+                break
+            try:
+                doc = json.loads(line)
+                text = doc.get("text", "")
+                if not text:
+                    continue
+                tokens = tc.count(text)
+                if tokens == 0:
+                    continue
+                total_chars += len(text)
+                total_tokens += tokens
+                sampled += 1
+            except Exception:
+                continue
+
+    if total_tokens == 0:
+        print(f"[WARN] Calibration failed (0 tokens sampled) → fallback ratio {FALLBACK_RATIO}")
+        return FALLBACK_RATIO
+
+    ratio = total_chars / total_tokens
+    print(f"[CALIBRATE] {sampled}개 샘플 → chars/token ratio = {ratio:.3f}")
+    return ratio
 
 
 def load_jsonl_stream(path):
@@ -77,7 +120,7 @@ class Stage1Reporter:
         print("====================\n")
 
 
-def worker(worker_id, queue, result_queue, cfg, dataset_name, domain):
+def worker(worker_id, queue, result_queue, cfg, dataset_name, domain, ratio):
     meta_dir = os.path.join("data", "metadata", "pipeline1")
     os.makedirs(meta_dir, exist_ok=True)
 
@@ -181,7 +224,7 @@ def worker(worker_id, queue, result_queue, cfg, dataset_name, domain):
             if i % 10000 == 0:
                 meta_f.flush()
 
-            tokens_est = len(text) // 3
+            tokens_est = int(len(text) / ratio)
 
             result_queue.put({
                 "processed": 1,
@@ -202,6 +245,8 @@ def run_stage1(data_path, dataset_name, domain, start_index, stats, savepoint, t
     reporter = Stage1Reporter("evidence/reports/stage1_reports/")
     resource_monitor = ResourceMonitor()
 
+    ratio = calibrate_ratio(data_path)
+
     dataset = load_jsonl_stream(data_path)
 
     queue = mp.Queue(maxsize=QUEUE_SIZE)
@@ -211,7 +256,7 @@ def run_stage1(data_path, dataset_name, domain, start_index, stats, savepoint, t
     for wid in range(NUM_WORKERS):
         p = mp.Process(
             target=worker,
-            args=(wid, queue, result_queue, cfg, dataset_name, domain)
+            args=(wid, queue, result_queue, cfg, dataset_name, domain, ratio)
         )
         p.start()
         workers.append(p)
