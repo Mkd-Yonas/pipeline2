@@ -288,7 +288,6 @@ def run_normalizer(quota):
         # checkpoint
         # -------------------------
         start_idx = checkpoint.get_index(name)
-        total_len = count_lines(raw_path)
 
         if start_idx >= total_len - 1:
             print(f"[SKIP] {name} (already at end, marking done)")
