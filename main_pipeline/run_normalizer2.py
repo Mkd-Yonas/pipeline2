@@ -302,6 +302,8 @@ def run_normalizer(quota):
             doc_id = 0
             mode = "w"
 
+        meta_out_path = os.path.join(META_DIR, f"{safe_name}.jsonl")
+
         # -------------------------
         # 🔥 stats (핵심 추가)
         # -------------------------
@@ -321,7 +323,6 @@ def run_normalizer(quota):
         start_time = time.time()
         pbar = tqdm(total=total_len, desc=f"Normalizing {name}")
         pbar.update(start_idx)
-        meta_out_path = os.path.join(META_DIR, f"{safe_name}.jsonl")
 
         with open(output_path, mode, encoding="utf-8") as f_out:
 
