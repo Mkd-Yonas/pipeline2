@@ -43,32 +43,31 @@ huggingface-cli login
 
 ```bash
 python run_pipeline.py
-python run_generate_charts.py
-python final_report.py
 ```
 
-- `run_pipeline.py`: full pipeline execution
-- `run_generate_charts.py`: chart generation
-- `final_report.py`: audit reporter
+파이프라인이 완료되면 차트 생성(`run_generate_charts.py`)과 최종 리포트(`final_report.py`)는 **자동으로 실행**된다.
+각 stage 완료 시마다 `daily_report.py --save`도 자동 실행된다.
 
 **Optional — inspect collected data at any stage:**
 ```bash
-python sample_viewer.py stage0   # normalized data samples
-python sample_viewer.py stage1   # stage1 filtered samples
-python sample_viewer.py stage2   # final deduped shard samples
+python scripts/sample_viewer.py stage0   # normalized data samples
+python scripts/sample_viewer.py stage1   # stage1 filtered samples
+python scripts/sample_viewer.py stage2   # final deduped shard samples
 ```
 
-**Optional — daily progress report:**
+**Optional — daily progress report (수동):**
 ```bash
-python daily_report.py           # print to terminal
-python daily_report.py --save    # save to logs/daily_reports/report_YYYY-MM-DD.txt
+python scripts/daily_report.py           # print to terminal
+python scripts/daily_report.py --save    # save to logs/daily_reports/report_YYYY-MM-DD.txt
 ```
 
-**If disk space is insufficient — upload completed raw datasets to HuggingFace first:**
+**If disk space is insufficient — upload completed datasets to HuggingFace:**
 ```bash
-nohup python -u upload_raw_to_hf.py >> logs/upload_log.txt 2>&1 &
+nohup python -u scripts/upload_to_hf.py --stage0      >> logs/upload_log.txt 2>&1 &  # raw data
+nohup python -u scripts/upload_to_hf.py --normalized  >> logs/upload_log.txt 2>&1 &  # normalized data
+nohup python -u scripts/upload_to_hf.py --stage1      >> logs/upload_log.txt 2>&1 &  # middle data
 ```
-> Uploads all `status: done` datasets to `mkd-chanwoo/keural-pretraining-dataset-raw`. Already uploaded files are skipped. Once upload is confirmed, the local raw data can be safely deleted to free up disk space.
+> Already uploaded files are skipped automatically (resume-safe).
 
 ---
 
@@ -149,10 +148,17 @@ nohup python -u upload_raw_to_hf.py >> logs/upload_log.txt 2>&1 &
 ├── docs/
 ├── tokenizer/
 │   └── keural_tokenizer.model
+├── scripts/
+│   ├── upload_to_hf.py          # 통합 HF 업로드 (--stage0 / --normalized / --stage1)
+│   ├── upload_raw_to_hf.py
+│   ├── upload_normalized_to_hf.py
+│   ├── upload_middle_to_hf.py
+│   ├── upload_peS2o_part2.py
+│   ├── daily_report.py          # 파이프라인 진행상황 리포트 (stage 완료마다 자동 실행)
+│   ├── run_generate_charts.py   # 차트 생성 (파이프라인 완료 시 자동 실행)
+│   ├── final_report.py          # 최종 감사 리포트 (파이프라인 완료 시 자동 실행)
+│   └── sample_viewer.py         # 각 스테이지 샘플 확인
 ├── run_pipeline.py
-├── run_generate_charts.py
-├── final_report.py
-├── sample_viewer.py
 ├── requirements.txt
 └── README.md
 ```
@@ -274,12 +280,12 @@ data/stage2/shards/{domain}/shard_{bucket_id}_{idx}.jsonl
 
 ## 11. Sample Viewer
 
-**Script:** `sample_viewer.py`
+**Script:** `scripts/sample_viewer.py`
 
 ```bash
-python sample_viewer.py stage0   # normalized data
-python sample_viewer.py stage1   # stage1 filtered
-python sample_viewer.py stage2   # final deduped shards
+python scripts/sample_viewer.py stage0   # normalized data
+python scripts/sample_viewer.py stage1   # stage1 filtered
+python scripts/sample_viewer.py stage2   # final deduped shards
 ```
 
 - 4 random samples per dataset/domain
@@ -290,9 +296,11 @@ python sample_viewer.py stage2   # final deduped shards
 
 ## 12. Chart Generation & Report
 
+파이프라인 완료 시 자동 실행된다. 수동 실행이 필요한 경우:
+
 ```bash
-python run_generate_charts.py
-python final_report.py
+python scripts/run_generate_charts.py
+python scripts/final_report.py
 ```
 
 - Domain token distribution charts
@@ -303,13 +311,13 @@ python final_report.py
 
 ## 13. Daily Progress Report
 
-**Script:** `daily_report.py`
+**Script:** `scripts/daily_report.py`
 
-Reads pipeline state from checkpoints and reports — fully independent, read-only.
+각 stage 완료 시 자동 실행(`--save` 포함). 수동 실행이 필요한 경우:
 
 ```bash
-python daily_report.py           # print to terminal
-python daily_report.py --save    # save to logs/daily_reports/report_YYYY-MM-DD.txt
+python scripts/daily_report.py           # print to terminal
+python scripts/daily_report.py --save    # save to logs/daily_reports/report_YYYY-MM-DD.txt
 ```
 
 **Covers:**
@@ -322,7 +330,7 @@ python daily_report.py --save    # save to logs/daily_reports/report_YYYY-MM-DD.
 ```bash
 crontab -e
 # add:
-0 0 * * * cd /home/work/trainee/pipeline && python daily_report.py --save
+0 0 * * * cd /home/work/trainee/pipeline && python scripts/daily_report.py --save
 ```
 
 **Sources read:**
@@ -334,19 +342,24 @@ crontab -e
 
 ---
 
-## 14. Raw Data Upload
+## 14. HuggingFace Upload
 
-**Script:** `upload_raw_to_hf.py`
+**Script:** `scripts/upload_to_hf.py`
 
-Uploads completed raw datasets to HuggingFace: `mkd-chanwoo/keural-pretraining-dataset-raw`
+| 옵션 | 대상 | HF 레포 |
+|------|------|---------|
+| `--stage0` | raw data | `mkd-chanwoo/keural-pretraining-dataset-raw` |
+| `--normalized` | normalized data | `mkd-chanwoo/keural-normalized` |
+| `--stage1` | middle data (stage1 출력) | `mkd-chanwoo/keural-middle` |
 
 ```bash
-nohup python -u upload_raw_to_hf.py >> logs/upload_log.txt 2>&1 &
+nohup python -u scripts/upload_to_hf.py --stage0     >> logs/upload_log.txt 2>&1 &
+nohup python -u scripts/upload_to_hf.py --normalized >> logs/upload_log.txt 2>&1 &
+nohup python -u scripts/upload_to_hf.py --stage1     >> logs/upload_log.txt 2>&1 &
 ```
 
-- Uploads only datasets with `status: done` in `download_checkpoint.json`
-- Each dataset is stored under `{dataset_name}/` folder in the repo
-- Already uploaded files are skipped automatically (resume-safe)
+- 완료된 데이터셋만 업로드 (미완료 스킵)
+- 이미 업로드된 파일 자동 스킵 (resume-safe)
 
 ---
 
