@@ -304,6 +304,19 @@ def count_total_samples(raw_dir, source):
 # -------------------------
 # METADATA SAVE
 # -------------------------
+def load_accumulated_stats(meta_out_path):
+    """이전 런의 누적 stats 로드 (resume용)"""
+    if not os.path.exists(meta_out_path):
+        return None
+    last = None
+    with open(meta_out_path, "r", encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if line:
+                last = json.loads(line)
+    return last.get("stats") if last else None
+
+
 def save_metadata(meta_out_path, name, domain, raw_path, output_path, stats, start_idx, i, KST):
     meta = {
         "dataset": name,
@@ -397,7 +410,10 @@ def run_normalizer_aihub(quota=None):
         doc_id = start_idx
         mode = "a" if os.path.exists(output_path) else "w"
 
-        stats = {
+        meta_out_path = os.path.join(META_DIR, f"{safe_name}.jsonl")
+
+        prev_stats = load_accumulated_stats(meta_out_path) if start_idx > 0 else None
+        stats = prev_stats if prev_stats else {
             "total_seen": 0,
             "written": 0,
             "no_text": 0,
@@ -410,8 +426,6 @@ def run_normalizer_aihub(quota=None):
 
         pbar = tqdm(total=total_len, desc=f"AIHub Normalizing {name}")
         pbar.update(start_idx)
-
-        meta_out_path = os.path.join(META_DIR, f"{safe_name}.jsonl")
         processed = 0
 
         with open(output_path, mode, encoding="utf-8") as f_out:
