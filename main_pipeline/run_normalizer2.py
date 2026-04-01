@@ -412,9 +412,7 @@ def run_normalizer(quota):
             finally:
                 # 🔥 반드시 실행됨 (Ctrl+C 포함)
                 reached_end = (i >= total_len - 2)
-                hit_chunk_limit = (processed >= 50000)
-
-                if reached_end and not hit_chunk_limit:
+                if reached_end:
                     status = "done"
                 else:
                     status = "partial"
