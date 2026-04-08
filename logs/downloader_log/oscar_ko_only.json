@@ -1,9 +1,0 @@
-{
-  "dataset": "oscar_ko_only",
-  "file_path": "data/normalized/oscar_ko_only.jsonl",
-  "total_lines": 3679434,
-  "corrupted_lines": 0,
-  "encoding_errors": 11767,
-  "valid": false,
-  "timestamp": "2026-03-30T18:50:35.815286"
-}

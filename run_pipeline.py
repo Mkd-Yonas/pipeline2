@@ -1,4 +1,5 @@
 import os
+import json
 import yaml
 import time
 import sys
@@ -8,6 +9,7 @@ from datetime import datetime, timezone, timedelta
 
 from module.main_module.globalcheckpoint import GlobalCheckpoint
 from module.stage2.quota_controller import QuotaController
+from module.core.pipeline_progress import PipelineProgress
 
 @contextmanager
 def stage_logger(stage_name):
@@ -51,7 +53,7 @@ class Tee:
 # =========================
 # config 로드
 # =========================
-def load_datasets():
+def load_all_datasets():
     with open("config/datasets.yaml") as f:
         return yaml.safe_load(f)["datasets"]
 
@@ -59,15 +61,14 @@ def load_datasets():
 # =========================
 # Stage0: Downloader
 # =========================
-def run_rawdownloader():
+def run_rawdownloader(only_dataset=None):
     print("\n[Stage0] RAW Downloader START\n")
 
     from main_pipeline.run_rawdownloader import run_raw_downloader as hf_run
-    hf_run()
+    hf_run(only_dataset=only_dataset)
 
-    # 🔥 AI HUB 추가
     from main_pipeline.run_rawdownloader_aihub import run_aihub_downloader as aihub_run
-    aihub_run()
+    aihub_run(only_dataset=only_dataset)
 
     print("\n[Stage0] RAW Downloader DONE\n")
 
@@ -75,15 +76,14 @@ def run_rawdownloader():
 # =========================
 # Stage0.5: Normalizer
 # =========================
-def run_normalizer2(quota):
+def run_normalizer2(quota, only_dataset=None):
     print("\n[Stage0.5] Normalizer START\n")
 
     from main_pipeline.run_normalizer2 import run_normalizer as hf_run
-    hf_run(quota)
+    hf_run(quota, only_dataset=only_dataset)
 
-    # 🔥 AI HUB 추가
     from main_pipeline.run_normalizer2_aihub import run_normalizer_aihub as aihub_run
-    aihub_run(quota)
+    aihub_run(quota, only_dataset=only_dataset)
 
     print("\n[Stage0.5] Normalizer DONE\n")
 
@@ -91,22 +91,22 @@ def run_normalizer2(quota):
 # =========================
 # Stage1: Processing
 # =========================
-def run_stage1(quota):
+def run_stage1(quota, only_dataset=None):
     print("\n[Stage1] Processing START\n")
     import main_pipeline.paralized_pipeline1 as stage1
-    stage1.main(quota)
+    stage1.main(quota, only_dataset=only_dataset)
     print("\n[Stage1] Processing DONE\n")
 
 
 # =========================
 # Stage2: Dedup + Shard
 # =========================
-def run_stage2():
+def run_stage2(only_dataset=None):
     print("\n[Stage2] Dedup + Shard START\n")
     import main_pipeline.paralized_pipeline2 as stage2
-    quota = stage2.main()
+    result = stage2.main(only_dataset=only_dataset)
     print("\n[Stage2] Dedup + Shard DONE\n")
-    return quota
+    return result
 
 
 def run_daily_report():
@@ -131,74 +131,83 @@ def main():
 
     print("\n===== PIPELINE START =====\n")
 
-    ckpt = GlobalCheckpoint()
-
-    start_round = ckpt.get_round()
-    last_stage = ckpt.get_stage()
-
     with open("config/pipeline_config.yaml") as f:
         targets = yaml.safe_load(f)["domains"]
 
     quota = QuotaController(targets)
 
-    quota_state = ckpt.get_quota_state()
-    if quota_state:
-        quota.load_state(quota_state)
+    # 이전 런 quota 복원 (stage2_report.jsonl이 source of truth)
+    report_path = "evidence/reports/stage2/stage2_report.jsonl"
+    if os.path.exists(report_path):
+        with open(report_path, "r") as f:
+            for line in f:
+                try:
+                    rec = json.loads(line.strip())
+                    for domain, tokens in rec.get("domain_tokens", {}).items():
+                        quota.update(domain, tokens)
+                except Exception:
+                    pass
+        print("[QUOTA] Restored from stage2_report.jsonl")
 
-    MAX_ROUNDS = 1 # 본래로 돌아가기
+    progress = PipelineProgress()
+    datasets = load_all_datasets()
 
-    # =================================================
-    # Stage0: RAW DOWNLOADER
-    # =================================================
-    with stage_logger("downloader"):
-        run_rawdownloader()
+    for name, source in datasets.items():
+        domain = source.get("domain")
 
-    # =================================================
-    # LOOP START
-    # =================================================
-    for round_i in range(start_round, MAX_ROUNDS):
+        if domain and quota.is_full(domain):
+            print(f"[SKIP] {name} (domain '{domain}' quota full)")
+            continue
 
-        print(f"\n===== ROUND {round_i} =====\n")
+        print(f"\n===== [{name}] START =====\n")
 
-        # =========================
-        # Stage0.5: Normalizer
-        # =========================
-        if last_stage in [None, "downloader"]:
+        # Stage0: Download
+        if not progress.is_done(name, "stage0"):
+            progress.mark_running(name, "stage0")
+            with stage_logger("downloader"):
+                run_rawdownloader(only_dataset=name)
+            progress.mark_done(name, "stage0")
+        else:
+            print(f"[SKIP] {name} stage0 (already done)")
+
+        # Stage0.5: Normalize
+        if not progress.is_done(name, "stage05"):
+            progress.mark_running(name, "stage05")
             with stage_logger("normalizer"):
-                run_normalizer2(quota)
-            ckpt.save(round_i, "normalizer")
-            last_stage = "normalizer"
-            run_daily_report()
+                run_normalizer2(quota, only_dataset=name)
+            progress.mark_done(name, "stage05")
+        else:
+            print(f"[SKIP] {name} stage05 (already done)")
 
-        # =========================
-        # Stage1
-        # =========================
-        if last_stage in [None, "downloader", "normalizer"]:
+        # Stage1: Filter
+        if not progress.is_done(name, "stage1"):
+            progress.mark_running(name, "stage1")
             with stage_logger("stage1"):
-                run_stage1(quota)
-            ckpt.save(round_i, "stage1")
-            last_stage = "stage1"
-            run_daily_report()
+                run_stage1(quota, only_dataset=name)
+            progress.mark_done(name, "stage1")
+        else:
+            print(f"[SKIP] {name} stage1 (already done)")
 
-        # =========================
-        # Stage2
-        # =========================
-        with stage_logger("stage2"):
-            quota = run_stage2()
-        ckpt.save(round_i, "stage2", quota)
+        # Stage2: Dedup + Shard
+        if not progress.is_done(name, "stage2"):
+            progress.mark_running(name, "stage2")
+            with stage_logger("stage2"):
+                result = run_stage2(only_dataset=name)
+            if result is not None:
+                for domain, tokens in result.to_dict().get("domain_tokens", {}).items():
+                    quota.update(domain, tokens)
+            progress.mark_done(name, "stage2")
+        else:
+            print(f"[SKIP] {name} stage2 (already done)")
+
         run_daily_report()
-
-        # =========================
-        # 다음 라운드 준비
-        # =========================
-        last_stage = None
-        ckpt.save(round_i + 1, None, quota)
+        print(f"\n===== [{name}] COMPLETE =====\n")
 
         if quota.is_all_full():
-            print("[STOP] quota satisfied")
+            print("[STOP] All domain quotas satisfied")
             break
 
-        print("\n[PROGRESS CHECK]\n")
+    quota.summary()
 
     run_charts()
     run_final_report()

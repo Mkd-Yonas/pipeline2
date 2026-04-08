@@ -100,11 +100,14 @@ def load_pipeline_config():
 # =========================
 # File Selection by Size Limit
 # =========================
-def select_files_within_limit(repo_id, max_size_bytes):
+def select_files_within_limit(repo_id, max_size_bytes, config=None):
     """
     HF 레포 파일 목록 + 사이즈 조회 후 max_size_bytes 안에서 받을 파일 선택.
-    제한 없으면 None 반환 (전체 다운).
+    config가 있으면 해당 config 디렉토리만 필터링.
+    제한 없고 config도 없으면 None 반환 (전체 다운).
     """
+    has_config = config and config != "None"
+
     if max_size_bytes is None:
         return None
 
@@ -122,11 +125,22 @@ def select_files_within_limit(repo_id, max_size_bytes):
         if hasattr(item, "size") and item.path.endswith(data_exts)
     ]
 
+    # config 필터링: config 이름으로 시작하는 경로만
+    if has_config:
+        data_files = [
+            item for item in data_files
+            if item.path.startswith(f"{config}/") or item.path.startswith(f"data/{config}/")
+        ]
+        print(f"[INFO] Config filter '{config}': {len(data_files)} files")
+
+    if max_size_bytes is None:
+        return [item.path for item in data_files]
+
     total_repo_size = sum(item.size for item in data_files if item.size)
 
     if total_repo_size <= max_size_bytes:
         print(f"[INFO] Total size {total_repo_size/1e9:.1f}GB ≤ limit {max_size_bytes/1e9:.0f}GB — downloading all")
-        return None
+        return [item.path for item in data_files] if has_config else None
 
     print(f"[INFO] Total size {total_repo_size/1e9:.1f}GB > limit {max_size_bytes/1e9:.0f}GB — selecting files within limit")
 
@@ -199,7 +213,7 @@ def download_readme(dataset_name, save_dir):
 # =========================
 # Main Downloader
 # =========================
-def run_raw_downloader():
+def run_raw_downloader(only_dataset=None):
 
     print("\n===== HUGGING FACE RAW DOWNLOAD START =====\n")
 
@@ -208,6 +222,8 @@ def run_raw_downloader():
     max_size_bytes = pipeline_cfg.get("download", {}).get("max_size_bytes", None)
 
     for name, source in datasets.items():
+        if only_dataset is not None and name != only_dataset:
+            continue
         if source.get("type") != "hugg":
             print(f"[SKIP] AI Hub data: {name}")
             continue
@@ -268,8 +284,9 @@ def run_raw_downloader():
         # 다운로드 (resume 가능)
         # -------------------------
 
-        # 사이즈 제한 체크
-        allow_patterns = select_files_within_limit(hf_name, max_size_bytes)
+        # 사이즈 제한 + config 필터 체크
+        config = source.get("config")
+        allow_patterns = select_files_within_limit(hf_name, max_size_bytes, config=config)
 
         print("[INFO] snapshot_download")
         # -------------------------

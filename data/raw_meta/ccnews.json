@@ -5,12 +5,12 @@
   "split": "train",
   "domain": "english",
   "download_path": "data/raw/ccnews",
-  "status": "uploaded",
+  "status": "completed",
   "ready_for_pipeline": true,
-  "timestamp_start": "2026-03-27T19:14:07.360313+09:00",
-  "timestamp_end": "2026-03-27T19:16:21.666752+09:00",
-  "total_size_bytes": 266533338513,
-  "file_count": 415,
+  "timestamp_start": "2026-04-03T11:51:30.769204+09:00",
+  "timestamp_end": "2026-04-03T11:56:22.161607+09:00",
+  "total_size_bytes": 159477367320,
+  "file_count": 253,
   "readme_path": "data/raw/ccnews/README.md",
-  "total_samples": 136114581
+  "total_samples": 82416441
 }

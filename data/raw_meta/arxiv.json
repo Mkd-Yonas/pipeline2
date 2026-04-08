@@ -7,9 +7,9 @@
   "download_path": "data/raw/arxiv",
   "status": "uploaded",
   "ready_for_pipeline": true,
-  "timestamp_start": "2026-03-27T19:12:11.727811+09:00",
-  "timestamp_end": "2026-03-27T19:13:31.923066+09:00",
-  "total_size_bytes": 79653811138,
+  "timestamp_start": "2026-04-02T15:33:39.601012+09:00",
+  "timestamp_end": "2026-04-02T15:43:41.955119+09:00",
+  "total_size_bytes": 79653811139,
   "file_count": 16,
   "readme_path": "data/raw/arxiv/README.md",
   "total_samples": 1089469

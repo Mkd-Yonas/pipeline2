@@ -1,9 +1,0 @@
-{
-  "dataset": "open-web-math",
-  "file_path": "data/normalized/open-web-math.jsonl",
-  "total_lines": 6315232,
-  "corrupted_lines": 0,
-  "encoding_errors": 15249,
-  "valid": false,
-  "timestamp": "2026-03-28T03:11:59.722409"
-}

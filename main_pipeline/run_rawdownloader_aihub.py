@@ -312,7 +312,7 @@ def run_aihub_download(dataset_key, api_key, save_path, expected_total_bytes=Non
 # =========================
 # Main
 # =========================
-def run_aihub_downloader():
+def run_aihub_downloader(only_dataset=None):
 
     print("\n===== AIHUB DOWNLOAD START =====\n")
 
@@ -323,6 +323,8 @@ def run_aihub_downloader():
         raise RuntimeError("AIHUB_API_KEY not found in .env")
 
     for name, source in datasets.items():
+        if only_dataset is not None and name != only_dataset:
+            continue
         dataset_key = source.get("dataset_key")
         if not dataset_key:
             print(f"[SKIP] {name} | no dataset_key")

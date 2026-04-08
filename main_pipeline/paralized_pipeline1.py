@@ -74,8 +74,15 @@ def calibrate_ratio(data_path, sample_size=500):
 
 def load_jsonl_stream(path):
     with open(path, "r", encoding="utf-8") as f:
-        for line in f:
-            yield json.loads(line)
+        for lineno, line in enumerate(f, 1):
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                yield json.loads(line)
+            except json.JSONDecodeError as e:
+                print(f"[WARN] load_jsonl_stream: skipping corrupted line {lineno} in {path}: {e}")
+                continue
 
 
 def load_config():
@@ -180,7 +187,7 @@ def worker(worker_id, queue, result_queue, cfg, dataset_name, domain, ratio):
 
             if domain != "code":
                 lang, conf = lang_filter.detect_language(text)
-                if conf < 0.75:
+                if lang not in ['ko', 'en'] or conf < 0.75:
                     result_queue.put({"lang_low": 1})
 
                     meta_f.write(json.dumps({
@@ -370,13 +377,15 @@ def run_stage1(data_path, dataset_name, domain, start_index, stats, savepoint, t
     print(f"Stage1 Done: {dataset_name} | final index={i}")
 
 
-def main(quota):
+def main(quota, only_dataset=None):
 
     pipeline_cfg, dataset_cfg = load_config()
 
     savepoint = Savepoint()
 
     for name, source in dataset_cfg["datasets"].items():
+        if only_dataset is not None and name != only_dataset:
+            continue
         
         print(f"\n===== STAGE1 START: {name} =====")
 

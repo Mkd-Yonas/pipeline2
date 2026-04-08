@@ -1,9 +1,0 @@
-{
-  "dataset": "falcon-refinedweb",
-  "file_path": "data/normalized/falcon-refinedweb.jsonl",
-  "total_lines": 153925902,
-  "corrupted_lines": 0,
-  "encoding_errors": 116929,
-  "valid": false,
-  "timestamp": "2026-03-27T23:42:35.217735"
-}

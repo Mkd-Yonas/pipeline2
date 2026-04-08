@@ -9,7 +9,7 @@ def load_token():
                 return line.strip().split("=", 1)[1]
     return None
 
-REPO_ID   = "mkd-chanwoo/keural-pretraining-dataset-raw"
+REPO_ID   = "mkd-chanwoo/rawdatasets-for-koreanLLM"
 CKPT_PATH = "checkpoint/download_checkpoint/download_checkpoint.json"
 RAW_DIR   = "data/raw"
 META_DIR  = "data/raw_meta"

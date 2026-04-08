@@ -11,18 +11,6 @@ datasets:
     target_tokens: 40000000000 ## 20B
     type: hugg
 
-  falcon-refinedweb:
-    hf_name: tiiuae/falcon-refinedweb
-    config: None
-    split: train
-    field: content
-    domain: english
-    language: en
-    streaming: false
-    url: https://huggingface.co/datasets/tiiuae/falcon-refinedweb
-    target_tokens: 160000000000  ## 80B 나누기 2해야됨 왜냐면 dedup 전 추정 토큰 
-    type: hugg
-
   namuwiki:
     hf_name: heegyu/namuwiki-extracted
     config: None
@@ -33,6 +21,30 @@ datasets:
     streaming: false
     url: https://huggingface.co/datasets/heegyu/namuwiki-extracted
     target_tokens: 20000000000 ## 10B
+    type: hugg
+  
+  # aihub_specialized_corpus: # It's better to use by SFT datasets
+  #   hf_name: None
+  #   config: None
+  #   split: None
+  #   field: None
+  #   domain: science
+  #   language: ko
+  #   streaming: false
+  #   url: https://aihub.or.kr/aihubdata/data/view.do?pageIndex=1&currMenu=115&topMenu=100&srchOptnCnd=OPTNCND001&searchKeyword=%EC%A0%84%EB%AC%B8%EB%B6%84%EC%95%BC&srchDetailCnd=DETAILCND001&srchOrder=ORDER001&srchPagePer=20&aihubDataSe=data&dataSetSn=110
+  #   target_tokens: 40000000000  # 20B post-dedup 기준
+  #   type: aihub
+
+  falcon-refinedweb:
+    hf_name: tiiuae/falcon-refinedweb
+    config: None
+    split: train
+    field: content
+    domain: english
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/tiiuae/falcon-refinedweb
+    target_tokens: 80000000000  ## 40B 나누기 2해야됨 왜냐면 dedup 전 추정 토큰 
     type: hugg
 
   arxiv:
@@ -143,29 +155,17 @@ datasets:
     target_tokens: 20000000000 # 10B
     type: hugg
 
-  # aihub_legal_medi_text:  ## 제거 
-  #   hf_name: None
-  #   config: None
-  #   split: None
-  #   field: text
-  #   domain: korean
-  #   language: ko
-  #   streaming: false
-  #   url: https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&dataSetSn=71487&topMenu=100
-  #   target_tokens: 20000000000 ## 1B - nonlimit because it is small data
-  #   type: aihub
-
-  # starcoderdata:
-  #   hf_name: bigcode/starcoderdata
-  #   config: None
-  #   split: train
-  #   field: content
-  #   domain: code
-  #   language: en
-  #   streaming: false
-  #   url: https://huggingface.co/datasets/bigcode/starcoderdata
-  #   target_tokens: 40000000000 # 20B
-  #   type: hugg
+  starcoderdata:
+    hf_name: bigcode/starcoderdata
+    config: None
+    split: train
+    field: content
+    domain: code
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/bigcode/starcoderdata
+    target_tokens: 40000000000 # 20B
+    type: hugg
 
   codeparrot_clean:
     hf_name: codeparrot/codeparrot-clean
@@ -201,4 +201,76 @@ datasets:
     streaming: false
     url: https://huggingface.co/datasets/lcw99/oscar-ko-only
     target_tokens: 40000000000 # 20B
+    type: hugg
+
+  korean_webtext:
+    hf_name: HAERAE-HUB/KOREAN-WEBTEXT
+    config: None
+    split: train
+    field: text
+    domain: korean
+    language: ko
+    streaming: false
+    url: https://huggingface.co/datasets/HAERAE-HUB/KOREAN-WEBTEXT
+    target_tokens: 40000000000 # 40B
+    type: hugg
+
+  wikipedia:
+    hf_name: wikimedia/wikipedia
+    config: 20231101.en
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/wikimedia/wikipedia
+    target_tokens: 20000000000 # 20B
+    type: hugg
+
+  fineweb:
+    hf_name: HuggingFaceFW/fineweb
+    config: None
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/HuggingFaceFW/fineweb
+    target_tokens: 60000000000  # ~40B usable 고려해서 dedup 전 여유있게
+    type: hugg
+    
+  fineweb_edu:
+    hf_name: HuggingFaceFW/fineweb-edu
+    config: None
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu
+    target_tokens: 40000000000   # ~20B 기준
+    type: hugg
+
+  hplt_korean:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: kor_Hang
+    split: train
+    field: text
+    domain: korean
+    language: ko
+    streaming: false
+    url: https://huggingface.co/datasets/HPLT/HPLT2.0_cleaned
+    target_tokens: 40000000000  # 20B 목표면 dedup 전 40B 정도로 시작
+    type: hugg
+
+  culturax_ko:
+    hf_name: uonlp/CulturaX
+    config: ko
+    split: train
+    field: text
+    domain: korean
+    language: ko
+    streaming: true
+    url: https://huggingface.co/datasets/uonlp/CulturaX
+    target_tokens: 60000000000  # dedup 고려해서 30B 시작
     type: hugg

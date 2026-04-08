@@ -110,73 +110,75 @@ def count_total_samples(raw_dir):
 
     total = 0
 
+    all_files = []
     for root, _, files in os.walk(raw_dir):
-        files.sort()
+        for fname in sorted(files):
+            all_files.append(os.path.join(root, fname))
 
-        for fname in files:
-            path = os.path.join(root, fname)
+    for path in tqdm(all_files, desc="  counting samples", unit="file"):
+        fname = os.path.basename(path)
 
-            # JSON / JSONL (plain)
-            if fname.endswith(".json") or fname.endswith(".jsonl"):
-                with open(path, "r", encoding="utf-8") as f:
+        # JSON / JSONL (plain)
+        if fname.endswith(".json") or fname.endswith(".jsonl"):
+            with open(path, "r", encoding="utf-8") as f:
+                total += sum(1 for _ in f)
+
+        # JSON.GZ / JSONL.GZ
+        elif fname.endswith(".json.gz") or fname.endswith(".jsonl.gz"):
+            try:
+                with gzip.open(path, "rt", encoding="utf-8") as f:
                     total += sum(1 for _ in f)
+            except Exception:
+                continue
 
-            # JSON.GZ / JSONL.GZ
-            elif fname.endswith(".json.gz") or fname.endswith(".jsonl.gz"):
-                try:
-                    with gzip.open(path, "rt", encoding="utf-8") as f:
-                        total += sum(1 for _ in f)
-                except Exception:
-                    continue
+        # ZST
+        elif fname.endswith(".zst"):
+            try:
+                dctx = zstandard.ZstdDecompressor()
+                with open(path, "rb") as fh:
+                    with dctx.stream_reader(fh) as reader:
+                        text = io.TextIOWrapper(reader, encoding="utf-8")
+                        total += sum(1 for _ in text)
+            except Exception:
+                continue
 
-            # ZST
-            elif fname.endswith(".zst"):
-                try:
-                    dctx = zstandard.ZstdDecompressor()
-                    with open(path, "rb") as fh:
-                        with dctx.stream_reader(fh) as reader:
-                            text = io.TextIOWrapper(reader, encoding="utf-8")
+        # TAR (plain / .gz / .bz2 / .zst)
+        elif fname.endswith(".tar") or fname.endswith(".tar.gz") or \
+                fname.endswith(".tgz") or fname.endswith(".tar.bz2") or \
+                fname.endswith(".tar.zst"):
+            try:
+                with tarfile.open(path, "r:*") as tar:
+                    for member in tar.getmembers():
+                        if not member.isfile():
+                            continue
+                        name = member.name
+                        f = tar.extractfile(member)
+                        if f is None:
+                            continue
+                        if name.endswith(".json") or name.endswith(".jsonl"):
+                            text = io.TextIOWrapper(f, encoding="utf-8")
                             total += sum(1 for _ in text)
-                except Exception:
-                    continue
-
-            # TAR (plain / .gz / .bz2 / .zst)
-            elif fname.endswith(".tar") or fname.endswith(".tar.gz") or \
-                    fname.endswith(".tgz") or fname.endswith(".tar.bz2") or \
-                    fname.endswith(".tar.zst"):
-                try:
-                    with tarfile.open(path, "r:*") as tar:
-                        for member in tar.getmembers():
-                            if not member.isfile():
+                        elif name.endswith(".json.gz") or name.endswith(".jsonl.gz"):
+                            with gzip.open(f, "rt", encoding="utf-8") as gz:
+                                total += sum(1 for _ in gz)
+                        elif name.endswith(".parquet"):
+                            try:
+                                import pyarrow as pa
+                                buf = pa.BufferReader(f.read())
+                                pf = pq.ParquetFile(buf)
+                                total += pf.metadata.num_rows
+                            except Exception:
                                 continue
-                            name = member.name
-                            f = tar.extractfile(member)
-                            if f is None:
-                                continue
-                            if name.endswith(".json") or name.endswith(".jsonl"):
-                                text = io.TextIOWrapper(f, encoding="utf-8")
-                                total += sum(1 for _ in text)
-                            elif name.endswith(".json.gz") or name.endswith(".jsonl.gz"):
-                                with gzip.open(f, "rt", encoding="utf-8") as gz:
-                                    total += sum(1 for _ in gz)
-                            elif name.endswith(".parquet"):
-                                try:
-                                    import pyarrow as pa
-                                    buf = pa.BufferReader(f.read())
-                                    pf = pq.ParquetFile(buf)
-                                    total += pf.metadata.num_rows
-                                except Exception:
-                                    continue
-                except Exception:
-                    continue
+            except Exception:
+                continue
 
-            # PARQUET
-            elif fname.endswith(".parquet"):
-                try:
-                    pf = pq.ParquetFile(path)
-                    total += pf.metadata.num_rows
-                except Exception:
-                    continue
+        # PARQUET
+        elif fname.endswith(".parquet"):
+            try:
+                pf = pq.ParquetFile(path)
+                total += pf.metadata.num_rows
+            except Exception:
+                continue
 
     return total
 
@@ -214,7 +216,7 @@ def save_metadata(meta_out_path, name, domain, raw_path, output_path, stats, sta
 # -------------------------
 # MAIN
 # -------------------------
-def run_normalizer(quota):
+def run_normalizer(quota, only_dataset=None):
 
     print("\n===== NORMALIZATION (RAW → JSONL) START (HUGGING FACE) =====\n")
 
@@ -234,6 +236,8 @@ def run_normalizer(quota):
     KST = timezone(timedelta(hours=9))
 
     for name, source in sources.items():
+        if only_dataset is not None and name != only_dataset:
+            continue
         if source.get("type") != "hugg":
             print(f"[SKIP] AI Hub data: {name}")
             continue

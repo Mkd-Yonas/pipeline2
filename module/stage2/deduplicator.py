@@ -1,4 +1,6 @@
 import hashlib
+import pickle
+import os
 from datasketch import MinHash, MinHashLSH
 
 
@@ -61,8 +63,9 @@ class Deduplicator:
 
         m = MinHash(num_perm=self.num_perm)
 
-        # 3-gram shingle
-        for i in range(len(words) - 2):
+        # 3-gram shingle (최대 10000개 cap — 긴 문서에서 hang 방지)
+        MAX_SHINGLES = 10000
+        for i in range(min(len(words) - 2, MAX_SHINGLES)):
             shingle = " ".join(words[i:i+3])
             m.update(shingle.encode("utf-8"))
 
@@ -86,6 +89,31 @@ class Deduplicator:
 
         self.lsh.insert(str(doc_id), m)
         return False
+
+    # =========================
+    # 상태 저장/로드 (cross-dataset dedup용)
+    # =========================
+    def save_state(self, path):
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        state = {
+            "seen_hashes": self.seen_hashes,
+            "lsh": self.lsh,
+        }
+        tmp = path + ".tmp"
+        with open(tmp, "wb") as f:
+            pickle.dump(state, f)
+        os.replace(tmp, path)
+
+    def load_state(self, path):
+        if not os.path.exists(path):
+            return
+        try:
+            with open(path, "rb") as f:
+                state = pickle.load(f)
+            self.seen_hashes = state["seen_hashes"]
+            self.lsh = state["lsh"]
+        except Exception as e:
+            print(f"[WARN] dedup state load failed ({path}): {e} — starting fresh")
 
     # =========================
     # summary

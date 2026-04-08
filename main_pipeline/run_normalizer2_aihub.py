@@ -243,60 +243,58 @@ def count_total_samples(raw_dir, source):
     extraction = source.get("extraction", {})
     sample_root = extraction.get("sample_root")
 
+    all_files = []
     for root, _, files in os.walk(raw_dir):
-        files.sort()
+        for fname in sorted(files):
+            all_files.append(os.path.join(root, fname))
 
-        for fname in files:
-            path = os.path.join(root, fname)
+    for path in tqdm(all_files, desc="  counting samples", unit="file"):
+        fname = os.path.basename(path)
 
-            if fname.endswith(".jsonl"):
-                try:
-                    with open(path, "r", encoding="utf-8") as f:
-                        for line in f:
-                            line = line.strip()
-                            if not line:
-                                continue
-                            try:
-                                raw_obj = json.loads(line)
-                            except Exception:
-                                continue
-
-                            if not isinstance(raw_obj, dict):
-                                continue
-
-                            objs = extract_sample_objects(raw_obj, sample_root)
-                            total += max(len(objs), 1)
-                except Exception:
-                    continue
-
-            elif fname.endswith(".json"):
-                try:
-                    with open(path, "r", encoding="utf-8") as f:
-                        data = json.load(f)
-
-                    if isinstance(data, dict):
-                        objs = extract_sample_objects(data, sample_root)
-                        total += max(len(objs), 1)
-
-                    elif isinstance(data, list):
-                        for item in data:
-                            if not isinstance(item, dict):
-                                continue
-                            objs = extract_sample_objects(item, sample_root)
-                            total += max(len(objs), 1)
-                except Exception:
-                    continue
-
-            elif fname.endswith(".parquet"):
-                try:
-                    table = pq.read_table(path)
-                    for row in table.to_pylist():
-                        if not isinstance(row, dict):
+        if fname.endswith(".jsonl"):
+            try:
+                with open(path, "r", encoding="utf-8") as f:
+                    for line in f:
+                        line = line.strip()
+                        if not line:
                             continue
-                        objs = extract_sample_objects(row, sample_root)
+                        try:
+                            raw_obj = json.loads(line)
+                        except Exception:
+                            continue
+                        if not isinstance(raw_obj, dict):
+                            continue
+                        objs = extract_sample_objects(raw_obj, sample_root)
                         total += max(len(objs), 1)
-                except Exception:
-                    continue
+            except Exception:
+                continue
+
+        elif fname.endswith(".json"):
+            try:
+                with open(path, "r", encoding="utf-8") as f:
+                    data = json.load(f)
+                if isinstance(data, dict):
+                    objs = extract_sample_objects(data, sample_root)
+                    total += max(len(objs), 1)
+                elif isinstance(data, list):
+                    for item in data:
+                        if not isinstance(item, dict):
+                            continue
+                        objs = extract_sample_objects(item, sample_root)
+                        total += max(len(objs), 1)
+            except Exception:
+                continue
+
+        elif fname.endswith(".parquet"):
+            try:
+                table = pq.read_table(path)
+                for row in table.to_pylist():
+                    if not isinstance(row, dict):
+                        continue
+                    objs = extract_sample_objects(row, sample_root)
+                    total += max(len(objs), 1)
+            except Exception:
+                continue
 
     return total
 
@@ -339,7 +337,7 @@ def save_metadata(meta_out_path, name, domain, raw_path, output_path, stats, sta
 # -------------------------
 # MAIN
 # -------------------------
-def run_normalizer_aihub(quota=None):
+def run_normalizer_aihub(quota=None, only_dataset=None):
     print("\n===== NORMALIZATION (RAW → JSONL) START AIHUB =====\n")
 
     sources = load_config()
@@ -357,6 +355,8 @@ def run_normalizer_aihub(quota=None):
     KST = timezone(timedelta(hours=9))
 
     for name, source in sources.items():
+        if only_dataset is not None and name != only_dataset:
+            continue
         domain = source.get("domain")
 
         if quota is not None and hasattr(quota, "is_full"):

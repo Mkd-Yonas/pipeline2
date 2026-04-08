@@ -3,10 +3,10 @@
   "type": "aihub",
   "dataset_key": 653,
   "download_path": "data/raw/aihub_books",
-  "status": "uploaded",
+  "status": "completed",
   "ready_for_pipeline": true,
-  "timestamp_start": "2026-03-27T19:49:45.852611+09:00",
-  "timestamp_end": "2026-03-27T20:48:43.766842+09:00",
+  "timestamp_start": "2026-04-02T17:52:46.261360+09:00",
+  "timestamp_end": "2026-04-02T18:05:17.042695+09:00",
   "total_size_bytes": 119158708731,
   "file_count": 6125,
   "total_samples": 5974

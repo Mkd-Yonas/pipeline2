@@ -7,9 +7,9 @@
   "download_path": "data/raw/namuwiki",
   "status": "uploaded",
   "ready_for_pipeline": true,
-  "timestamp_start": "2026-03-27T19:12:06.101443+09:00",
-  "timestamp_end": "2026-03-27T19:12:11.727628+09:00",
-  "total_size_bytes": 2357255782,
+  "timestamp_start": "2026-04-01T18:07:12.911650+09:00",
+  "timestamp_end": "2026-04-01T18:07:20.853997+09:00",
+  "total_size_bytes": 2357255784,
   "file_count": 16,
   "readme_path": "data/raw/namuwiki/README.md",
   "total_samples": 565293

@@ -1,0 +1,16 @@
+{
+  "dataset": "starcoderdata",
+  "hf_name": "bigcode/starcoderdata",
+  "config": "None",
+  "split": "train",
+  "domain": "code",
+  "download_path": "data/raw/starcoderdata",
+  "status": "completed",
+  "ready_for_pipeline": true,
+  "timestamp_start": "2026-04-06T20:24:53.674921+09:00",
+  "timestamp_end": "2026-04-06T21:19:03.320589+09:00",
+  "total_size_bytes": 160683109643,
+  "file_count": 1396,
+  "readme_path": "data/raw/starcoderdata/README.md",
+  "total_samples": 104640054
+}

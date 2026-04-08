@@ -28,7 +28,6 @@ TOXIC_PATTERNS = [
     re.compile(r"\b(bastard|bastards)\b", re.IGNORECASE),
     re.compile(r"\b(dick|dickhead|prick)\b", re.IGNORECASE),
     re.compile(r"\b(cunt|slut|whore)\b", re.IGNORECASE),
-    re.compile(r"\b(retard|retarded|idiot|moron|stupid)\b", re.IGNORECASE),
     re.compile(r"\b(kill yourself|kys|die bitch)\b", re.IGNORECASE),
 
     # =========================
@@ -56,9 +55,6 @@ TOXIC_PATTERNS = [
     # 5. 반복 문자 (완화)
     # =========================
     re.compile(r"(.)\1{5,}"),  # 6번 이상 반복
-
-    re.compile(r"https?://\S+", re.IGNORECASE),
-    re.compile(r"<a\s+href=.*?>", re.IGNORECASE)
 ]
 
 
@@ -88,7 +84,7 @@ def is_toxic(text):
 
 
 class ToxicFilter:
-    def __init__(self, sample_rate=0.0, max_length=512):
+    def __init__(self, sample_rate=0.0, max_length=1024):
         # 인터페이스 유지용 (실제로 안 씀)
         self.sample_rate = sample_rate
         self.max_length = max_length

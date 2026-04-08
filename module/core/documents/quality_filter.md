@@ -9,7 +9,7 @@ Document quality filtering module used in Stage 1. Removes low-quality documents
 
 | # | Filter | Threshold | Removes |
 |---|---|---|---|
-| 1 | Length | 200 – 200,000 chars | Too short (menus, labels) or too long (DB dumps) |
+| 1 | Length | 200 – 1,000,000 chars | Too short (menus, labels) or too long (DB dumps) |
 | 2 | Lorem ipsum | exact match | Placeholder content |
 | 3 | Digit ratio | ≤ 30% | Phone directories, financial raw data |
 | 4 | Punctuation ratio | ≤ 25% | Symbol art, spam |

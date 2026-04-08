@@ -9,7 +9,7 @@ def load_token():
                 return line.strip().split("=", 1)[1]
     return None
 
-REPO_ID             = "mkd-chanwoo/keural-normalized"
+REPO_ID             = "mkd-chanwoo/normalized-datasets-for-koreanLLM"
 SAVEPOINT_PATH      = "checkpoint/savepoint/stage1_savepoint.json"
 NORMALIZED_DIR      = "data/normalized"
 NORMALIZED_META_DIR = "data/normalized_meta"

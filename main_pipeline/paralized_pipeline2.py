@@ -26,9 +26,10 @@ from module.stage2.tokenizer_counter import TokenCounter
 
 INPUT_DIR = "data/middle"
 BUCKET_DIR = "data/stage2/buckets"
-SHARD_DIR = "data/stage2/shards"
+SHARD_DIR = "data/stage2/shards2"
 
-NUM_WORKERS = 32
+NUM_WORKERS = 6
+NUM_BUCKETS = 16
 QUEUE_SIZE = 1000
 
 class Stage2Reporter:
@@ -50,8 +51,11 @@ class Stage2Reporter:
             f.write(json.dumps(report, ensure_ascii=False) + "\n")
 
 
-def collect_input_files():
-    return glob.glob(os.path.join(INPUT_DIR, "**/*.jsonl"), recursive=True)
+def collect_input_files(only_dataset=None):
+    files = glob.glob(os.path.join(INPUT_DIR, "**/*.jsonl"), recursive=True)
+    if only_dataset is not None:
+        files = [f for f in files if f"/{only_dataset}/" in f]
+    return files
 
 
 def load_targets():
@@ -155,11 +159,11 @@ def run_routing(files, ckpt):
                     os.remove(os.path.join(BUCKET_DIR, f))
         open(CLEARING_FLAG, "w").close()
 
-    router = Router(BUCKET_DIR, mode="id")
+    router = Router(BUCKET_DIR, num_buckets=NUM_BUCKETS, mode="id")
     writer = Writer()
 
     print("\n[STEP1] Routing (id-based partition)")
-    print("[WARNING] Routing is a fast operation. Do NOT interrupt — a mid-run crash will require full re-routing from scratch.")
+    # print("[WARNING] Routing is a fast operation. Do NOT interrupt — a mid-run crash will require full re-routing from scratch.")
     print("[INFO] Progress bar updates per file, not per document. It may appear frozen at first — this is normal.\n")
 
     for file_path in tqdm(files, desc="  Routing files"):
@@ -202,13 +206,17 @@ def process_bucket(args):
     meta_path = os.path.join(meta_dir, f"document_meta_{os.getpid()}.jsonl")
     meta_f = open(meta_path, "a", encoding="utf-8")
 
-    bucket_path, shard_dir, start_line = args
+    bucket_path, shard_dir, start_line, total_lines = args
 
     ckpt_dir = "checkpoint/stage2_checkpoint"
     os.makedirs(ckpt_dir, exist_ok=True)
     ckpt_path = os.path.join(ckpt_dir, os.path.basename(bucket_path) + ".ckpt")
 
     dedup = Deduplicator()
+    dedup_state_dir = "checkpoint/dedup_state"
+    dedup_pkl = os.path.join(dedup_state_dir, os.path.basename(bucket_path) + ".pkl")
+    dedup.load_state(dedup_pkl)
+
     auditor = Auditor()
     token_counter = TokenCounter()
 
@@ -220,7 +228,7 @@ def process_bucket(args):
     # shard index
     shard_counts = {}
 
-    MAX_DOCS_PER_SHARD = 500000
+    MAX_DOCS_PER_SHARD = 5000000
 
     def get_writer(domain):
         if domain not in writers:
@@ -275,10 +283,9 @@ def process_bucket(args):
 
     with open(bucket_path, "r", encoding="utf-8") as f_in:
 
-        total_lines = count_lines(bucket_path)
         if start_line > 0:
             print(f"[RESUME] {os.path.basename(bucket_path)} — skipping to line {start_line} / {total_lines}")
-        for line_idx, line in enumerate(tqdm(f_in, desc=f"  Bucket {os.path.basename(bucket_path)}", unit="doc", total=total_lines, initial=start_line, mininterval=2)):
+        for line_idx, line in enumerate(tqdm(f_in, desc=f"  Bucket {os.path.basename(bucket_path)}", unit="doc", total=total_lines, mininterval=2)):
 
             if line_idx < start_line:
                 continue
@@ -421,6 +428,8 @@ def process_bucket(args):
         }, _f)
     os.replace(tmp, ckpt_path)
 
+    dedup.save_state(dedup_pkl)
+
     with open("stage2_progress.txt", "a") as p:
         p.write("1\n")
 
@@ -511,23 +520,19 @@ def run_bucket_stage():
             offset = ckpt_data.get("offset", 0)
             if offset > 0:
                 print(f"[RESUME] {os.path.basename(path)} from line {offset}")
-            pending.append((path, SHARD_DIR, offset))
+            total_lines = count_lines(path)
+            pending.append((path, SHARD_DIR, offset, total_lines))
 
     if skipped > 0:
         print(f"[SKIP] {skipped} buckets already done — loading stats from checkpoint")
+        with open(progress_file, "a") as p:
+            p.write("1\n" * skipped)
     print(f"[PENDING] {len(pending)} buckets to process\n")
 
-    for res in pool.imap_unordered(process_bucket, pending):
-        results.append(res)
+    results += pool.map(process_bucket, pending)
 
     pool.close()
     pool.join()
-
-    ckpt_dir = "checkpoint/stage2_checkpoint"
-    for path in bucket_files:
-        ckpt_file = os.path.join(ckpt_dir, os.path.basename(path) + ".ckpt")
-        if os.path.exists(ckpt_file):
-            os.remove(ckpt_file)
 
     # =========================
     # aggregate quota
@@ -572,7 +577,7 @@ def run_quota(total_domain_tokens):
 # =========================
 # MAIN
 # =========================
-def run_stage2():
+def run_stage2(only_dataset=None):
 
     print("\n===== STAGE2 (BUCKET PARALLEL) START =====\n")
 
@@ -580,10 +585,30 @@ def run_stage2():
     reporter = Stage2Reporter("evidence/reports/stage2/")
 
 
-    files = collect_input_files()
+    files = collect_input_files(only_dataset)
     if not files:
         print("[SKIP] No Stage1 output")
         return
+
+    # 새 데이터셋 시작 시 이전 bucket .ckpt 삭제 (dedup pkl은 유지)
+    # 같은 데이터셋 재시작이면 .ckpt 유지 (resume)
+    ckpt_dir = "checkpoint/stage2_checkpoint"
+    os.makedirs(ckpt_dir, exist_ok=True)
+    dataset_marker = os.path.join(ckpt_dir, "current_dataset.txt")
+    prev_dataset = None
+    if os.path.exists(dataset_marker):
+        with open(dataset_marker, "r") as f:
+            prev_dataset = f.read().strip()
+
+    if prev_dataset != str(only_dataset):
+        print(f"[STAGE2] New dataset ({only_dataset}), clearing bucket checkpoints")
+        for f in os.listdir(ckpt_dir):
+            if f.endswith(".ckpt"):
+                os.remove(os.path.join(ckpt_dir, f))
+        with open(dataset_marker, "w") as f:
+            f.write(str(only_dataset))
+    else:
+        print(f"[STAGE2] Resuming dataset ({only_dataset}), keeping checkpoints")
 
     ckpt = Stage2Checkpoint()
 
@@ -622,8 +647,8 @@ def run_stage2():
     return quota
 
 
-def main():
-    result = run_stage2()
+def main(only_dataset=None):
+    result = run_stage2(only_dataset)
     return result
 
 

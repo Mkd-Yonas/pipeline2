@@ -1,5 +1,5 @@
 datasets:
-  aihub_modu:   # 대규모 웹데이터 기반 한국어 말뭉치 데이터 
+  aihub_modu:   # 대규모 웹데이터 기반 한국어 말뭉치 데이터  
     type: aihub
     url: https://aihub.or.kr/aihubdata/data/view.do?pageIndex=1&currMenu=115&topMenu=100&srchOptnCnd=OPTNCND001&searchKeyword=%EB%8C%80%EA%B7%9C%EB%AA%A8+%EC%9B%B9%EB%8D%B0%EC%9D%B4%ED%84%B0&srchDetailCnd=DETAILCND001&srchOrder=ORDER001&srchPagePer=20&aihubDataSe=data&dataSetSn=624
     dataset_key: 624
@@ -17,6 +17,25 @@ datasets:
       dedup: true
       strip: true
       min_length: 1
+
+  # aihub_specialized_corpus:  # 전문분야 말뭉치 (판례, 논문 등)
+  #   type: aihub
+  #   url: https://aihub.or.kr/aihubdata/data/view.do?pageIndex=1&currMenu=115&topMenu=100&srchOptnCnd=OPTNCND001&searchKeyword=%EC%A0%84%EB%AC%B8%EB%B6%84%EC%95%BC&srchDetailCnd=DETAILCND001&srchOrder=ORDER001&srchPagePer=20&aihubDataSe=data&dataSetSn=110
+  #   dataset_key: 110
+  #   domain: science
+  #   language: ko
+  #   license: "AI Hub Terms"
+  #   quality: High
+  #   priority: 2
+  #   expected_total_gb: 13.65
+  #   extraction:
+  #     sample_root: null
+  #     paths:
+  #       - "sentence[].text"
+  #     join_with: " "
+  #     dedup: true
+  #     strip: true
+  #     min_length: 10
 
   aihub_books:  # 대규모 구매도서 기반 한국어 말뭉치 데이터
     type: aihub
@@ -55,22 +74,3 @@ datasets:
       dedup: true
       strip: true
       min_length: 1
-
-  # aihub_legal_medi_text: # 의료, 법률 전문 서적 말뭉치 -- 제
-  #   type: aihub
-  #   url: https://aihub.or.kr/aihubdata/data/view.do?currMenu=115&dataSetSn=71487&topMenu=100
-  #   dataset_key: 71487
-  #   domain: korean
-  #   language: ko
-  #   license: "AI Hub Terms"
-  #   quality: Very High
-  #   priority: 1
-  #   expected_total_gb: 0.69
-  #   extraction:
-  #     sample_root: null
-  #     paths:
-  #       - "data[].text"
-  #     join_with: " "
-  #     dedup: true
-  #     strip: true
-  #     min_length: 1

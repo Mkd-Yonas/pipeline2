@@ -9,6 +9,7 @@ import trafilatura
 LOREM_PATTERN = re.compile(r"lorem ipsum", re.IGNORECASE)
 HTML_PATTERN  = re.compile(r"<[^>]+>")
 URL_PATTERN   = re.compile(r"https?://\S+|www\.\S+")
+LATEX_CLEANUP = re.compile(r"\\[a-zA-Z]+(?:\{.*?\})?|\[.*?\]")
 
 
 class QualityFilter:

@@ -1,9 +1,0 @@
-{
-  "dataset": "ccnews",
-  "file_path": "data/normalized/ccnews.jsonl",
-  "total_lines": 136114580,
-  "corrupted_lines": 0,
-  "encoding_errors": 37751,
-  "valid": false,
-  "timestamp": "2026-03-28T02:57:38.667241"
-}

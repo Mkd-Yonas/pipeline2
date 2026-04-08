@@ -16,7 +16,7 @@ PII removal and toxicity filtering module used in Stage 1. Detects and removes d
 
 | Category | Examples |
 |---|---|
-| English profanity | fuck, shit, bitch, asshole, bastard, cunt, retard, etc. |
+| English profanity | fuck, shit, bitch, asshole, bastard, cunt, etc. |
 | Korean profanity | 씨발, 병신, 좆, 개새끼, 지랄, etc. |
 | English spam | click here, buy now, free money, get rich quick, etc. |
 | Korean spam | 무료체험, 대출, 카지노, 바카라, etc. |
@@ -24,10 +24,9 @@ PII removal and toxicity filtering module used in Stage 1. Detects and removes d
 
 ## Class: ToxicFilter
 
-`toxicity_filter(text)` — Main entry point. Truncates text to 512 chars, runs `is_toxic()` then `remove_pii()`. Returns `(is_toxic: bool, score: float)`.
+`toxicity_filter(text)` — Main entry point. Truncates text to 1024 chars, runs `is_toxic()` then `remove_pii()`. Returns `(is_toxic: bool, score: float)`.
 
 ## Notes
-- `retard`, `idiot`, `moron`, `stupid` are in the toxic list — these cause false positives on normal English web text and may need to be reconsidered
-- URL pattern (`https?://`) and HTML anchor pattern (`<a href=...>`) are present in TOXIC_PATTERNS but should not be there — these are not toxic content
+- URL / HTML anchor patterns were removed from TOXIC_PATTERNS — URL-heavy documents are already handled by URL density check in `quality_filter.py`
 - The original ML-based implementation using `better_profanity` and `Korcen` is commented out
 - `badword_filter()` exists for interface compatibility but always returns `True` (unused)

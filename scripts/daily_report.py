@@ -156,6 +156,7 @@ def report_stage05(lines):
 # =========================
 def report_stage1(lines):
     report_dir = "evidence/reports/stage1_reports"
+    savepoint_path = "checkpoint/savepoint/stage1_savepoint.json"
     lines.append("## Stage 1 — Filter Pipeline")
 
     if not os.path.exists(report_dir):
@@ -197,6 +198,68 @@ def report_stage1(lines):
     lines.append(f"  TOTAL  in={total_processed:,}  passed={total_passed:,}")
     lines.append("")
 
+    # --- 도메인별 토큰 추정치 (savepoint + datasets.yaml) ---
+    savepoint = load_json(savepoint_path)
+    if savepoint:
+        # datasets.yaml에서 dataset→domain 매핑
+        domain_map = {}
+        try:
+            import yaml
+            with open("config/datasets.yaml", "r") as f:
+                ds_cfg = yaml.safe_load(f)
+            for ds_name, ds_val in ds_cfg.get("datasets", {}).items():
+                domain_map[ds_name] = ds_val.get("domain", "unknown")
+        except Exception:
+            pass
+
+        # domain별 tokens_est 합산
+        domain_tokens = {}
+        dataset_tokens = {}
+        for ds_name, state in savepoint.items():
+            tokens = state.get("stats", {}).get("tokens_est", 0)
+            if tokens == 0:
+                continue
+            domain = domain_map.get(ds_name, "unknown")
+            domain_tokens[domain] = domain_tokens.get(domain, 0) + tokens
+            dataset_tokens[ds_name] = tokens
+
+        if domain_tokens:
+            # targets from pipeline_config.yaml
+            targets = {}
+            try:
+                import re
+                with open("config/pipeline_config.yaml", "r") as f:
+                    content = f.read()
+                in_domains = False
+                for line in content.splitlines():
+                    if line.strip() == "domains:":
+                        in_domains = True
+                        continue
+                    if in_domains:
+                        m = re.match(r"\s+(\w+):\s*(\d+)", line)
+                        if m:
+                            targets[m.group(1)] = int(m.group(2))
+                        elif line.strip() and not line.startswith(" "):
+                            in_domains = False
+            except Exception:
+                targets = {}
+
+            lines.append("  [Estimated Tokens after Stage 1 (pre-dedup)]")
+            for domain, tokens in sorted(domain_tokens.items()):
+                target = targets.get(domain, 0)
+                if target > 0:
+                    pct = tokens / target * 100
+                    bar_len = int(pct / 5)
+                    bar = "#" * min(bar_len, 20) + "-" * max(20 - bar_len, 0)
+                    lines.append(f"  {domain:<10} [{bar}] {pct:5.1f}%  {human_tokens(tokens)} / {human_tokens(target)}")
+                else:
+                    lines.append(f"  {domain:<10} {human_tokens(tokens)}")
+            lines.append("")
+            lines.append("  [Tokens by Dataset]")
+            for ds, tokens in sorted(dataset_tokens.items(), key=lambda x: -x[1]):
+                lines.append(f"  {ds:<35} {human_tokens(tokens)}")
+            lines.append("")
+
 
 # =========================
 # Stage 2
@@ -207,7 +270,7 @@ def report_stage2(lines):
     report_path = "evidence/reports/stage2/stage2_report.jsonl"
     routing_flag = os.path.join(bucket_dir, "routing_done.flag")
     clearing_flag = os.path.join(bucket_dir, "clearing_done.flag")
-
+ 
     lines.append("## Stage 2 — Dedup + Shard")
 
     # routing status
@@ -227,7 +290,38 @@ def report_stage2(lines):
     dataset_tokens = {}
     total_stats = {"input": 0, "id_dup": 0, "exact_dup": 0, "near_dup": 0, "audit_fail": 0, "final": 0}
 
-    if os.path.exists(ckpt_dir):
+    # pipeline_progress.json에서 stage2 상태 파악
+    progress = load_json("checkpoint/pipeline_progress.json") or {}
+    stage2_done_datasets = {ds for ds, st in progress.items() if st.get("stage2") == "done"}
+    stage2_running_datasets = {ds for ds, st in progress.items() if st.get("stage2") == "running"}
+
+    # done 데이터셋: stage2_report.jsonl에서 집계
+    if os.path.exists(report_path):
+        try:
+            with open(report_path, "r", encoding="utf-8") as f:
+                for line in f:
+                    line = line.strip()
+                    if not line:
+                        continue
+                    try:
+                        rec = json.loads(line)
+                        # 이 report 항목이 done 데이터셋에 해당하는지 확인
+                        rec_datasets = set(rec.get("dataset_tokens", {}).keys())
+                        if not rec_datasets & stage2_done_datasets:
+                            continue
+                        for d, t in rec.get("domain_tokens", {}).items():
+                            domain_tokens[d] = domain_tokens.get(d, 0) + t
+                        for ds, t in rec.get("dataset_tokens", {}).items():
+                            dataset_tokens[ds] = dataset_tokens.get(ds, 0) + t
+                        for k in total_stats:
+                            total_stats[k] += rec.get("summary", {}).get(k, 0)
+                    except Exception:
+                        pass
+        except Exception:
+            pass
+
+    # running 데이터셋: .ckpt 파일에서 실시간 집계
+    if stage2_running_datasets and os.path.exists(ckpt_dir):
         for fname in os.listdir(ckpt_dir):
             if not fname.endswith(".ckpt"):
                 continue
@@ -264,6 +358,41 @@ def report_stage2(lines):
                      f"id_dup={total_stats['id_dup']:,}  exact_dup={total_stats['exact_dup']:,}  "
                      f"near_dup={total_stats['near_dup']:,}  audit_fail={total_stats['audit_fail']:,}")
         lines.append("")
+
+    # upload 후처리 필터 보정 (upload_stats_all.jsonl)
+    upload_stats_path = "upload_stats_all.jsonl"
+    if os.path.exists(upload_stats_path):
+        try:
+            ds_filtered = {}
+            with open(upload_stats_path, "r", encoding="utf-8") as f:
+                for line in f:
+                    try:
+                        rec = json.loads(line.strip())
+                        for ds, tok in rec.get("dataset_tokens_filtered", {}).items():
+                            ds_filtered[ds] = ds_filtered.get(ds, 0) + tok
+                    except Exception:
+                        pass
+            # dataset_tokens에서 차감
+            for ds, tok in ds_filtered.items():
+                if ds in dataset_tokens:
+                    dataset_tokens[ds] = max(0, dataset_tokens[ds] - tok)
+            # domain_tokens 재계산 (stage2_report domain 매핑 기반)
+            domain_filtered_total = {}
+            import yaml
+            try:
+                with open("config/datasets.yaml") as f:
+                    ds_cfg = yaml.safe_load(f)
+                ds_domain_map = {k: v.get("domain", "unknown") for k, v in ds_cfg.get("datasets", {}).items()}
+            except Exception:
+                ds_domain_map = {}
+            for ds, tok in ds_filtered.items():
+                domain = ds_domain_map.get(ds, "english")
+                domain_filtered_total[domain] = domain_filtered_total.get(domain, 0) + tok
+            for domain, tok in domain_filtered_total.items():
+                if domain in domain_tokens:
+                    domain_tokens[domain] = max(0, domain_tokens[domain] - tok)
+        except Exception:
+            pass
 
     # domain tokens
     if domain_tokens:
@@ -309,6 +438,63 @@ def report_stage2(lines):
         if last:
             ts = last.get("timestamp", "")
             lines.append(f"  Last report: {ts}")
+    lines.append("")
+
+    # ── Language Filter Summary ──────────────────────────────
+    lines.append("  [Language Filter Summary]")
+
+    # Stage 1 lang_low (doc count)
+    stage1_lang = {}
+    stage1_dir = "evidence/reports/stage1_reports"
+    if os.path.exists(stage1_dir):
+        for fname in os.listdir(stage1_dir):
+            if not fname.endswith(".json"):
+                continue
+            data = load_json(os.path.join(stage1_dir, fname))
+            if data:
+                ds = data.get("dataset", fname.replace(".json", ""))
+                lang_low = data.get("lang_low", 0)
+                if lang_low > 0:
+                    stage1_lang[ds] = lang_low
+
+    # Upload post-processing (tokens + rows filtered)
+    upload_ds_tok_filtered = {}
+    upload_ds_row_filtered = {}
+    if os.path.exists(upload_stats_path):
+        try:
+            with open(upload_stats_path, "r", encoding="utf-8") as f:
+                for line in f:
+                    try:
+                        rec = json.loads(line.strip())
+                        rows_out = rec.get("rows_filtered_out", 0)
+                        for ds, tok in rec.get("dataset_tokens_filtered", {}).items():
+                            upload_ds_tok_filtered[ds] = upload_ds_tok_filtered.get(ds, 0) + tok
+                        if rows_out > 0:
+                            # rows_filtered_out은 shard 전체 기준 — dataset별 비례 분배
+                            kept = rec.get("rows_kept", 0)
+                            total_rows = kept + rows_out
+                            for ds, tok in rec.get("dataset_tokens_filtered", {}).items():
+                                tok_total = sum(rec.get("dataset_tokens_filtered", {}).values()) + \
+                                            sum(rec.get("dataset_tokens_kept", {}).values())
+                                if tok_total > 0:
+                                    ds_rows = int(rows_out * tok / tok_total)
+                                    upload_ds_row_filtered[ds] = upload_ds_row_filtered.get(ds, 0) + ds_rows
+                    except Exception:
+                        pass
+        except Exception:
+            pass
+
+    all_ds = sorted(set(list(stage1_lang.keys()) + list(upload_ds_tok_filtered.keys())))
+    if all_ds:
+        lines.append(f"  {'Dataset':<35} {'Stage1 lang_low(docs)':>22} {'Upload filtered(tok)':>21} {'Upload filtered(rows)':>22}")
+        lines.append("  " + "-" * 103)
+        for ds in all_ds:
+            s1 = f"{stage1_lang.get(ds, 0):,}" if stage1_lang.get(ds, 0) > 0 else "-"
+            ut = human_tokens(upload_ds_tok_filtered[ds]) if ds in upload_ds_tok_filtered else "-"
+            ur = f"{upload_ds_row_filtered.get(ds, 0):,}" if ds in upload_ds_row_filtered else "-"
+            lines.append(f"  {ds:<35} {s1:>22} {ut:>21} {ur:>22}")
+    else:
+        lines.append("  (no language filter data)")
     lines.append("")
 
 

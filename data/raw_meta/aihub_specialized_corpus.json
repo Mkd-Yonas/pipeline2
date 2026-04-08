@@ -1,0 +1,12 @@
+{
+  "dataset": "aihub_specialized_corpus",
+  "type": "aihub",
+  "dataset_key": 110,
+  "download_path": "data/raw/aihub_specialized_corpus",
+  "status": "completed",
+  "ready_for_pipeline": true,
+  "timestamp_start": "2026-04-01T16:45:19.141933+09:00",
+  "timestamp_end": "2026-04-01T16:58:39.639073+09:00",
+  "total_size_bytes": 178437104528,
+  "file_count": 639
+}

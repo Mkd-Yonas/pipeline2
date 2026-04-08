@@ -7,9 +7,10 @@
   "download_path": "data/raw/gutenberg",
   "status": "uploaded",
   "ready_for_pipeline": true,
-  "timestamp_start": "2026-03-28T11:08:38.723824+09:00",
-  "timestamp_end": "2026-03-28T11:08:52.183672+09:00",
-  "total_size_bytes": 10748887260,
+  "timestamp_start": "2026-04-01T17:25:53.898208+09:00",
+  "timestamp_end": "2026-04-01T17:29:26.754127+09:00",
+  "total_size_bytes": 10748887264,
   "file_count": 118,
-  "readme_path": "data/raw/gutenberg/README.md"
+  "readme_path": "data/raw/gutenberg/README.md",
+  "total_samples": 48284
 }

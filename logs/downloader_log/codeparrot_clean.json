@@ -1,9 +1,0 @@
-{
-  "dataset": "codeparrot_clean",
-  "file_path": "data/normalized/codeparrot_clean.jsonl",
-  "total_lines": 5361372,
-  "corrupted_lines": 0,
-  "encoding_errors": 1370,
-  "valid": false,
-  "timestamp": "2026-03-30T11:46:56.053572"
-}
