@@ -28,7 +28,7 @@ INPUT_DIR = "data/middle"
 BUCKET_DIR = "data/stage2/buckets"
 SHARD_DIR = "data/stage2/shards2"
 
-NUM_WORKERS = 6
+NUM_WORKERS = 17
 NUM_BUCKETS = 16
 QUEUE_SIZE = 1000
 
@@ -206,19 +206,24 @@ def process_bucket(args):
     meta_path = os.path.join(meta_dir, f"document_meta_{os.getpid()}.jsonl")
     meta_f = open(meta_path, "a", encoding="utf-8")
 
-    bucket_path, shard_dir, start_line, total_lines = args
+    bucket_path, shard_dir, start_line, total_lines, bucket_idx = args
+    delay = bucket_idx * 15
+    if delay > 0:
+        print(f"[WAIT] {os.path.basename(bucket_path)} — {delay}초 대기 후 시작", flush=True)
+        time.sleep(delay)
 
+    bname = os.path.basename(bucket_path)
     ckpt_dir = "checkpoint/stage2_checkpoint"
     os.makedirs(ckpt_dir, exist_ok=True)
-    ckpt_path = os.path.join(ckpt_dir, os.path.basename(bucket_path) + ".ckpt")
+    ckpt_path = os.path.join(ckpt_dir, bname + ".ckpt")
 
     dedup = Deduplicator()
-    dedup_state_dir = "checkpoint/dedup_state"
-    dedup_pkl = os.path.join(dedup_state_dir, os.path.basename(bucket_path) + ".pkl")
-    dedup.load_state(dedup_pkl)
 
+    print(f"[STEP] {bname} — loading tokenizer", flush=True)
     auditor = Auditor()
-    token_counter = TokenCounter()
+    tokenizer_path = f"tokenizer/keural_tokenizer_{bucket_idx}.model"
+    token_counter = TokenCounter(tokenizer_path)
+    print(f"[STEP] {bname} — init done, starting loop", flush=True)
 
     seen_ids = set()
 
@@ -407,7 +412,7 @@ def process_bucket(args):
 
             shard_counts[domain] += 1
 
-    # 🔥 close all
+    # close all
     for domain_files in writers.values():
         for f in domain_files:
             try:
@@ -428,8 +433,6 @@ def process_bucket(args):
         }, _f)
     os.replace(tmp, ckpt_path)
 
-    dedup.save_state(dedup_pkl)
-
     with open("stage2_progress.txt", "a") as p:
         p.write("1\n")
 
@@ -440,7 +443,7 @@ def process_bucket(args):
     }
 
 # =========================
-# 3️⃣ Bucket Parallel Stage
+# 3️ Bucket Parallel Stage
 # =========================
 def run_bucket_stage():
 
@@ -521,7 +524,7 @@ def run_bucket_stage():
             if offset > 0:
                 print(f"[RESUME] {os.path.basename(path)} from line {offset}")
             total_lines = count_lines(path)
-            pending.append((path, SHARD_DIR, offset, total_lines))
+            pending.append((path, SHARD_DIR, offset, total_lines, len(pending)))
 
     if skipped > 0:
         print(f"[SKIP] {skipped} buckets already done — loading stats from checkpoint")
@@ -557,7 +560,7 @@ def run_bucket_stage():
         "stats": total_stats
     }
 # =========================
-# 4️⃣ Quota Controller
+# 4️ Quota Controller
 # =========================
 def run_quota(total_domain_tokens):
 

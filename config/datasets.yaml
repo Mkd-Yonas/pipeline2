@@ -236,7 +236,7 @@ datasets:
     language: en
     streaming: false
     url: https://huggingface.co/datasets/HuggingFaceFW/fineweb
-    target_tokens: 60000000000  # ~40B usable 고려해서 dedup 전 여유있게
+    target_tokens: 80000000000  # ~40B usable 고려해서 dedup 전 여유있게
     type: hugg
     
   fineweb_edu:
@@ -248,7 +248,7 @@ datasets:
     language: en
     streaming: false
     url: https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu
-    target_tokens: 40000000000   # ~20B 기준
+    target_tokens: 50000000000   # ~20B 기준
     type: hugg
 
   hplt_korean:
@@ -260,7 +260,7 @@ datasets:
     language: ko
     streaming: false
     url: https://huggingface.co/datasets/HPLT/HPLT2.0_cleaned
-    target_tokens: 40000000000  # 20B 목표면 dedup 전 40B 정도로 시작
+    target_tokens: 200000000000  # 20B 목표면 dedup 전 40B 정도로 시작 - korean token 부족으로 limit 해제
     type: hugg
 
   culturax_ko:
@@ -272,5 +272,149 @@ datasets:
     language: ko
     streaming: true
     url: https://huggingface.co/datasets/uonlp/CulturaX
-    target_tokens: 60000000000  # dedup 고려해서 30B 시작
+    target_tokens: 200000000000  # dedup 고려해서 30B 시작 - korean token 부족으로 limit 해제
+    type: hugg
+
+  the_stack_java:
+    hf_name: bigcode/the-stack
+    config: java
+    split: train
+    field: content
+    domain: code
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/bigcode/the-stack
+    target_tokens: 10000000000
+    type: hugg
+
+  the_stack_c:
+    hf_name: bigcode/the-stack
+    config: c
+    split: train
+    field: content
+    domain: code
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/bigcode/the-stack
+    target_tokens: 10000000000
+    type: hugg
+
+  # the_stack_cpp:
+  #   hf_name: bigcode/the-stack
+  #   config: c++
+  #   split: train
+  #   field: content
+  #   domain: code
+  #   language: en
+  #   streaming: false
+  #   url: https://huggingface.co/datasets/bigcode/the-stack
+  #   target_tokens: 10000000000
+  #   type: hugg
+
+  # the_stack_javascript:
+  #   hf_name: bigcode/the-stack
+  #   config: javascript
+  #   split: train
+  #   field: content
+  #   domain: code
+  #   language: en
+  #   streaming: false
+  #   url: https://huggingface.co/datasets/bigcode/the-stack
+  #   target_tokens: 10000000000
+  #   type: hugg
+
+  the_stack_python:
+    hf_name: bigcode/the-stack
+    config: python
+    split: train
+    field: content
+    domain: code
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/bigcode/the-stack
+    target_tokens: 10000000000
+    type: hugg
+
+  # the_stack_r:
+  #   hf_name: bigcode/the-stack
+  #   config: r
+  #   split: train
+  #   field: content
+  #   domain: code
+  #   language: en
+  #   streaming: false
+  #   url: https://huggingface.co/datasets/bigcode/the-stack
+  #   target_tokens: 10000000000
+  #   type: hugg
+  
+  fiwebmath_4plus:
+    hf_name: HuggingFaceTB/finemath
+    config: finemath-4plus
+    split: train
+    field: text
+    domain: science
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/HuggingFaceTB/finemath
+    target_tokens: 30000000000
+    type: hugg
+
+  pile_of_law:
+    hf_name: pile-of-law/pile-of-law
+    config: None
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/pile-of-law/pile-of-law
+    target_tokens: 20000000000  # 15B (보조)
+    type: hugg
+
+  hplt_english:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: true
+    url: https://huggingface.co/datasets/HPLT/HPLT2.0_cleaned
+    target_tokens: 40000000000   # 30B (벌크 보충)
+    type: hugg
+
+  algebraic_stack:
+    hf_name: EleutherAI/proof-pile-2
+    config: algebraic-stack
+    split: train
+    field: text
+    domain: science
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/EleutherAI/proof-pile-2
+    target_tokens: 20000000000
+    type: hugg
+
+  wanjuan_korean:
+    hf_name: opendatalab/WanJuan-Korean
+    config: None
+    split: train
+    field: text
+    domain: korean
+    language: ko
+    streaming: true
+    url: https://huggingface.co/datasets/opendatalab/WanJuan-Korean
+    target_tokens: 200000000000  # raw 크게 잡고 dedup/quality 후 잔존량 확인
+    type: hugg
+
+  fineweb2_korean:
+    hf_name: HuggingFaceFW/fineweb-2
+    config: kor_Hang
+    split: train
+    field: text
+    domain: korean
+    language: ko
+    streaming: true
+    url: https://huggingface.co/datasets/HuggingFaceFW/fineweb-2
+    target_tokens: 200000000000 # raw 크게 잡고 dedup/quality 후 잔존량 확인
     type: hugg

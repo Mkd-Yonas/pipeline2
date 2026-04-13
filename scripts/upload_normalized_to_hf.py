@@ -15,6 +15,7 @@ NORMALIZED_DIR      = "data/normalized"
 NORMALIZED_META_DIR = "data/normalized_meta"
 SKIP_FILES          = set()
 SIZE_LIMIT_BYTES    = 490 * 1024 ** 3  # 490GB
+BIGSIZE_THRESHOLD   = 100 * 1024 ** 3  # 100GB
 
 
 def is_complete(name, savepoint):
@@ -120,6 +121,10 @@ def upload_normalized(api, existing):
 
         local_path = os.path.join(NORMALIZED_DIR, fname)
         size = os.path.getsize(local_path)
+
+        if size > BIGSIZE_THRESHOLD:
+            print(f"  [SKIP] {fname} ({size / 1024**3:.1f}GB) — bigsize_upload.py 로 수동 업로드 필요")
+            continue
 
         if size > SIZE_LIMIT_BYTES:
             split_and_upload(api, local_path, fname, existing)

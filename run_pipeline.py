@@ -149,6 +149,40 @@ def main():
                     pass
         print("[QUOTA] Restored from stage2_report.jsonl")
 
+    # upload 후처리 필터 토큰 차감 (upload_stats_all.jsonl)
+    # stage2_report는 sharding 기준 토큰이지만, 실제 업로드 시 언어 필터로 걸러진 토큰은 차감
+    upload_stats_path = "upload_stats_all.jsonl"
+    if os.path.exists(upload_stats_path):
+        try:
+            import yaml as _yaml
+            with open("config/datasets.yaml") as _f:
+                ds_cfg = _yaml.safe_load(_f)
+            ds_domain_map = {k: v.get("domain", "unknown") for k, v in ds_cfg.get("datasets", {}).items()}
+
+            ds_filtered = {}
+            with open(upload_stats_path, "r") as f:
+                for line in f:
+                    try:
+                        rec = json.loads(line.strip())
+                        for ds, tok in rec.get("dataset_tokens_filtered", {}).items():
+                            ds_filtered[ds] = ds_filtered.get(ds, 0) + tok
+                    except Exception:
+                        pass
+
+            domain_filtered = {}
+            for ds, tok in ds_filtered.items():
+                domain = ds_domain_map.get(ds, "english")
+                domain_filtered[domain] = domain_filtered.get(domain, 0) + tok
+
+            for domain, tok in domain_filtered.items():
+                if domain in quota.domain_tokens:
+                    quota.domain_tokens[domain] = max(0, quota.domain_tokens[domain] - tok)
+                    quota.total_tokens = max(0, quota.total_tokens - tok)
+
+            print(f"[QUOTA] Upload-filter deducted: { {d: f'{t/1e9:.2f}B' for d, t in domain_filtered.items()} }")
+        except Exception as e:
+            print(f"[QUOTA] upload_stats deduction failed: {e}")
+
     progress = PipelineProgress()
     datasets = load_all_datasets()
 

@@ -20,7 +20,7 @@ quality_filter:
 domains:
   english: 175000000000
   korean: 175000000000
-  code: 75000000000
+  code: 100000000000
   science: 75000000000
 download:
-  max_size_bytes: 161061273600  # 150GB per dataset
+  max_size_bytes: 214748364800  # 200GB per dataset
