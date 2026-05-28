@@ -22,7 +22,6 @@ inspection_outputs/
 # Large model / binary files
 lid.176.bin
 tokenizer/*.model
-aihubshell
 
 # Secrets
 .env
