@@ -3,9 +3,10 @@
 Sample Viewer — pipeline data inspector
 
 Usage:
-  python sample_viewer.py stage0   # data/normalized/
-  python sample_viewer.py stage1   # data/middle/
-  python sample_viewer.py stage2   # data/stage2/shards/
+  python sample_viewer.py stage0          # data/normalized/
+  python sample_viewer.py stage1          # data/middle/
+  python scripts/sample_viewer.py stage2          # data/stage2/shards/
+  python scripts/sample_viewer.py stage2 --full   # 텍스트 전체 출력
 """
 
 import json
@@ -15,6 +16,7 @@ import sys
 
 SAMPLE_N = 4
 TEXT_LIMIT = 300
+FULL_TEXT = "--full" in sys.argv
 
 STAGE_DIRS = {
     "stage0": "data/normalized",
@@ -64,7 +66,7 @@ def reservoir_sample(path, n):
 # =========================
 def print_sample(doc, idx):
     text = doc.get("text", "")
-    if len(text) > TEXT_LIMIT:
+    if not FULL_TEXT and len(text) > TEXT_LIMIT:
         text = text[:TEXT_LIMIT] + "..."
 
     dataset = doc.get("source_name") or doc.get("dataset") or "unknown"

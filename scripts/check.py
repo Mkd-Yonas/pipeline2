@@ -9,7 +9,7 @@ from datetime import datetime, timezone, timedelta
 
 from module.core.language_filter import LanguageFilter
 
-SHARDS_ROOT = "data/stage2/shards2"
+SHARDS_ROOT = "data/stage2/shards"
 DOMAINS = ["code", "english", "korean", "science"]
 
 FILES_PER_DOMAIN = 8

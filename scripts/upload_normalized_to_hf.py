@@ -37,6 +37,8 @@ def is_complete(name, savepoint):
         last = json.loads(lines[-2])
     meta_total = last["stats"]["total_seen"]
 
+    if max(sp_index, meta_total) == 0:
+        return False
     return abs(sp_index - meta_total) / max(sp_index, meta_total) <= 0.001
 
 

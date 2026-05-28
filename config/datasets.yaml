@@ -22,18 +22,6 @@ datasets:
     url: https://huggingface.co/datasets/heegyu/namuwiki-extracted
     target_tokens: 20000000000 ## 10B
     type: hugg
-  
-  # aihub_specialized_corpus: # It's better to use by SFT datasets
-  #   hf_name: None
-  #   config: None
-  #   split: None
-  #   field: None
-  #   domain: science
-  #   language: ko
-  #   streaming: false
-  #   url: https://aihub.or.kr/aihubdata/data/view.do?pageIndex=1&currMenu=115&topMenu=100&srchOptnCnd=OPTNCND001&searchKeyword=%EC%A0%84%EB%AC%B8%EB%B6%84%EC%95%BC&srchDetailCnd=DETAILCND001&srchOrder=ORDER001&srchPagePer=20&aihubDataSe=data&dataSetSn=110
-  #   target_tokens: 40000000000  # 20B post-dedup 기준
-  #   type: aihub
 
   falcon-refinedweb:
     hf_name: tiiuae/falcon-refinedweb
@@ -358,6 +346,409 @@ datasets:
     url: https://huggingface.co/datasets/HuggingFaceTB/finemath
     target_tokens: 30000000000
     type: hugg
+  
+  wanjuan_korean:
+    hf_name: opendatalab/WanJuan-Korean
+    config: None
+    split: train
+    field: content
+    domain: korean
+    language: ko
+    streaming: false
+    url: https://huggingface.co/datasets/opendatalab/WanJuan-Korean
+    target_tokens: 200000000000  # raw 크게 잡고 dedup/quality 후 잔존량 확인
+    type: hugg
+
+  fineweb2_korean:
+    hf_name: HuggingFaceFW/fineweb-2
+    config: kor_Hang
+    split: train
+    field: text
+    domain: korean
+    language: ko
+    streaming: false
+    url: https://huggingface.co/datasets/HuggingFaceFW/fineweb-2
+    target_tokens: 200000000000 # raw 크게 잡고 dedup/quality 후 잔존량 확인
+    type: hugg
+
+  c4_korean:
+    hf_name: allenai/c4
+    config: ko
+    split: train
+    field: text
+    domain: korean
+    language: ko
+    streaming: false
+    files_pattern: "multilingual/c4-ko*" 
+    url: https://huggingface.co/datasets/allenai/c4
+    target_tokens: 200000000000  # raw 크게 (dedup 후 줄어듦)
+    type: hugg
+
+  cc100_documents_korean:
+    hf_name: singletongue/cc100-documents
+    config: ko
+    split: train
+    field: text
+    domain: korean
+    language: ko
+    streaming: false
+    url: https://huggingface.co/datasets/singletongue/cc100-documents
+    target_tokens: 200000000000  # raw 크게 잡기 (dedup 후 20~40B 기대)
+    type: hugg
+
+  algebraic_stack:
+    hf_name: typeof/algebraic-stack
+    config: None
+    split: train
+    field: text
+    domain: science
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/typeof/algebraic-stack
+    target_tokens: 20000000000
+    type: hugg
+
+  s2orc:
+    hf_name: sentence-transformers/s2orc
+    config: None
+    split: train
+    field: abstract
+    domain: science
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/sentence-transformers/s2orc
+    target_tokens: 10000000000
+    type: hugg
+
+  hplt_english_1:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_1
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_2:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_2
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_3:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_3
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_4:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_4
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_5:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_5
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_6:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_6
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_7:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_7
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_8:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_8
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_9:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_9
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_10:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_10
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_11:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_11
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_12:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_12
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_13:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_13
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_14:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_14
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_15:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_15
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_16:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_16
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_17:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_17
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_18:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_18
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_19:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_19
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_20:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_20
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_21:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_21
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_22:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_22
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_23:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_23
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_24:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_24
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_25:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_25
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_26:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_26
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_27:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_27
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_28:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_28
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_29:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_29
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
+
+  hplt_english_30:
+    hf_name: HPLT/HPLT2.0_cleaned
+    config: eng_Latn_30
+    split: train
+    field: text
+    domain: english
+    language: en
+    streaming: false
+    target_tokens: 20000000000
+    type: hugg
 
   pile_of_law:
     hf_name: pile-of-law/pile-of-law
@@ -371,50 +762,99 @@ datasets:
     target_tokens: 20000000000  # 15B (보조)
     type: hugg
 
-  hplt_english:
-    hf_name: HPLT/HPLT2.0_cleaned
-    config: eng_Latn
-    split: train
+  aihub_korean_corpus_literature:
+    hf_name: None
+    config: None
+    split: None
     field: text
-    domain: english
-    language: en
-    streaming: true
-    url: https://huggingface.co/datasets/HPLT/HPLT2.0_cleaned
-    target_tokens: 40000000000   # 30B (벌크 보충)
-    type: hugg
+    domain: korean
+    language: ko
+    streaming: false
+    url: https://aihub.or.kr/aihubdata/data/view.do?dataSetSn=71748
+    target_tokens: 30000000000  # 20억 어절 raw, dedup 후 약 30B 추정
+    type: aihub
 
-  algebraic_stack:
-    hf_name: EleutherAI/proof-pile-2
-    config: algebraic-stack
+  # aihub_specialized_corpus: # It's better to use by SFT datasets
+  #   hf_name: None
+  #   config: None
+  #   split: None
+  #   field: None
+  #   domain: science
+  #   language: ko
+  #   streaming: false
+  #   url: https://aihub.or.kr/aihubdata/data/view.do?pageIndex=1&currMenu=115&topMenu=100&srchOptnCnd=OPTNCND001&searchKeyword=%EC%A0%84%EB%AC%B8%EB%B6%84%EC%95%BC&srchDetailCnd=DETAILCND001&srchOrder=ORDER001&srchPagePer=20&aihubDataSe=data&dataSetSn=110
+  #   target_tokens: 400000000000  # 20B post-dedup 기준 제한 없음. 토큰 부족으로 
+  #   type: aihub  
+
+  pubmed_abstracts:
+    hf_name: casinca/PUBMED_title_abstracts_2019_baseline
+    config: None
     split: train
     field: text
     domain: science
     language: en
     streaming: false
-    url: https://huggingface.co/datasets/EleutherAI/proof-pile-2
-    target_tokens: 20000000000
+    url: https://huggingface.co/datasets/casinca/PUBMED_title_abstracts_2019_baseline
+    target_tokens: 10000000000  # ~5B
     type: hugg
 
-  wanjuan_korean:
-    hf_name: opendatalab/WanJuan-Korean
+  open_med_text:
+    hf_name: ywchoi/OpenMedText
+    config: None
+    split: train
+    field: text
+    domain: science
+    language: en
+    streaming: false
+    url: https://huggingface.co/datasets/ywchoi/OpenMedText
+    target_tokens: 10000000000  # ~2B (의학/생명과학 논문 전문)
+    type: hugg
+
+  korean_law:
+    hf_name: chaannwooff/Korean_law
     config: None
     split: train
     field: text
     domain: korean
     language: ko
-    streaming: true
-    url: https://huggingface.co/datasets/opendatalab/WanJuan-Korean
-    target_tokens: 200000000000  # raw 크게 잡고 dedup/quality 후 잔존량 확인
+    streaming: false
+    url: https://huggingface.co/datasets/chaannwooff/Korean_law
+    target_tokens: 20000000000
     type: hugg
 
-  fineweb2_korean:
-    hf_name: HuggingFaceFW/fineweb-2
-    config: kor_Hang
+  dartdoc:
+    hf_name: chaannwooff/Dartdoc
+    config: None
     split: train
     field: text
     domain: korean
     language: ko
-    streaming: true
-    url: https://huggingface.co/datasets/HuggingFaceFW/fineweb-2
-    target_tokens: 200000000000 # raw 크게 잡고 dedup/quality 후 잔존량 확인
+    streaming: false
+    url: https://huggingface.co/datasets/chaannwooff/Dartdoc
+    target_tokens: 20000000000
+    type: hugg
+
+
+  korean_web:
+    hf_name: chaannwooff/korean-web
+    config: None
+    split: train
+    field: text
+    domain: korean
+    language: ko
+    streaming: false
+    url: https://huggingface.co/datasets/chaannwooff/korean-web
+    target_tokens: 40000000000
+    type: hugg
+
+  cc_korean:
+    hf_name: chaannwooff/CC-korean
+    config: None
+    split: train
+    field: text
+    domain: korean
+    language: ko
+    streaming: false
+    url: https://huggingface.co/datasets/chaannwooff/CC-korean
+    target_tokens: 40000000000
     type: hugg

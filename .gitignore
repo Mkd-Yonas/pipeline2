@@ -1,15 +1,17 @@
-# Actual dataset files
-data/*
-!data/raw_meta/
-!data/normalized_meta/
+# Pipeline data (all outputs)
+data/
 
-# Evidence (generated reports, charts)
+# Evidence (reports, charts)
 evidence/
 
-# Checkpoints & runtime state
+# Checkpoints & savepoints
 checkpoint/
+
+# Runtime state files
 stage2_progress.txt
 upload_stats*.jsonl
+my_log.txt
+sample_log_*.txt
 
 # Logs
 logs/
@@ -17,8 +19,10 @@ logs/
 # Inspection outputs
 inspection_outputs/
 
-# Large model files
+# Large model / binary files
 lid.176.bin
+tokenizer/*.model
+aihubshell
 
 # Secrets
 .env
@@ -26,3 +30,4 @@ lid.176.bin
 # Python cache
 __pycache__/
 *.pyc
+*.pyo

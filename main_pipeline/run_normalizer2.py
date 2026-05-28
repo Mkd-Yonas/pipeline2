@@ -2,6 +2,7 @@ import os
 import io
 import gzip
 import json
+import lzma
 import tarfile
 from tqdm import tqdm
 from datetime import datetime, timezone, timedelta
@@ -90,6 +91,14 @@ def load_raw_samples(raw_dir):
                 except Exception:
                     continue
 
+            # XZ
+            elif fname.endswith(".json.xz") or fname.endswith(".jsonl.xz"):
+                try:
+                    with lzma.open(path, "rt", encoding="utf-8") as f:
+                        yield from _iter_jsonl_lines(f, path)
+                except Exception:
+                    continue
+
             # TAR (plain / .gz / .bz2 / .zst)
             elif fname.endswith(".tar") or fname.endswith(".tar.gz") or \
                     fname.endswith(".tgz") or fname.endswith(".tar.bz2") or \
@@ -102,6 +111,30 @@ def load_raw_samples(raw_dir):
                     table = pq.read_table(path)
                     for row in table.to_pylist():
                         yield row, path
+                except Exception:
+                    continue
+
+            # ARROW
+            elif fname.endswith(".arrow"):
+                try:
+                    import pyarrow.ipc as ipc
+                    try:
+                        reader = ipc.open_file(path)
+                    except Exception:
+                        reader = ipc.open_stream(path)
+                    table = reader.read_all()
+                    for row in table.to_pylist():
+                        yield row, path
+                except Exception:
+                    continue
+
+            # TXT (plain text — 파일 전체를 하나의 doc으로)
+            elif fname.endswith(".txt"):
+                try:
+                    with open(path, "r", encoding="utf-8") as f:
+                        text = f.read().strip()
+                    if text:
+                        yield {"text": text}, path
                 except Exception:
                     continue
 
@@ -142,6 +175,10 @@ def count_total_samples(raw_dir):
             except Exception:
                 continue
 
+        # XZ — 전체 압축 해제 없이는 카운팅 불가, 스킵
+        elif fname.endswith(".json.xz") or fname.endswith(".jsonl.xz"):
+            pass
+
         # TAR (plain / .gz / .bz2 / .zst)
         elif fname.endswith(".tar") or fname.endswith(".tar.gz") or \
                 fname.endswith(".tgz") or fname.endswith(".tar.bz2") or \
@@ -179,6 +216,22 @@ def count_total_samples(raw_dir):
                 total += pf.metadata.num_rows
             except Exception:
                 continue
+
+        # ARROW
+        elif fname.endswith(".arrow"):
+            try:
+                import pyarrow.ipc as ipc
+                try:
+                    reader = ipc.open_file(path)
+                except Exception:
+                    reader = ipc.open_stream(path)
+                total += reader.read_all().num_rows
+            except Exception:
+                continue
+
+        # TXT
+        elif fname.endswith(".txt"):
+            total += 1
 
     return total
 
@@ -293,7 +346,7 @@ def run_normalizer(quota, only_dataset=None):
         # -------------------------
         start_idx = checkpoint.get_index(name)
 
-        if start_idx >= total_len - 1:
+        if total_len > 0 and start_idx >= total_len - 1:
             print(f"[SKIP] {name} (already at end, marking done)")
             checkpoint.save(name, start_idx, status="done")
             continue

@@ -55,6 +55,12 @@ TOXIC_PATTERNS = [
     # 5. 반복 문자 (완화)
     # =========================
     re.compile(r"(.)\1{5,}"),  # 6번 이상 반복
+
+    re.compile(r"전화\s*번호\s*[|:]?", re.IGNORECASE), # DART 반복 패턴 
+    re.compile(r"본점\s*소재지", re.IGNORECASE),
+    re.compile(r"사업자\s*등록번호", re.IGNORECASE),
+    re.compile(r"홈페이지\s*[|:]?", re.IGNORECASE),
+    re.compile(r"법인\s*등록번호", re.IGNORECASE)
 ]
 
 

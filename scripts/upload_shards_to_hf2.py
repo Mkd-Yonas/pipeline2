@@ -1,4 +1,5 @@
 import os
+os.environ["HF_HUB_ENABLE_HF_TRANSFER"] = "0"
 import io
 import re
 import json
@@ -17,7 +18,7 @@ UPLOAD_STATS_ALL_PATH = "upload_stats_all.jsonl"
 KST = timezone(timedelta(hours=9))
 
 REPO_ID = "mkd-chanwoo/keural-datasets"
-SHARDS_DIR = "data/stage2/shards2"
+SHARDS_DIR = "data/stage2/shards"
 STAGE2_REPORT_DIR = "evidence/reports/stage2"
 AUDIT_REPORT_DIR = "evidence/reports/audit"
 

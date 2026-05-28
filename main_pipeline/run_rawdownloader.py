@@ -35,13 +35,13 @@ def count_downloaded_files(path):
     count = 0
     for _, _, files in os.walk(path):
         for f in files:
-            if f.endswith(".parquet") or f.endswith(".json"):
+            if f.endswith(".parquet") or f.endswith(".json") or f.endswith(".jsonl") or f.endswith(".gz") or f.endswith(".zst") or f.endswith(".xz") or f.endswith(".arrow") or f.endswith(".txt"):
                 count += 1
     return count
 
-def monitor_progress(repo_id, save_path, stop_event):
+def monitor_progress(repo_id, save_path, stop_event, total_override=None):
 
-    total_files = get_total_files(repo_id)
+    total_files = total_override if total_override is not None else get_total_files(repo_id)
 
     start_time = time.time()
     prev_count = 0
@@ -118,8 +118,8 @@ def select_files_within_limit(repo_id, max_size_bytes, config=None):
         print(f"[WARN] Could not fetch file tree: {e} — downloading all files")
         return None
 
-    # 데이터 파일만 (parquet, json, jsonl, csv, txt)
-    data_exts = (".parquet", ".json", ".jsonl", ".csv", ".txt")
+    # 데이터 파일만 (parquet, json, jsonl, csv, txt, gz)
+    data_exts = (".parquet", ".json", ".jsonl", ".csv", ".txt", ".gz", ".zst", ".xz", ".arrow")
     data_files = [
         item for item in items
         if hasattr(item, "size") and item.path.endswith(data_exts)
@@ -132,6 +132,11 @@ def select_files_within_limit(repo_id, max_size_bytes, config=None):
             if item.path.startswith(f"{config}/") or item.path.startswith(f"data/{config}/")
         ]
         print(f"[INFO] Config filter '{config}': {len(data_files)} files")
+
+        # list_repo_tree가 재귀적으로 파일을 못 가져온 경우 glob 패턴으로 fallback
+        if len(data_files) == 0:
+            print(f"[INFO] Tree returned 0 files for '{config}', falling back to glob patterns")
+            return [f"{config}/*", f"data/{config}/*"]
 
     if max_size_bytes is None:
         return [item.path for item in data_files]
@@ -286,7 +291,20 @@ def run_raw_downloader(only_dataset=None):
 
         # 사이즈 제한 + config 필터 체크
         config = source.get("config")
-        allow_patterns = select_files_within_limit(hf_name, max_size_bytes, config=config)
+        files_pattern = source.get("files_pattern")
+        total_override = None
+        if files_pattern:
+            allow_patterns = [files_pattern]
+            # files_pattern 사용 시 실제 받을 파일 수 계산
+            try:
+                items = list(list_repo_tree(repo_id=hf_name, repo_type="dataset", recursive=True))
+                import fnmatch
+                total_override = sum(1 for item in items if hasattr(item, "path") and fnmatch.fnmatch(item.path, files_pattern))
+                print(f"[INFO] files_pattern '{files_pattern}': {total_override} files")
+            except Exception:
+                pass
+        else:
+            allow_patterns = select_files_within_limit(hf_name, max_size_bytes, config=config)
 
         print("[INFO] snapshot_download")
         # -------------------------
@@ -299,6 +317,7 @@ def run_raw_downloader(only_dataset=None):
         monitor_thread = threading.Thread(
             target=monitor_progress,
             args=(hf_name, save_path, stop_event),
+            kwargs={"total_override": total_override},
             daemon=True
         )
 

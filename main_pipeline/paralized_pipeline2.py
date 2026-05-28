@@ -9,10 +9,6 @@ from datetime import datetime, timezone, timedelta
 import time
 from tqdm import tqdm
 
-def count_lines(path):
-    with open(path, "r", encoding="utf-8") as f:
-        return sum(1 for _ in f)
-
 from module.stage2.router import Router
 from module.stage2.writer import Writer
 from module.stage2.bucket_worker import BucketWorker
@@ -31,6 +27,10 @@ SHARD_DIR = "data/stage2/shards2"
 NUM_WORKERS = 17
 NUM_BUCKETS = 16
 QUEUE_SIZE = 1000
+
+def count_lines(path):
+    with open(path, "r", encoding="utf-8") as f:
+        return sum(1 for _ in f)
 
 class Stage2Reporter:
 
@@ -200,11 +200,15 @@ def run_routing(files, ckpt):
 # 2️⃣ Bucket Worker
 # =========================
 def process_bucket(args):
-    meta_dir = "data/metadata"
-    os.makedirs(meta_dir, exist_ok=True)
+    try:
+        meta_dir = "data/metadata"
+        os.makedirs(meta_dir, exist_ok=True)
 
-    meta_path = os.path.join(meta_dir, f"document_meta_{os.getpid()}.jsonl")
-    meta_f = open(meta_path, "a", encoding="utf-8")
+        meta_path = os.path.join(meta_dir, f"document_meta_{os.getpid()}.jsonl")
+        meta_f = open(meta_path, "a", encoding="utf-8")
+    except Exception as e:
+        print(f"[ERROR] process_bucket meta init failed: {e} | args={args}", flush=True)
+        return None
 
     bucket_path, shard_dir, start_line, total_lines, bucket_idx = args
     delay = bucket_idx * 15
@@ -217,12 +221,20 @@ def process_bucket(args):
     os.makedirs(ckpt_dir, exist_ok=True)
     ckpt_path = os.path.join(ckpt_dir, bname + ".ckpt")
 
-    dedup = Deduplicator()
+    try:
+        dedup = Deduplicator()
+    except Exception as e:
+        print(f"[ERROR] {bname} — Deduplicator init failed: {e}", flush=True)
+        return None
 
     print(f"[STEP] {bname} — loading tokenizer", flush=True)
-    auditor = Auditor()
-    tokenizer_path = f"tokenizer/keural_tokenizer_{bucket_idx}.model"
-    token_counter = TokenCounter(tokenizer_path)
+    try:
+        auditor = Auditor()
+        tokenizer_path = f"tokenizer/keural_tokenizer_{bucket_idx}.model"
+        token_counter = TokenCounter(tokenizer_path)
+    except Exception as e:
+        print(f"[ERROR] {bname} — init failed: {e}", flush=True)
+        return None
     print(f"[STEP] {bname} — init done, starting loop", flush=True)
 
     seen_ids = set()
@@ -608,6 +620,11 @@ def run_stage2(only_dataset=None):
         for f in os.listdir(ckpt_dir):
             if f.endswith(".ckpt"):
                 os.remove(os.path.join(ckpt_dir, f))
+        # 새 데이터셋이면 routing/clearing 플래그도 클리어
+        for flag in ["routing_done.flag", "clearing_done.flag"]:
+            flag_path = os.path.join(BUCKET_DIR, flag)
+            if os.path.exists(flag_path):
+                os.remove(flag_path)
         with open(dataset_marker, "w") as f:
             f.write(str(only_dataset))
     else:

@@ -18,25 +18,6 @@ datasets:
       strip: true
       min_length: 1
 
-  # aihub_specialized_corpus:  # 전문분야 말뭉치 (판례, 논문 등)
-  #   type: aihub
-  #   url: https://aihub.or.kr/aihubdata/data/view.do?pageIndex=1&currMenu=115&topMenu=100&srchOptnCnd=OPTNCND001&searchKeyword=%EC%A0%84%EB%AC%B8%EB%B6%84%EC%95%BC&srchDetailCnd=DETAILCND001&srchOrder=ORDER001&srchPagePer=20&aihubDataSe=data&dataSetSn=110
-  #   dataset_key: 110
-  #   domain: science
-  #   language: ko
-  #   license: "AI Hub Terms"
-  #   quality: High
-  #   priority: 2
-  #   expected_total_gb: 13.65
-  #   extraction:
-  #     sample_root: null
-  #     paths:
-  #       - "sentence[].text"
-  #     join_with: " "
-  #     dedup: true
-  #     strip: true
-  #     min_length: 10
-
   aihub_books:  # 대규모 구매도서 기반 한국어 말뭉치 데이터
     type: aihub
     url: https://aihub.or.kr/aihubdata/data/view.do?pageIndex=1&currMenu=115&topMenu=100&srchOptnCnd=OPTNCND001&searchKeyword=%EB%8C%80%EA%B7%9C%EB%AA%A8+%EA%B5%AC%EB%A7%A4%EB%8F%84%EC%84%9C&srchDetailCnd=DETAILCND001&srchOrder=ORDER001&srchPagePer=20&aihubDataSe=data&dataSetSn=653
@@ -74,3 +55,44 @@ datasets:
       dedup: true
       strip: true
       min_length: 1
+
+  aihub_korean_corpus_literature:  # 한국어 성능 개선 초거대AI - 공유저작물/고전문학/유튜브 말뭉치
+    # 말뭉치(pretraining)만 사용. SFT/DPO(RLHF) 파트는 별도 fine-tuning 파이프라인에서 사용
+    type: aihub
+    url: https://aihub.or.kr/aihubdata/data/view.do?dataSetSn=71748
+    dataset_key: 71748
+    domain: korean
+    language: ko
+    license: "AI Hub Terms"
+    quality: High
+    priority: 1
+    expected_total_gb: 17.25
+    subset: corpus  # corpus / sft / dpo
+    extraction:
+      sample_root: null
+      paths:
+        - "data_info[].contents"
+      join_with: "\n"
+      dedup: true
+      strip: true
+      min_length: 10
+
+  # aihub_specialized_corpus:  # 전문분야 말뭉치 (판례, 논문 등)
+  #   type: aihub
+  #   url: https://aihub.or.kr/aihubdata/data/view.do?pageIndex=1&currMenu=115&topMenu=100&srchOptnCnd=OPTNCND001&searchKeyword=%EC%A0%84%EB%AC%B8%EB%B6%84%EC%95%BC&srchDetailCnd=DETAILCND001&srchOrder=ORDER001&srchPagePer=20&aihubDataSe=data&dataSetSn=110
+  #   dataset_key: 110
+  #   domain: science
+  #   language: ko
+  #   license: "AI Hub Terms"
+  #   quality: High
+  #   priority: 2
+  #   expected_total_gb: 13.65
+  #   extraction:
+  #     sample_root: null
+  #     paths:
+  #       - "sentence[].text"
+  #     join_with: " "
+  #     dedup: true
+  #     strip: true
+  #     min_length: 10 
+
