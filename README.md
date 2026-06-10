@@ -1,485 +1,328 @@
-# Keural Foundation Model Dataset Pipeline
+# Keural Dataset Pipeline v2
 
-## 1. Production Goal
-
-This project builds a **production-grade dataset pipeline** for large-scale foundation model training, targeting **500B tokens** across four domains.
-
-The pipeline guarantees:
-
-- High-quality text corpus
-- Strict domain-based token balancing
-- Full deduplication (exact + near)
-- Token-level accounting using a fixed tokenizer (keural_tokenizer)
-- End-to-end reproducibility
-- Auditability with metadata, logs, and reports
-- Crash-safe resume at every stage
+LLM 사전학습용 데이터 전처리 파이프라인. 다국어(한국어/영어) 및 코드/과학 도메인 데이터를 수집, 정규화, 필터링, 중복제거 후 shard 단위로 출력한다.
 
 ---
 
-## 2. Prerequisites
+## 전체 흐름
 
-Before running the pipeline, create a `.env` file in the project root:
-
-```bash
-AIHUB_ID=your_aihub_email
-AIHUB_API_KEY=your_aihub_api_key
-HF_TOKEN=your_huggingface_token
+```
+[Stage 0] 원본 다운로드
+    ↓
+[Phase 1] Raw → Normalize → Bucket 분배  (파일 단위 병렬)
+    ↓
+[Phase 2] Bucket → Filter → Dedup → Shard 출력  (버킷 단위 병렬)
 ```
 
-- `AIHUB_ID`: AIHub 계정 이메일 ([aihub.or.kr](https://aihub.or.kr) 가입 필요)
-- `AIHUB_API_KEY`: AIHub 마이페이지 → API 키 발급
-- `HF_TOKEN`: gated HuggingFace 데이터셋 접근용 (e.g. starcoderdata). [huggingface.co/settings/tokens](https://huggingface.co/settings/tokens) 에서 Read 권한으로 발급
-
-Also run HuggingFace CLI login for gated repos:
-```bash
-huggingface-cli login
-```
-
-> ⚠️ Never commit `.env` to version control.
+데이터셋 단위로 순차 처리. 즉 dataset_A의 Phase 1이 완전히 끝난 후 Phase 2 시작, 그 후 dataset_B로 넘어간다. 이유: 단일 스토리지 환경에서 동시 I/O 부하 최소화.
 
 ---
 
-## 3. Quick Start
+## 실행 방법
 
 ```bash
+# 전체 파이프라인 (모든 데이터셋)
 python run_pipeline.py
-```
 
-파이프라인이 완료되면 차트 생성(`run_generate_charts.py`)과 최종 리포트(`final_report.py`)는 **자동으로 실행**된다.
-각 stage 완료 시마다 `daily_report.py --save`도 자동 실행된다.
+# 특정 데이터셋만
+python run_pipeline.py --dataset fineweb
 
-**Optional — inspect collected data at any stage:**
-```bash
-python scripts/sample_viewer.py stage0   # normalized data samples
-python scripts/sample_viewer.py stage1   # stage1 filtered samples
-python scripts/sample_viewer.py stage2   # final deduped shard samples
-```
+# 다운로드 스킵 (이미 raw 있으면)
+python run_pipeline.py --skip-download
 
-**Optional — daily progress report (수동):**
-```bash
-python scripts/daily_report.py           # print to terminal
-python scripts/daily_report.py --save    # save to logs/daily_reports/report_YYYY-MM-DD.txt
-```
+# Phase 1만 단독 실행
+python main_pipeline/phase1_pipeline.py --dataset fineweb
 
-**If disk space is insufficient — upload completed datasets to HuggingFace:**
-```bash
-nohup python -u scripts/upload_to_hf.py --stage0      >> logs/upload_log.txt 2>&1 &  # raw data
-nohup python -u scripts/upload_to_hf.py --normalized  >> logs/upload_log.txt 2>&1 &  # normalized data
-nohup python -u scripts/upload_to_hf.py --stage1      >> logs/upload_log.txt 2>&1 &  # middle data
-nohup python -u scripts/upload_to_hf.py --stage2      >> logs/upload_log.txt 2>&1 &  # final data
-```
-> Already uploaded files are skipped automatically (resume-safe).
+# Phase 2만 단독 실행
+python main_pipeline/phase2_pipeline.py --dataset fineweb
 
-**For large folders (>10GB), use upload-large-folder:**
-```bash
-hf upload-large-folder mkd-chanwoo/keural-pretraining-dataset-raw ./data/raw/{dataset_name} --repo-type dataset
+# 현황 리포트
+python scripts/daily_report.py
 ```
 
 ---
 
-## 4. Domain Token Targets
+## Stage 0: 원본 데이터 다운로드
 
-| Domain  | Target Tokens | Share |
-|---------|--------------|-------|
-| English | 175B         | 35%   |
-| Korean  | 175B         | 35%   |
-| Code    | 75B          | 15%   |
-| Science | 75B          | 15%   |
-| **Total** | **500B**   | 100%  |
+| 파일 | 역할 |
+|------|------|
+| `main_pipeline/run_rawdownloader.py` | HuggingFace 데이터셋 다운로드 |
+| `main_pipeline/run_rawdownloader_aihub.py` | AIHub 데이터셋 다운로드 |
 
----
-
-## 5. Dataset Composition
-
-> Target tokens below are pre-dedup estimates. Actual post-dedup yield is lower.
-
-### English
-
-| Dataset | HuggingFace | Target (pre-dedup) |
-|---------|-------------|--------|
-| gutenberg | sedthh/gutenberg_english | 40B |
-| openwebtext | Skylion007/openwebtext | 40B |
-| ccnews | stanford-oval/ccnews | 40B |
-| falcon-refinedweb | tiiuae/falcon-refinedweb | 80B |
-| fineweb | HuggingFaceFW/fineweb | 80B |
-| fineweb_edu | HuggingFaceFW/fineweb-edu | 40B |
-| wikipedia | wikimedia/wikipedia | 20B |
-
-### Korean
-
-| Dataset | HuggingFace / Source | Target (pre-dedup) |
-|---------|----------------------|--------|
-| namuwiki | heegyu/namuwiki-extracted | 20B |
-| wikipedia_ko | lcw99/wikipedia-korean-20240501 | 10B |
-| oscar_ko_only | lcw99/oscar-ko-only | 40B |
-| korean_webtext | HAERAE-HUB/KOREAN-WEBTEXT | 40B |
-| hplt_korean | HPLT/HPLT2.0_cleaned | 40B |
-| culturax_ko | uonlp/CulturaX | 60B |
-| aihub_modu | AIHub | 60B |
-| aihub_books | AIHub | no limit (small dataset) |
-| aihub_online_colloquial | AIHub | 10B |
-
-### Code
-
-| Dataset | HuggingFace | Target (pre-dedup) |
-|---------|-------------|--------|
-| github-top-code | ronantakizawa/github-top-code | 20B |
-| codeparrot_clean | codeparrot/codeparrot-clean | 40B |
-| starcoderdata | bigcode/starcoderdata | 40B |
-
-### Science
-
-| Dataset | HuggingFace | Target (pre-dedup) |
-|---------|-------------|--------|
-| arxiv | KiteFishAI/arxiv-tex-corpus-full | 20B |
-| open-web-math | open-web-math/open-web-math | 40B |
-| peS2o | allenai/peS2o | 40B |
+- 데이터셋 목록 및 설정: `config/datasets.yaml`
+- 다운로드된 원본 위치: `data/stage0/raw/{dataset_name}/`
+- 다운로드 메타 기록: `data/stage0/raw_meta/{dataset_name}.json`
+- 지원 형식: `.json`, `.jsonl`, `.json.gz`, `.jsonl.gz`, `.zst`, `.xz`, `.tar`, `.tar.gz`, `.tar.bz2`, `.tar.zst`, `.parquet`, `.arrow`, `.txt`
 
 ---
 
-## 6. Repository Structure
+## Phase 1: Raw → Normalize → Bucket
+
+### 목적
+
+원본 파일에서 doc을 읽어 정규화하고, MinHash 기반 버킷에 분배한다. 비슷한 문서는 같은 버킷에 모이도록 설계되어 Phase 2 near-dedup 비용을 버킷 내로 제한한다.
+
+### 병렬 구조
 
 ```
-.
+오케스트레이터 (run_phase1)
+  ├─ BucketWriter 프로세스 (1개)  ← 모든 버킷 파일 쓰기 담당
+  ├─ Worker 프로세스 1  (파일 chunk)
+  ├─ Worker 프로세스 2  (파일 chunk)
+  └─ Worker 프로세스 N  (파일 chunk)
+          │
+          └─→ mp.Queue(maxsize=5000) ─→ BucketWriter
+```
+
+- Worker들이 큐에 넣고, BucketWriter가 꺼내서 파일에 씀
+- `mp.Queue(maxsize=5000)`: 큐가 가득 차면 Worker가 자동 블로킹 → 백프레셔 역할
+- BucketWriter가 먼저 시작되고 Worker가 나중에 시작됨 (받는 쪽 먼저 준비)
+- 워커 수: `config/pipeline_config.yaml`의 `v2.num_workers_phase1`
+
+### MinHash 버킷 할당
+
+**파일**: `module/v2/normalizer_v2.py`
+
+1. 텍스트 앞 2000자에서 3-gram word shingle 추출
+2. 128개 random permutation 함수 `h(x) = (a*x + b) mod PRIME` 적용
+3. 각 permutation에서 모든 shingle의 최솟값 → 128차원 signature 생성
+4. 첫 band (sig[:8]) 를 SHA-256으로 묶어 해시 → `% num_buckets` = bucket_id
+
+```
+비슷한 문서 A, B → shingle 집합 유사 → sig[:8] 일치 확률 높음 → 같은 버킷
+```
+
+- `num_buckets`: `config/pipeline_config.yaml`의 `v2.num_buckets` (기본 32)
+- `minhash_num_perm`: `v2.minhash_num_perm` (기본 128)
+
+### 출력 형식
+
+버킷 파일 위치: `data/v2/buckets/{dataset_name}/bucket_{N}.jsonl`
+
+각 줄은 정규화된 doc 1개 (JSONL):
+```json
+{"id": "sha256_16hex", "text": "정규화된 텍스트", "dataset": "fineweb", "domain": "english", "url": "https://..."}
+```
+
+- `id`: `sha256(dataset::text[:500])` 앞 16자리
+- `url` 필드: 원본에 url 있는 경우만 포함
+
+### 파일 완료 신호 흐름
+
+```
+Worker: for loop 끝 → result_queue.put((None, None, file_path))
+BucketWriter: None 감지 → result_queue.put(("FILE_DONE", file_path, count))
+오케스트레이터: FILE_DONE 수신 → ckpt.mark_file_done(file_path, count)
+```
+
+---
+
+## Phase 2: Bucket → Filter → Dedup → Shard
+
+### 목적
+
+Phase 1이 생성한 버킷 파일을 병렬로 처리. 각 버킷에서 필터링 → 중복제거 → shard 출력.
+
+### 병렬 구조
+
+```
+Phase2Supervisor
+  ├─ Worker 프로세스 (bucket_0)
+  ├─ Worker 프로세스 (bucket_1)
+  └─ Worker 프로세스 (bucket_N)  ← num_workers_phase2 슬롯 유지
+```
+
+- Supervisor가 `check_interval`초마다 `is_alive()` 체크
+- 워커 사망 → checkpoint offset에서 자동 재시작
+- `max_restarts` 초과 시 해당 버킷 failed 목록에 기록 후 계속 진행
+
+### 처리 순서 (버킷 하나당)
+
+```
+1. Quality Filter   → 글자 수 범위 (min_chars=200, max_chars=1,000,000)
+2. Language Filter  → fastText 1차, langdetect 폴백 (confidence ≥ 0.75)
+3. Toxicity Filter  → 유해 콘텐츠 제거  [code 도메인 면제]
+4. Exact Dedup      → doc_id (SHA-256) 기반 완전 중복 제거
+5. Near Dedup       → MinHash 기반 유사 중복 제거 (threshold=0.85)
+6. Token Count      → keural_tokenizer로 토큰 수 계산
+7. Audit            → 최종 형식 검증
+8. Shard 출력       → domain별 shard 파일에 append
+```
+
+> **설계 이유**: Filter → Dedup 순서. Dedup 비용은 O(n)이므로 Filter로 먼저 줄이면 Dedup 대상이 줄어 전체 비용이 낮아짐.
+
+### 출력 형식
+
+Shard 파일 위치: `data/v2/shards/{domain}/{dataset}_bucket{N}_shard{M}.jsonl`
+
+각 줄:
+```json
+{"id": "...", "text": "...", "dataset": "fineweb", "domain": "english", "tokens_count": 512, "char_count": 2048, "url": "..."}
+```
+
+- 최대 5,000,000 doc/shard (`MAX_DOCS_PER_SHARD`)
+- domain별로 별도 디렉토리: `english/`, `korean/`, `code/`, `science/`
+
+---
+
+## 체크포인트 시스템
+
+### Phase 1 체크포인트
+
+**파일**: `checkpoint/v2/phase1/{dataset}.json`
+
+```json
+{
+  "done_files": ["data/stage0/raw/fineweb/part-00001.parquet", "..."],
+  "total_written": 1234567,
+  "file_offsets": {
+    "data/stage0/raw/fineweb/part-00050.parquet": 45000
+  }
+}
+```
+
+| 필드 | 의미 |
+|------|------|
+| `done_files` | 완전히 처리 완료된 파일 목록. 재시작 시 스킵. |
+| `total_written` | 누적 쓴 doc 수 |
+| `file_offsets` | 미완료 파일의 현재 진행 위치 (BucketWriter가 실제로 쓴 doc 수 기준) |
+
+**파일 내 Resume 방식**:
+- BucketWriter가 특정 파일에 대해 10,000 doc 쓸 때마다 `FILE_PROGRESS` 신호 전송
+- 오케스트레이터가 수신 → `file_offsets[file_path] = count` 저장
+- 재시작 시 해당 파일을 처음부터 읽되 `file_offsets` 위치까지 스킵
+- 마지막 체크포인트 ~ 크래시 사이 최대 10,000 doc 누락 가능 (허용 범위)
+- 파일 완료 시 `file_offsets`에서 해당 파일 제거
+
+### Phase 2 체크포인트
+
+**파일**: `checkpoint/v2/phase2/{dataset}_bucket_{N}.ckpt`
+
+```json
+{
+  "offset": 45000,
+  "stats": {"input": 45000, "quality_fail": 1200, "final": 38000, "...": 0},
+  "domain_tokens": {"english": 19500000},
+  "dataset_tokens": {"fineweb": 19500000}
+}
+```
+
+**결과 파일**: `checkpoint/v2/results/{dataset}_bucket_{N}.result.json`
+- `done: true` 포함. Supervisor가 완료 판단에 사용.
+
+**Resume 방식**: 워커 시작 시 `offset` 읽어서 해당 줄부터 처리. 1,000줄마다 offset 갱신.
+
+### 전체 진행 상태
+
+**파일**: `checkpoint/v2/pipeline_progress.json`
+
+```json
+{
+  "fineweb": {"phase1_done": true, "phase2_done": false, "phase1_status": "done"},
+  "falcon-refinedweb": {"phase1_done": false}
+}
+```
+
+---
+
+## 설정 파일
+
+### `config/pipeline_config.yaml`
+
+```yaml
+v2:
+  num_buckets:        32     # 버킷 수. 많을수록 dedup 정밀 but 파일 수 증가
+  minhash_num_perm:   128    # MinHash permutation 수. 많을수록 정밀, 느림
+  num_workers_phase1: 4      # Phase 1 워커 수 (파일 단위 병렬)
+  num_workers_phase2: 8      # Phase 2 워커 수 (버킷 단위 병렬)
+  max_restarts:       3      # 워커 사망 시 최대 재시작 횟수
+  check_interval:     10     # Supervisor 헬스체크 주기 (초)
+
+toxicity_filter:
+  exempt_domains: [code]     # 독성 필터 면제 도메인
+```
+
+### `config/datasets.yaml`
+
+각 데이터셋 항목:
+```yaml
+fineweb:
+  hf_name: HuggingFaceFW/fineweb  # HuggingFace repo ID
+  field: text                      # 텍스트 필드명
+  domain: english                  # english / korean / code / science
+  language: en
+  target_tokens: 80000000000       # 목표 토큰 수 (raw 기준, dedup 전)
+  type: hugg                       # hugg | aihub
+```
+
+---
+
+## 디렉토리 구조
+
+```
+pipeline2/
 ├── config/
-│   ├── pipeline_config.yaml     # global config (token targets, thresholds)
-│   ├── datasets.yaml            # dataset list and per-dataset config
-│   └── ai_hub.yaml              # AIHub dataset config
+│   ├── datasets.yaml          # 데이터셋 목록 및 설정
+│   ├── pipeline_config.yaml   # 파이프라인 파라미터
+│   └── ai_hub.yaml            # AIHub 인증 설정
 ├── main_pipeline/
-│   ├── paralized_pipeline1.py   # stage1: filter + multiprocessing
-│   ├── paralized_pipeline2.py   # stage2: dedup + shard
-│   ├── run_rawdownloader.py     # HuggingFace downloader
-│   ├── run_rawdownloader_aihub.py
-│   ├── run_normalizer2.py       # HuggingFace normalizer
-│   └── run_normalizer2_aihub.py # AIHub normalizer
+│   ├── run_rawdownloader.py       # HuggingFace 다운로드
+│   ├── run_rawdownloader_aihub.py # AIHub 다운로드
+│   ├── phase1_pipeline.py         # Phase 1 단독 실행 진입점
+│   ├── phase2_pipeline.py         # Phase 2 단독 실행 진입점
+│   └── pipeline_v2.py             # Phase 1 + Phase 2 순차 실행
 ├── module/
-│   ├── core/                    # filters (language, quality, toxicity, ...) + pipeline_progress
-│   └── stage2/                  # dedup, router, writer, auditor, ...
-├── utils/
-├── config/
-├── data/                        # pipeline data (gitignored)
-├── checkpoint/                  # resume checkpoints (gitignored)
-├── logs/                        # pipeline logs (gitignored)
-├── evidence/                    # audit reports
-├── docs/
-├── tokenizer/
-│   └── keural_tokenizer.model
+│   ├── core/
+│   │   ├── quality_filter.py      # 글자 수 기반 품질 필터
+│   │   ├── language_filter.py     # fastText + langdetect 언어 필터
+│   │   └── toxicity_filter.py     # 유해 콘텐츠 필터
+│   ├── stage2/
+│   │   ├── deduplicator.py        # Exact + Near dedup
+│   │   ├── auditor.py             # 최종 형식 검증
+│   │   ├── tokenizer_counter.py   # 토큰 카운터
+│   │   └── writer.py              # Shard 파일 쓰기
+│   └── v2/
+│       ├── raw_loader.py          # 원본 파일 읽기 (다형식 지원)
+│       ├── normalizer_v2.py       # 정규화 + MinHash 버킷 할당
+│       ├── phase1.py              # Phase 1 병렬 처리 로직
+│       ├── phase2.py              # Phase 2 Supervisor + Worker
+│       └── checkpoint_v2.py       # Phase 1/2 체크포인트 관리
 ├── scripts/
-│   ├── upload_to_hf.py          # 통합 HF 업로드 (--stage0 / --normalized / --stage1)
-│   ├── upload_shards_to_hf.py   # shard 단위 HF 업로드 (중간 버전)
-│   ├── upload_shards_to_hf2.py  # Stage2 최종 shard → Parquet 변환 후 HF 업로드
-│   ├── upload_raw_to_hf.py
-│   ├── upload_normalized_to_hf.py
-│   ├── upload_middle_to_hf.py
-│   ├── upload_peS2o_part2.py
-│   ├── bigsize_upload.py        # 대용량 normalized JSONL N등분 → HF 업로드
-│   ├── uploaded_report.py       # 업로드 통계 리포트 (upload_stats_all.jsonl 기반)
-│   ├── daily_report.py          # 파이프라인 진행상황 리포트 (stage 완료마다 자동 실행)
-│   ├── run_generate_charts.py   # 차트 생성 (파이프라인 완료 시 자동 실행)
-│   ├── final_report.py          # 최종 감사 리포트 (파이프라인 완료 시 자동 실행)
-│   ├── sample_viewer.py         # 각 스테이지 샘플 확인
-│   └── check.py                 # Stage2 shard 샘플 품질 검사 (언어 순도, 스팸, 반복, 인코딩)
-├── run_pipeline.py
-├── requirements.txt
-└── README.md
+│   ├── daily_report.py        # 전체 진행 현황 출력
+│   ├── random_sampler.py      # HF repo에서 랜덤 100MB 샘플링
+│   ├── upload_sample_to_hf.py # 샘플을 HF에 업로드
+│   └── check.py               # 빠른 상태 체크
+├── data/                      # 데이터 (git 제외)
+│   ├── stage0/raw/            # 원본 다운로드 위치
+│   ├── v2/buckets/            # Phase 1 출력 (Phase 2 완료 후 삭제 가능)
+│   └── v2/shards/             # Phase 2 최종 출력
+├── checkpoint/v2/             # 체크포인트 파일들
+│   ├── phase1/
+│   ├── phase2/
+│   └── results/
+└── run_pipeline.py            # 메인 진입점
 ```
 
 ---
 
-## 7. Stage0: Raw Downloader
+## 도메인 토큰 목표
 
-**Scripts:** `main_pipeline/run_rawdownloader.py`, `main_pipeline/run_rawdownloader_aihub.py`
-
-- HuggingFace `snapshot_download` based download
-- AIHub `aihubshell` based download
-- Resume on interrupt
-- Real-time speed / ETA monitoring
-- Auto zip extraction (AIHub)
-- Metadata saved per dataset
-
----
-
-## 8. Stage0.5: Normalizer
-
-**Scripts:** `main_pipeline/run_normalizer2.py`, `main_pipeline/run_normalizer2_aihub.py`
-
-- JSON / JSONL / Parquet → unified JSONL format
-- YAML path expression for nested JSON extraction
-- Resume via checkpoint
-- 50,000 doc chunk processing
-
-### Output Schema
-
-```json
-{
-  "doc_id": "...",
-  "source_name": "...",
-  "domain": "...",
-  "language": "...",
-  "text": "...",
-  "url": "...",
-  "license": "...",
-  "source_file": "...",
-  "source_index": 0,
-  "timestamp": "...",
-  "processing_version": "v1"
-}
-```
+| 도메인 | 목표 |
+|--------|------|
+| english | 175B tokens |
+| korean  | 175B tokens |
+| code    | 100B tokens |
+| science | 75B tokens  |
+| **합계** | **500B tokens** |
 
 ---
 
-## 9. Stage1: Filter Pipeline
-
-**Script:** `main_pipeline/paralized_pipeline1.py`
-
-- Multiprocessing (configurable workers)
-- Queue-based producer/consumer
-- Resume via savepoint (every 10,000 docs)
-
-### Filters
-
-1. **Text normalization** — whitespace collapse, length check
-2. **Quality filter** — min/max char, repetition, boilerplate
-3. **Language filter** — FastText (lid.176.bin), confidence threshold 0.7
-4. **Toxicity filter** — profanity wordlist
-
-### Output
-
-```json
-{
-  "dataset": "...",
-  "id": "...",
-  "domain": "...",
-  "text": "...",
-  "timestamp": "..."
-}
-```
-
----
-
-## 10. Stage2: Dedup + Shard
-
-**Script:** `main_pipeline/paralized_pipeline2.py`
-
-### Steps
-
-1. **Routing** — MD5(doc_id) % 16 buckets (deterministic, crash-safe with flag)
-2. **Bucket processing** — parallel dedup per bucket (configurable workers)
-3. **Sharding** — domain-based JSONL shards, 500,000 docs per shard
-
-### Deduplication
-
-| Method | Algorithm |
-|--------|-----------|
-| Exact | SHA-256 hash |
-| Near | MinHash LSH (128 perm, 3-gram, threshold 0.85, max 10,000 shingles per doc) |
-
-### Resume Behavior
-
-- Routing: `routing_done.flag` + `clearing_done.flag`
-- Bucket: per-bucket `.ckpt` file (saved every 1,000 docs)
-- Completed buckets: `done: true` in ckpt — skipped on restart, reflected in progress from the start
-
-### Output
-
-```
-data/stage2/shards/{domain}/shard_{bucket_id}_{idx}.jsonl
-```
-
-```json
-{
-  "id": "...",
-  "text": "...",
-  "dataset": "...",
-  "domain": "...",
-  "tokens_count": 123,
-  "char_count": 456
-}
-```
-
----
-
-## 11. Sample Viewer
-
-**Script:** `scripts/sample_viewer.py`
-
-```bash
-python scripts/sample_viewer.py stage0   # normalized data
-python scripts/sample_viewer.py stage1   # stage1 filtered
-python scripts/sample_viewer.py stage2   # final deduped shards
-```
-
-- 4 random samples per dataset/domain
-- Text truncated to 300 characters
-- Read-only, reservoir sampling
-
----
-
-## 12. Sample Quality Review
-
-**Script:** `scripts/check.py`
-
-Stage2 shard에서 랜덤 샘플링 후 품질을 검사한다.
-
-```bash
-python scripts/check.py           # terminal output only
-python scripts/check.py --save    # save to logs/sample_reviews/sample_review_YYYY-MM-DD.json
-```
-
-| Check | 기준 |
-|-------|------|
-| Language purity | FastText → ko/en/other 비율 |
-| Spam | EN/KO 스팸 키워드, 반복 문자 10회 이상 |
-| Repeated content | 라인 유일성 비율 < 30% |
-| Broken encoding | `\ufffd` / `▯` 비율 > 2% |
-
----
-
-## 13. Upload Report
-
-**Script:** `scripts/uploaded_report.py`
-
-업로드 완료된 토큰 통계를 `upload_stats_all.jsonl` 기반으로 집계한다.
-
-```bash
-python scripts/uploaded_report.py           # 전체 누적 통계
-python scripts/uploaded_report.py --save    # logs/uploaded_reports/uploaded_report_all.txt 저장
-python scripts/uploaded_report.py --run-tag run_20260406_163613           # 단일 run 통계
-python scripts/uploaded_report.py --run-tag run_20260406_163613 --save    # 단일 run 저장
-```
-
-**출력 항목:**
-- 전체: rows_kept / rows_filtered_out / tokens_kept / tokens_filtered
-- Domain별: 파일 수, kept/filtered 토큰
-- Dataset별: kept/filtered 토큰
-
----
-
-## 14. Chart Generation & Report
-
-파이프라인 완료 시 자동 실행된다. 수동 실행이 필요한 경우:
-
-```bash
-python scripts/run_generate_charts.py
-python scripts/final_report.py
-```
-
-**생성 차트 (`evidence/charts/`):**
-
-| 파일 | 내용 |
-|------|------|
-| `dataset_tokens.png` | 데이터셋별 토큰 수 (dataset_meta.jsonl 기반) |
-| `domain_tokens.png` | 도메인별 토큰 진행률 vs 목표 (stage2_report.jsonl 기반) |
-| `status_distribution.png` | Stage1 필터 분류 비율 (pass/quality/lang_low/toxic 전체 합산) |
-| `token_histogram.png` | 데이터셋별 평균 토큰/문서 분포 |
-| `language_purity.png` | 데이터셋별 언어 필터 통과/필터 비율 (upload_stats_all.jsonl 기반) |
-| `dedup_impact.png` | 데이터셋별 exact_dup + near_dup 제거 수 (stage2_report.jsonl 기반) |
-| `cumulative_tokens.png` | 시간순 누적 토큰 증가 (stage2_report.jsonl timestamp 기반) |
-| `pipeline_stats.csv` | 전체 Stage1/Stage2/Upload 통계를 하나의 CSV로 정리 |
-
-**Audit report:**
-- `evidence/reports/audit/full_audit.json` — Stage1 + Stage2 전 데이터셋 통합 감사 요약
-
----
-
-## 15. Daily Progress Report
-
-**Script:** `scripts/daily_report.py`
-
-각 stage 완료 시 자동 실행(`--save` 포함). 수동 실행이 필요한 경우:
-
-```bash
-python scripts/daily_report.py           # print to terminal
-python scripts/daily_report.py --save    # save to logs/daily_reports/report_YYYY-MM-DD.txt
-```
-
-**Covers:**
-- Stage 0: download status per dataset (completed / in progress / failed)
-- Stage 0.5: normalization written docs per dataset
-- Stage 1: filter stats per dataset (pass rate, filter breakdown)
-- Stage 2: routing status, bucket progress, token progress per domain, tokens per dataset
-
-**Auto-schedule (daily 00:00 KST):**
-```bash
-crontab -e
-# add:
-0 0 * * * cd /home/work/trainee/pipeline && python scripts/daily_report.py --save
-```
-
-**Sources read:**
-- `data/raw_meta/` — download status
-- `data/normalized_meta/` — normalization stats
-- `evidence/reports/stage1_reports/` — stage1 filter reports
-- `checkpoint/stage2_checkpoint/*.ckpt` — bucket progress + token counts
-- `data/stage2/buckets/*.flag` — routing status
-
----
-
-## 16. HuggingFace Upload
-
-### 중간 단계 업로드: `upload_to_hf.py`
-
-| 옵션 | 대상 | HF 레포 |
-|------|------|---------|
-| `--stage0` | raw data | `mkd-chanwoo/keural-pretraining-dataset-raw` |
-| `--normalized` | normalized data | `mkd-chanwoo/keural-normalized` |
-| `--stage1` | middle data (stage1 출력) | `mkd-chanwoo/keural-middle` |
-
-```bash
-nohup python -u scripts/upload_to_hf.py --stage0     >> logs/upload_log.txt 2>&1 &
-nohup python -u scripts/upload_to_hf.py --normalized >> logs/upload_log.txt 2>&1 &
-nohup python -u scripts/upload_to_hf.py --stage1     >> logs/upload_log.txt 2>&1 &
-```
-
-- 완료된 데이터셋만 업로드 (미완료 스킵)
-- 이미 업로드된 파일 자동 스킵 (resume-safe)
-
----
-
-### 최종 Stage2 업로드: `upload_shards_to_hf2.py`
-
-Stage2 shard JSONL → **Parquet** 변환 후 HuggingFace에 업로드.
-업로드 시 영어 재검증(ENABLE_ENGLISH_RECHECK) 옵션 포함.
-
-```bash
-python scripts/upload_shards_to_hf2.py                         # 새 run_tag로 시작
-python scripts/upload_shards_to_hf2.py --resume                # 마지막 run_tag 이어서
-python scripts/upload_shards_to_hf2.py --run-tag run_20260406_163613  # 특정 run_tag 지정
-```
-
-| 항목 | 내용 |
-|------|------|
-| HF 레포 | `mkd-chanwoo/keural-datasets` |
-| 소스 | `data/stage2/shards2/{domain}/*.jsonl` |
-| 업로드 형식 | `shards/{run_tag}/{domain}/*.parquet` |
-| 통계 기록 | `upload_stats_all.jsonl`, `upload_stats_{run_tag}.jsonl` |
-| 리포트도 업로드 | `evidence/reports/stage2/`, `evidence/reports/audit/` |
-
----
-
-### 대용량 파일 분할 업로드: `bigsize_upload.py`
-
-10GB+ normalized JSONL을 N등분하여 업로드. peS2o, falcon-refinedweb, starcoderdata 등 대용량 데이터셋용.
-
-```bash
-python scripts/bigsize_upload.py --peS2o
-python scripts/bigsize_upload.py --peS2o --parts 5
-python scripts/bigsize_upload.py --falcon-refinedweb --parts 3
-```
-
-- 이미 업로드된 파트 자동 스킵 (resume-safe)
-- 임시 파일(`/tmp/`)로 분할 후 업로드 → 삭제
-
----
-
-## 17. Summary
-
-| Property | Detail |
-|----------|--------|
-| Total target | 500B tokens |
-| Domains | English (175B) / Korean (175B) / Code (75B) / Science (75B) |
-| Dedup | Exact (SHA-256) + Near (MinHash LSH, max 10,000 shingles/doc) |
-| Tokenizer | keural_tokenizer (SentencePiece) |
-| Parallelism | Stage1: multiprocessing queue / Stage2: 16-bucket pool |
-| Resume | Every stage fully resumable |
-| Download limit | 150GB per dataset |
+## 주요 파일 읽기 순서 (코드 이해 시)
+
+1. `config/pipeline_config.yaml` — 전체 파라미터 파악
+2. `config/datasets.yaml` — 어떤 데이터셋 처리하는지 파악
+3. `run_pipeline.py` — 전체 실행 흐름 파악
+4. `module/v2/normalizer_v2.py` — 정규화 + 버킷 할당 이해
+5. `module/v2/phase1.py` — Phase 1 병렬 구조 이해
+6. `module/v2/checkpoint_v2.py` — 체크포인트 구조 이해
+7. `module/v2/phase2.py` — Phase 2 Supervisor 이해

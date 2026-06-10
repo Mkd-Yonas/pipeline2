@@ -24,3 +24,30 @@ domains:
   science: 75000000000
 download:
   max_size_bytes: 214748364800  # 200GB per dataset
+
+stage2:
+  num_workers:         8     # 병렬 워커 수
+  num_buckets:         16    # 라우팅 버킷 수
+  queue_size:          1000
+  heartbeat_timeout:   600   # 초 — 이 시간 이상 heartbeat 없으면 워커 kill
+  supervisor_interval: 30    # 초 — supervisor 헬스체크 주기
+  max_restarts:        3     # 워커당 최대 재시작 횟수
+  launch_delay:        5     # 초 — 워커 기동 간격 (디스크 부하 분산)
+
+# ── Pipeline v2 ────────────────────────────────────────────────────────────────
+v2:
+  # 청킹 (버킷 수가 많을수록 dedup 정밀도 높아지지만 파일 수 증가)
+  num_buckets:        32
+  minhash_num_perm:   128    # MinHash permutation 수 (많을수록 정밀, 느림)
+
+  # Phase 1: raw → normalize → bucket 할당 (데이터셋 내 파일 단위 병렬)
+  num_workers_phase1: 4
+
+  # Phase 2: 버킷별 filter + dedup + shard (버킷 단위 병렬)
+  num_workers_phase2: 8
+  max_restarts:       3      # 워커 사망 시 최대 재시작 횟수
+  check_interval:     10     # 초 — Supervisor 헬스체크 주기
+
+toxicity_filter:
+  exempt_domains:
+    - code
